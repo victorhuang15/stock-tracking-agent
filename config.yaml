@@ -1,0 +1,68 @@
+# Portfolio + agent configuration.
+# shares / cost_basis are optional; fill them in to get position weights and P/L.
+# planned: true = a position you are considering. It gets the full analysis but is left out of
+# portfolio weights, theme exposure, correlation and the "your holdings" checks.
+
+holdings:
+  - {ticker: MU,   name: Micron Technology,  theme: AI infra - memory,      shares: null, cost_basis: null}
+  - {ticker: AMD,  name: Advanced Micro Devices, theme: AI infra - compute, shares: null, cost_basis: null}
+  - {ticker: MRVL, name: Marvell Technology, theme: AI infra - networking/custom silicon, shares: null, cost_basis: null}
+  - {ticker: RKLB, name: Rocket Lab,         theme: Aerospace - launch/space systems, shares: null, cost_basis: null}
+  - {ticker: RDW,  name: Redwire,            theme: Aerospace - space infrastructure, shares: null, cost_basis: null}
+  - {ticker: SMH,  name: VanEck Semiconductor ETF, theme: Semis ETF,       shares: null, cost_basis: null, etf: true}
+  - {ticker: NOW,  name: ServiceNow,         theme: AI software - enterprise workflow, shares: null, cost_basis: null}
+  - {ticker: GOOG, name: Alphabet (Class C), theme: AI hyperscaler - cloud/TPU/search, shares: null, cost_basis: null}
+  - {ticker: ORCL, name: Oracle,             theme: AI cloud - OCI data centers, shares: null, cost_basis: null, planned: true}
+
+# Benchmarks each holding is compared against.
+benchmarks: [SPY, QQQ, SMH]
+
+# Peer / sector baskets used for theme breadth.
+baskets:
+  semis: [NVDA, TSM, AVGO, AMD, ASML, MU, QCOM, INTC, AMAT, LRCX, KLAC, TXN, ADI, MRVL, MCHP, "ON", NXPI, ARM]
+  space: [RKLB, RDW, ASTS, LUNR, PL, IRDM, KTOS, LMT, NOC, BA]
+  # AI-financing stress: buyers most dependent on financed GPU purchases. Tends to crack first if
+  # vendor/circular financing tightens.
+  ai_financing: [CRWV, NBIS, IREN, ORCL]
+
+# Broad large-cap basket for market breadth (% above 50/200-day, 52w highs vs lows).
+breadth_universe: [AAPL, MSFT, NVDA, AMZN, GOOGL, META, AVGO, TSLA, BRK-B, JPM, LLY, V, UNH, XOM, MA,
+  COST, HD, PG, JNJ, WMT, NFLX, ABBV, BAC, CRM, ORCL, CVX, KO, MRK, PEP, AMD, ADBE, TMO, LIN, CSCO, ACN,
+  MCD, ABT, WFC, DIS, INTU, IBM, GE, CAT, QCOM, TXN, VZ, AMGN, PFE, NOW, GS, ISRG, UBER, SPGI, RTX, HON,
+  BKNG, LOW, UNP, NEE, DE]
+
+# Earnings calendar: AI bellwethers whose reports move your holdings, plus your own holdings.
+calendar:
+  horizon_days: 60
+  bellwethers:
+    NVDA: "AI GPU leader; ~20% of SMH; sets sentiment for MU/AMD/MRVL"
+    AVGO: "Custom AI chips + networking; read-through for MRVL"
+    TSM:  "Makes nearly all AI chips; capacity and demand outlook"
+    ASML: "Chip equipment orders; long-lead signal for semis capex"
+    ORCL: "AI data-center builder; financing-stress bellwether"
+    CRWV: "Neocloud; financed GPU demand"
+    MSFT: "Hyperscaler capex guidance"
+    GOOGL: "Hyperscaler capex guidance; TPU demand"
+    AMZN: "Hyperscaler capex guidance; Trainium demand"
+    META: "Hyperscaler capex guidance"
+    LMT:  "Defense/space spending read-through for RKLB/RDW"
+
+sector_etfs: [XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLU, XLB, XLRE, XLC]
+
+# SEC EDGAR requires a descriptive User-Agent with contact info.
+# Replace with your own name/email (it is only sent to sec.gov).
+sec_user_agent: "stock-tracking-agent your-email@example.com"
+
+news:
+  per_ticker: 6          # headlines per holding
+  lookback_days: 7
+  market_queries: ["stock market today", "semiconductor stocks", "Federal Reserve rates", "space stocks"]
+
+sec:
+  lookback_days: 30
+  forms: ["8-K", "10-Q", "10-K", "4", "144", "S-3", "424B5", "SC 13G", "SC 13D"]
+
+llm:
+  enabled: true          # set false or pass --no-llm to skip the Claude briefing
+  model: claude-opus-5-5
+  effort: high

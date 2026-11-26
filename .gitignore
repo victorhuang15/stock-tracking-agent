@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# Local desktop runs; the cloud workflow force-adds its own reports
+reports/
+reports-summary.txt
