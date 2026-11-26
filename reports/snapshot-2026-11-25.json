@@ -1,0 +1,5160 @@
+{
+ "generated": "2026-11-26 03:46",
+ "as_of": "2026-11-25",
+ "market_open": false,
+ "market": {
+  "vol": {
+   "vix": 28.29,
+   "vix_1w_chg": 15.187,
+   "vix_pctile_1y": 97.619,
+   "vix9d": 29.61,
+   "vix3m": 26.29,
+   "term_ratio": 1.076,
+   "backwardation_streak": 7,
+   "vvix": 115.38,
+   "move": 97.537
+  },
+  "trend": {
+   "spy": 716.7,
+   "spy_vs_50dma": -5.43,
+   "spy_vs_200dma": -1.926,
+   "spy_rsi": 39.853,
+   "spy_1m": -6.881,
+   "qqq_1m": -12.107,
+   "iwm_1m": -4.037,
+   "smh_vs_200dma": -19.631,
+   "smh_rsi": 36.935
+  },
+  "rotation": {
+   "equal_vs_cap_weight_20d": 6.922,
+   "small_vs_large_20d": 3.001,
+   "semis_vs_spy_20d": -19.806,
+   "space_vs_spy_20d": -3.074,
+   "credit_hyg_vs_ief_20d": -2.5
+  },
+  "macro": {
+   "us10y": 4.848,
+   "us10y_20d_chg_bp": -19.7,
+   "us3m": 4.155,
+   "dxy": 103.803,
+   "dxy_20d": 1.578,
+   "gold_20d": -12.332,
+   "oil_20d": -16.017,
+   "btc_20d": -20.04
+  },
+  "breadth": {
+   "n": 60,
+   "pct_above_50dma": 51.667,
+   "pct_above_200dma": 58.333,
+   "near_52w_highs": "9",
+   "near_52w_lows": "0",
+   "pct_up_10d": 18.333
+  },
+  "semis_breadth": {
+   "n": 18,
+   "pct_above_50dma": 0.0,
+   "pct_above_200dma": 5.556,
+   "near_52w_highs": "0",
+   "near_52w_lows": "0",
+   "pct_up_10d": 0.0
+  },
+  "space_breadth": {
+   "n": 10,
+   "pct_above_50dma": 20.0,
+   "pct_above_200dma": 20.0,
+   "near_52w_highs": "0",
+   "near_52w_lows": "1",
+   "pct_up_10d": 10.0
+  },
+  "sectors": [
+   {
+    "etf": "XLP",
+    "1m": 5.909,
+    "1w": 1.228
+   },
+   {
+    "etf": "XLRE",
+    "1m": 3.346,
+    "1w": 0.55
+   },
+   {
+    "etf": "XLV",
+    "1m": 2.511,
+    "1w": 1.385
+   },
+   {
+    "etf": "XLU",
+    "1m": 1.774,
+    "1w": 0.138
+   },
+   {
+    "etf": "XLY",
+    "1m": 1.767,
+    "1w": -1.435
+   },
+   {
+    "etf": "XLC",
+    "1m": 1.738,
+    "1w": -0.189
+   },
+   {
+    "etf": "XLF",
+    "1m": 1.127,
+    "1w": 0.16
+   },
+   {
+    "etf": "XLB",
+    "1m": -1.101,
+    "1w": 1.486
+   },
+   {
+    "etf": "XLI",
+    "1m": -2.96,
+    "1w": -1.039
+   },
+   {
+    "etf": "XLE",
+    "1m": -10.717,
+    "1w": -0.636
+   },
+   {
+    "etf": "XLK",
+    "1m": -17.785,
+    "1w": -4.896
+   }
+  ],
+  "sector_rotation": {
+   "benchmark": "SPY",
+   "sectors": [
+    {
+     "etf": "XLK",
+     "name": "Technology",
+     "rs_ratio": 91.57,
+     "rs_momentum": 97.37,
+     "quadrant": "Lagging",
+     "prev_quadrant_1w": "Lagging",
+     "trail": [
+      [
+       99.83,
+       96.21
+      ],
+      [
+       96.94,
+       96.31
+      ],
+      [
+       94.04,
+       94.2
+      ],
+      [
+       92.9,
+       95.83
+      ],
+      [
+       91.57,
+       97.37
+      ]
+     ]
+    },
+    {
+     "etf": "SMH",
+     "name": "Semiconductors",
+     "rs_ratio": 85.35,
+     "rs_momentum": 95.19,
+     "quadrant": "Lagging",
+     "prev_quadrant_1w": "Lagging",
+     "trail": [
+      [
+       96.43,
+       94.29
+      ],
+      [
+       93.36,
+       95.41
+      ],
+      [
+       89.66,
+       92.98
+      ],
+      [
+       88.05,
+       94.31
+      ],
+      [
+       85.35,
+       95.19
+      ]
+     ]
+    },
+    {
+     "etf": "IGV",
+     "name": "Software",
+     "rs_ratio": 96.3,
+     "rs_momentum": 97.78,
+     "quadrant": "Lagging",
+     "prev_quadrant_1w": "Lagging",
+     "trail": [
+      [
+       104.81,
+       99.05
+      ],
+      [
+       100.89,
+       97.2
+      ],
+      [
+       98.48,
+       93.96
+      ],
+      [
+       96.88,
+       96.02
+      ],
+      [
+       96.3,
+       97.78
+      ]
+     ]
+    },
+    {
+     "etf": "XLC",
+     "name": "Communication",
+     "rs_ratio": 100.44,
+     "rs_momentum": 103.05,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Improving",
+     "trail": [
+      [
+       95.52,
+       96.81
+      ],
+      [
+       94.05,
+       95.47
+      ],
+      [
+       97.47,
+       102.04
+      ],
+      [
+       99.21,
+       105.48
+      ],
+      [
+       100.44,
+       103.05
+      ]
+     ]
+    },
+    {
+     "etf": "XLY",
+     "name": "Cons. Discretionary",
+     "rs_ratio": 107.73,
+     "rs_momentum": 101.86,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       99.72,
+       103.84
+      ],
+      [
+       102.92,
+       104.48
+      ],
+      [
+       105.77,
+       106.07
+      ],
+      [
+       106.66,
+       103.63
+      ],
+      [
+       107.73,
+       101.86
+      ]
+     ]
+    },
+    {
+     "etf": "XRT",
+     "name": "Retail",
+     "rs_ratio": 108.48,
+     "rs_momentum": 101.15,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       100.26,
+       105.48
+      ],
+      [
+       104.11,
+       105.84
+      ],
+      [
+       107.24,
+       106.96
+      ],
+      [
+       107.39,
+       103.15
+      ],
+      [
+       108.48,
+       101.15
+      ]
+     ]
+    },
+    {
+     "etf": "XLP",
+     "name": "Cons. Staples",
+     "rs_ratio": 111.62,
+     "rs_momentum": 103.32,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       102.92,
+       105.25
+      ],
+      [
+       105.87,
+       104.63
+      ],
+      [
+       108.03,
+       104.97
+      ],
+      [
+       109.59,
+       103.52
+      ],
+      [
+       111.62,
+       103.32
+      ]
+     ]
+    },
+    {
+     "etf": "XLV",
+     "name": "Health Care",
+     "rs_ratio": 109.86,
+     "rs_momentum": 100.2,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       104.7,
+       104.41
+      ],
+      [
+       107.71,
+       104.4
+      ],
+      [
+       109.64,
+       104.72
+      ],
+      [
+       109.59,
+       101.74
+      ],
+      [
+       109.86,
+       100.2
+      ]
+     ]
+    },
+    {
+     "etf": "XLF",
+     "name": "Financials",
+     "rs_ratio": 105.47,
+     "rs_momentum": 101.3,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       98.57,
+       103.8
+      ],
+      [
+       101.76,
+       104.98
+      ],
+      [
+       104.11,
+       105.62
+      ],
+      [
+       104.93,
+       103.12
+      ],
+      [
+       105.47,
+       101.3
+      ]
+     ]
+    },
+    {
+     "etf": "XLI",
+     "name": "Industrials",
+     "rs_ratio": 101.07,
+     "rs_momentum": 102.05,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       95.42,
+       101.58
+      ],
+      [
+       97.7,
+       103.3
+      ],
+      [
+       99.05,
+       103.79
+      ],
+      [
+       100.08,
+       102.43
+      ],
+      [
+       101.07,
+       102.05
+      ]
+     ]
+    },
+    {
+     "etf": "XLE",
+     "name": "Energy",
+     "rs_ratio": 100.48,
+     "rs_momentum": 99.0,
+     "quadrant": "Weakening",
+     "prev_quadrant_1w": "Weakening",
+     "trail": [
+      [
+       107.72,
+       102.93
+      ],
+      [
+       106.04,
+       99.39
+      ],
+      [
+       101.49,
+       94.22
+      ],
+      [
+       101.22,
+       95.46
+      ],
+      [
+       100.48,
+       99.0
+      ]
+     ]
+    },
+    {
+     "etf": "XLB",
+     "name": "Materials",
+     "rs_ratio": 104.12,
+     "rs_momentum": 99.79,
+     "quadrant": "Weakening",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       99.73,
+       104.79
+      ],
+      [
+       102.98,
+       105.34
+      ],
+      [
+       104.34,
+       104.63
+      ],
+      [
+       103.65,
+       100.64
+      ],
+      [
+       104.12,
+       99.79
+      ]
+     ]
+    },
+    {
+     "etf": "XLU",
+     "name": "Utilities",
+     "rs_ratio": 108.36,
+     "rs_momentum": 103.4,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       99.52,
+       105.32
+      ],
+      [
+       102.67,
+       106.08
+      ],
+      [
+       104.8,
+       105.3
+      ],
+      [
+       106.41,
+       103.65
+      ],
+      [
+       108.36,
+       103.4
+      ]
+     ]
+    },
+    {
+     "etf": "XLRE",
+     "name": "Real Estate",
+     "rs_ratio": 106.7,
+     "rs_momentum": 102.42,
+     "quadrant": "Leading",
+     "prev_quadrant_1w": "Leading",
+     "trail": [
+      [
+       97.3,
+       104.27
+      ],
+      [
+       101.13,
+       106.08
+      ],
+      [
+       104.17,
+       107.06
+      ],
+      [
+       105.17,
+       103.99
+      ],
+      [
+       106.7,
+       102.42
+      ]
+     ]
+    },
+    {
+     "etf": "UFO",
+     "name": "Space",
+     "rs_ratio": 95.54,
+     "rs_momentum": 99.7,
+     "quadrant": "Lagging",
+     "prev_quadrant_1w": "Improving",
+     "trail": [
+      [
+       91.97,
+       99.76
+      ],
+      [
+       92.96,
+       102.46
+      ],
+      [
+       95.82,
+       104.19
+      ],
+      [
+       96.69,
+       104.01
+      ],
+      [
+       95.54,
+       99.7
+      ]
+     ]
+    }
+   ],
+   "ratios": [
+    {
+     "pair": "XLY/XLK",
+     "label": "Discretionary vs Tech",
+     "meaning": "money moving from tech into consumer",
+     "vs_own_50dma": 19.457,
+     "chg_20d": 24.897,
+     "chg_60d": 20.985,
+     "pctile_3y": 29.94,
+     "trend": "rising",
+     "crossed_1w": null
+    },
+    {
+     "pair": "XLP/XLK",
+     "label": "Staples vs Tech",
+     "meaning": "defensive rotation out of tech",
+     "vs_own_50dma": 23.578,
+     "chg_20d": 30.309,
+     "chg_60d": 28.314,
+     "pctile_3y": 54.291,
+     "trend": "rising",
+     "crossed_1w": null
+    },
+    {
+     "pair": "XRT/SMH",
+     "label": "Retail vs Semis",
+     "meaning": "consumer cyclicals beating AI hardware",
+     "vs_own_50dma": 30.116,
+     "chg_20d": 38.896,
+     "chg_60d": 34.961,
+     "pctile_3y": 38.124,
+     "trend": "rising",
+     "crossed_1w": null
+    },
+    {
+     "pair": "XLY/XLP",
+     "label": "Discretionary vs Staples",
+     "meaning": "risk-on consumer (falling = defensive)",
+     "vs_own_50dma": -3.551,
+     "chg_20d": -4.153,
+     "chg_60d": -5.712,
+     "pctile_3y": 6.587,
+     "trend": "falling",
+     "crossed_1w": null
+    },
+    {
+     "pair": "RSP/SPY",
+     "label": "Equal vs Cap weight",
+     "meaning": "broadening beyond mega-caps",
+     "vs_own_50dma": 6.134,
+     "chg_20d": 6.922,
+     "chg_60d": 5.52,
+     "pctile_3y": 88.224,
+     "trend": "rising",
+     "crossed_1w": null
+    },
+    {
+     "pair": "SMH/SPY",
+     "label": "Semis vs Market",
+     "meaning": "AI hardware leadership",
+     "vs_own_50dma": -17.276,
+     "chg_20d": -19.806,
+     "chg_60d": -17.846,
+     "pctile_3y": 60.679,
+     "trend": "falling",
+     "crossed_1w": null
+    }
+   ],
+   "leading_defensive": 4,
+   "leading_offensive": 5,
+   "notes": [
+    "Tech/semis/software all Lagging or Weakening vs SPY \u2014 leadership has rotated away from AI.",
+    "Defensive tilt: staples beating discretionary and 4 defensive sectors Leading.",
+    "XLY/XLP at 7th percentile of 3 years \u2014 stretched."
+   ]
+  },
+  "regime": {
+   "score": -8,
+   "posture": "RISK-OFF",
+   "signals": [
+    {
+     "name": "VIX",
+     "points": -2,
+     "why": "VIX 28.3 \u2014 stressed"
+    },
+    {
+     "name": "VIX term",
+     "points": -2,
+     "why": "VIX/VIX3M 1.08 \u2014 backwardation (near-term fear)"
+    },
+    {
+     "name": "VVIX",
+     "points": -1,
+     "why": "VVIX 115 \u2014 vol-of-vol high"
+    },
+    {
+     "name": "SPY trend",
+     "points": -2,
+     "why": "SPY below 200 DMA"
+    },
+    {
+     "name": "Breadth",
+     "points": 0,
+     "why": "52% above 50 DMA \u2014 mixed"
+    },
+    {
+     "name": "Credit",
+     "points": -1,
+     "why": "HYG/IEF -2.5% 20d \u2014 credit risk-off"
+    }
+   ]
+  }
+ },
+ "ai_financing": {
+  "benchmark": "SMH",
+  "rows": [
+   {
+    "ticker": "CRWV",
+    "role": "Neocloud (GPU cloud); Nvidia-backed customer",
+    "price": 42.57,
+    "chg_1d": -0.082,
+    "chg_1w": -10.997,
+    "chg_1m": -28.538,
+    "vs_50dma": -35.222,
+    "vs_200dma": -51.214,
+    "off_high": -69.148,
+    "rs_vs_bench_20d": -7.832,
+    "volume_verdict": "Distribution",
+    "rvol": 1.407,
+    "distribution_days_25": 7
+   },
+   {
+    "ticker": "NBIS",
+    "role": "Neocloud (GPU cloud)",
+    "price": 84.99,
+    "chg_1d": -2.657,
+    "chg_1w": -20.54,
+    "chg_1m": -50.144,
+    "vs_50dma": -51.19,
+    "vs_200dma": -52.716,
+    "off_high": -70.355,
+    "rs_vs_bench_20d": -27.809,
+    "volume_verdict": "Distribution",
+    "rvol": 1.595,
+    "distribution_days_25": 11
+   },
+   {
+    "ticker": "IREN",
+    "role": "Neocloud / ex-bitcoin miner turned AI data centers",
+    "price": 12.85,
+    "chg_1d": -0.772,
+    "chg_1w": -15.682,
+    "chg_1m": -53.171,
+    "vs_50dma": -56.133,
+    "vs_200dma": -68.868,
+    "off_high": -81.058,
+    "rs_vs_bench_20d": -29.864,
+    "volume_verdict": "Distribution",
+    "rvol": 1.317,
+    "distribution_days_25": 10
+   },
+   {
+    "ticker": "ORCL",
+    "role": "AI data-center builder; large OpenAI contract, heavy debt-funded capex",
+    "price": 103.88,
+    "chg_1d": -5.132,
+    "chg_1w": -8.789,
+    "chg_1m": -20.417,
+    "vs_50dma": -20.059,
+    "vs_200dma": -31.458,
+    "off_high": -57.837,
+    "rs_vs_bench_20d": -2.551,
+    "volume_verdict": "Distribution",
+    "rvol": 1.095,
+    "distribution_days_25": 8
+   }
+  ],
+  "score": 5,
+  "level": "HIGH",
+  "basket_avg_1m": -38.067,
+  "basket_avg_off_high": -69.6,
+  "basket_vs_bench_20d": -17.521,
+  "checks": [
+   {
+    "name": "Basket average down 15%+ over 1 month",
+    "on": true,
+    "detail": "avg 1m -38.1%"
+   },
+   {
+    "name": "Most names below their 50-day",
+    "on": true,
+    "detail": "4/4 below 50-day"
+   },
+   {
+    "name": "Basket lagging SMH by 5+ pts (20d)",
+    "on": true,
+    "detail": "-17.5 pts vs SMH"
+   },
+   {
+    "name": "Most names in volume Distribution",
+    "on": true,
+    "detail": "4/4 in Distribution"
+   },
+   {
+    "name": "A name down 30%+ in 1 month",
+    "on": true,
+    "detail": "NBIS -50%, IREN -53%"
+   }
+  ]
+ },
+ "earnings_calendar": [
+  {
+   "ticker": "MRVL",
+   "date": "2026-12-01",
+   "days_until": 5,
+   "holding": true,
+   "planned": false,
+   "why": "Your holding \u2014 AI infra - networking/custom silicon",
+   "eps_est": 1.101,
+   "last_surprise_pct": 0.99,
+   "beats_last4": 4
+  },
+  {
+   "ticker": "AVGO",
+   "date": "2026-12-09",
+   "days_until": 13,
+   "holding": false,
+   "planned": false,
+   "why": "Custom AI chips + networking; read-through for MRVL",
+   "eps_est": 3.83,
+   "last_surprise_pct": 1.74,
+   "beats_last4": 4
+  },
+  {
+   "ticker": "ORCL",
+   "date": "2026-12-14",
+   "days_until": 18,
+   "holding": false,
+   "planned": true,
+   "why": "AI data-center builder; financing-stress bellwether",
+   "eps_est": 1.89,
+   "last_surprise_pct": 10.45,
+   "beats_last4": 4
+  },
+  {
+   "ticker": "MU",
+   "date": "2026-12-17",
+   "days_until": 21,
+   "holding": true,
+   "planned": false,
+   "why": "Your holding \u2014 AI infra - memory",
+   "eps_est": 38.246,
+   "last_surprise_pct": 5.03,
+   "beats_last4": 4
+  },
+  {
+   "ticker": "TSM",
+   "date": "2027-01-14",
+   "days_until": 49,
+   "holding": false,
+   "planned": false,
+   "why": "Makes nearly all AI chips; capacity and demand outlook",
+   "eps_est": 5.164,
+   "last_surprise_pct": 1.67,
+   "beats_last4": 4
+  }
+ ],
+ "recent_earnings": [],
+ "capex": {
+  "fetched": "2026-11-26",
+  "latest_quarter": "2026Q3",
+  "quarters": [
+   "2019Q1",
+   "2019Q2",
+   "2019Q3",
+   "2019Q4",
+   "2020Q1",
+   "2020Q2",
+   "2020Q3",
+   "2020Q4",
+   "2021Q1",
+   "2021Q2",
+   "2021Q3",
+   "2021Q4",
+   "2022Q1",
+   "2022Q2",
+   "2022Q3",
+   "2022Q4",
+   "2023Q1",
+   "2023Q2",
+   "2023Q3",
+   "2023Q4",
+   "2024Q1",
+   "2024Q2",
+   "2024Q3",
+   "2024Q4",
+   "2025Q1",
+   "2025Q2",
+   "2025Q3",
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "capex_q_by_company": {
+   "MSFT": [
+    2.565,
+    4.051,
+    3.385,
+    3.545,
+    3.767,
+    4.744,
+    4.907,
+    4.174,
+    5.089,
+    6.452,
+    5.81,
+    5.865,
+    5.34,
+    6.871,
+    6.283,
+    6.274,
+    6.607,
+    8.943,
+    9.917,
+    9.735,
+    10.952,
+    13.873,
+    14.923,
+    15.804,
+    16.745,
+    17.079,
+    19.394,
+    29.876,
+    30.876,
+    35.802,
+    39.367
+   ],
+   "GOOGL": [
+    4.638,
+    6.126,
+    6.732,
+    6.052,
+    6.005,
+    5.391,
+    5.406,
+    5.479,
+    5.942,
+    5.496,
+    6.819,
+    6.383,
+    9.786,
+    6.828,
+    7.276,
+    7.595,
+    6.289,
+    6.888,
+    8.055,
+    11.019,
+    12.012,
+    13.186,
+    13.061,
+    14.276,
+    17.197,
+    22.446,
+    23.953,
+    27.851,
+    35.674,
+    44.924,
+    51.355
+   ],
+   "AMZN": [
+    3.29,
+    3.562,
+    4.697,
+    5.312,
+    6.795,
+    7.459,
+    11.063,
+    14.823,
+    12.082,
+    14.288,
+    15.748,
+    18.935,
+    14.951,
+    15.724,
+    16.378,
+    16.592,
+    14.207,
+    11.455,
+    12.479,
+    14.588,
+    14.925,
+    17.62,
+    22.62,
+    27.834,
+    25.019,
+    32.183,
+    35.095,
+    39.522,
+    44.203,
+    54.208,
+    77.259
+   ],
+   "META": [
+    3.837,
+    3.633,
+    3.532,
+    4.1,
+    3.558,
+    3.255,
+    3.689,
+    4.661,
+    4.303,
+    4.641,
+    4.346,
+    5.4,
+    5.441,
+    7.572,
+    9.375,
+    8.798,
+    6.823,
+    6.134,
+    6.496,
+    7.592,
+    6.4,
+    8.173,
+    8.258,
+    14.425,
+    12.941,
+    16.538,
+    18.829,
+    21.383,
+    18.997,
+    30.116,
+    33.942
+   ],
+   "ORCL": [
+    0.443,
+    0.413,
+    0.386,
+    0.349,
+    0.396,
+    0.433,
+    0.436,
+    0.568,
+    0.414,
+    0.717,
+    1.062,
+    0.925,
+    1.101,
+    1.423,
+    1.719,
+    2.435,
+    2.628,
+    1.913,
+    1.314,
+    1.08,
+    1.674,
+    2.798,
+    2.303,
+    3.97,
+    5.862,
+    9.08,
+    8.502,
+    12.033,
+    18.635,
+    16.493,
+    28.499
+   ]
+  },
+  "ttm_capex": [
+   66.516,
+   67.763,
+   70.534,
+   70.648,
+   76.396,
+   79.893,
+   86.662,
+   97.009,
+   104.318,
+   114.63,
+   122.914,
+   130.717,
+   139.506,
+   146.33,
+   153.576,
+   157.762,
+   157.697,
+   154.612,
+   151.842,
+   154.162,
+   163.571,
+   183.888,
+   206.792,
+   239.087,
+   270.888,
+   312.564,
+   357.172,
+   411.528,
+   482.149,
+   566.366,
+   691.015
+  ],
+  "ttm_fcf": [
+   109.179,
+   118.866,
+   118.903,
+   126.623,
+   127.372,
+   133.747,
+   138.579,
+   154.922,
+   163.208,
+   167.537,
+   172.042,
+   159.109,
+   154.316,
+   141.285,
+   131.207,
+   130.419,
+   135.872,
+   166.628,
+   205.189,
+   223.329,
+   247.384,
+   244.766,
+   235.03,
+   239.287,
+   223.179,
+   201.563,
+   201.09,
+   191.301,
+   158.39,
+   125.925,
+   32.741
+  ],
+  "ttm_ocf": [
+   175.695,
+   186.629,
+   189.437,
+   197.271,
+   203.768,
+   213.64,
+   225.241,
+   251.931,
+   267.526,
+   282.167,
+   294.956,
+   289.826,
+   293.822,
+   287.615,
+   284.783,
+   288.181,
+   293.569,
+   321.24,
+   357.031,
+   377.491,
+   410.955,
+   428.654,
+   441.822,
+   478.374,
+   494.067,
+   514.127,
+   558.262,
+   602.829,
+   640.539,
+   692.291,
+   723.756
+  ],
+  "capex_growth_yoy": [
+   null,
+   18.233,
+   13.213,
+   3.632,
+   14.854,
+   17.901,
+   22.866,
+   37.313,
+   36.549,
+   43.479,
+   41.831,
+   34.747,
+   33.731,
+   27.654,
+   24.946,
+   20.69,
+   13.04,
+   5.66,
+   -1.129,
+   -2.282,
+   3.725,
+   18.935,
+   36.189,
+   55.088,
+   65.609,
+   69.975,
+   72.72,
+   72.125,
+   77.988,
+   81.2,
+   93.468
+  ],
+  "smh_yoy": [
+   3.924,
+   9.375,
+   14.061,
+   64.451,
+   11.82,
+   40.764,
+   48.422,
+   55.534,
+   109.362,
+   72.818,
+   48.137,
+   42.132,
+   11.367,
+   -21.896,
+   -27.377,
+   -33.532,
+   -1.337,
+   51.162,
+   58.414,
+   73.375,
+   72.002,
+   72.264,
+   70.32,
+   39.1,
+   -5.593,
+   7.448,
+   33.553,
+   49.172,
+   81.866,
+   135.919,
+   87.184
+  ],
+  "per_company": {
+   "MSFT": {
+    "name": "Microsoft",
+    "capex_q": 39.367,
+    "capex_q_prev": 35.802,
+    "capex_q_yoy": 102.985,
+    "capex_ttm": 135.921,
+    "fcf_ttm": 59.957,
+    "capex_to_ocf": 69.391,
+    "fcf_ttm_prev": 78.017
+   },
+   "GOOGL": {
+    "name": "Alphabet",
+    "capex_q": 51.355,
+    "capex_q_prev": 44.924,
+    "capex_q_yoy": 114.399,
+    "capex_ttm": 159.804,
+    "fcf_ttm": 19.747,
+    "capex_to_ocf": 89.002,
+    "fcf_ttm_prev": 73.552
+   },
+   "AMZN": {
+    "name": "Amazon",
+    "capex_q": 77.259,
+    "capex_q_prev": 54.208,
+    "capex_q_yoy": 120.142,
+    "capex_ttm": 215.192,
+    "fcf_ttm": -46.892,
+    "capex_to_ocf": 127.862,
+    "fcf_ttm_prev": 10.56
+   },
+   "META": {
+    "name": "Meta",
+    "capex_q": 33.942,
+    "capex_q_prev": 30.116,
+    "capex_q_yoy": 80.264,
+    "capex_ttm": 104.438,
+    "fcf_ttm": 28.649,
+    "capex_to_ocf": 78.473,
+    "fcf_ttm_prev": 44.841
+   },
+   "ORCL": {
+    "name": "Oracle",
+    "capex_q": 28.499,
+    "capex_q_prev": 16.493,
+    "capex_q_yoy": 235.203,
+    "capex_ttm": 75.66,
+    "fcf_ttm": -28.72,
+    "capex_to_ocf": 161.184,
+    "fcf_ttm_prev": -5.88
+   }
+  },
+  "summary": {
+   "latest_total_capex_q": 230.422,
+   "total_capex_qoq": 26.924,
+   "ttm_capex": 691.015,
+   "ttm_fcf": 32.741,
+   "fcf_yoy": -83.718,
+   "capex_to_ocf": 95.476,
+   "growth_latest": 93.468,
+   "growth_peak": 93.468,
+   "growth_peak_q": "2026Q3",
+   "decel_quarters": 0
+  },
+  "checks": [
+   {
+    "name": "Capex growth decelerating 2+ quarters in a row",
+    "on": false,
+    "detail": "0 straight quarter(s) of slower TTM growth"
+   },
+   {
+    "name": "Capex growth 15+ pts below its peak",
+    "on": false,
+    "detail": "93% now vs 93% peak in 2026Q3"
+   },
+   {
+    "name": "Total quarterly capex fell vs prior quarter",
+    "on": false,
+    "detail": "+26.9% QoQ"
+   },
+   {
+    "name": "2+ companies cut quarterly capex",
+    "on": false,
+    "detail": "0 of 5 lower QoQ"
+   },
+   {
+    "name": "FCF shrinking while capex eats 70%+ of operating cash",
+    "on": true,
+    "detail": "capex = 95% of OCF; FCF -84% YoY"
+   }
+  ],
+  "score": 1,
+  "status": "STILL ACCELERATING / STRONG",
+  "lead_lag": {
+   "corr_by_lag": {
+    "-2": 0.08,
+    "-1": 0.149,
+    "0": 0.229,
+    "1": 0.335,
+    "2": 0.34,
+    "3": 0.381,
+    "4": 0.448,
+    "5": 0.41,
+    "6": 0.384,
+    "7": 0.332,
+    "8": 0.134
+   },
+   "best_lag": 4
+  }
+ },
+ "holdings": [
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "theme": "AI infra - memory",
+   "price": 601.25,
+   "chg_1d": -4.532,
+   "chg_1w": -14.749,
+   "chg_1m": -35.263,
+   "chg_3m": -35.712,
+   "chg_ytd": 110.816,
+   "vs_50dma": -32.852,
+   "vs_200dma": -22.549,
+   "rsi14": 35.684,
+   "atr_pct": 11.806,
+   "rvol20": 133.175,
+   "drawdown_from_52w_high": -50.44,
+   "rs_vs_spy_1m": -28.382,
+   "rs_vs_smh_1m": -10.976,
+   "earnings": {
+    "next_date": "2026-12-17",
+    "days_until": 21,
+    "eps_est": 38.246,
+    "rev_est_b": 61.76,
+    "history": [
+     {
+      "date": "2026-09-30",
+      "hour": 16,
+      "est": 31.82,
+      "actual": 33.42,
+      "surprise_pct": 5.03
+     },
+     {
+      "date": "2026-06-24",
+      "hour": 16,
+      "est": 20.69,
+      "actual": 25.11,
+      "surprise_pct": 21.39
+     },
+     {
+      "date": "2026-03-18",
+      "hour": 16,
+      "est": 9.16,
+      "actual": 12.2,
+      "surprise_pct": 33.21
+     },
+     {
+      "date": "2025-12-17",
+      "hour": 16,
+      "est": 3.96,
+      "actual": 4.78,
+      "surprise_pct": 20.58
+     }
+    ],
+    "beats_last4": 4,
+    "last_date": "2026-09-30"
+   },
+   "volume": {
+    "rvol": 1.746,
+    "volume_last": 52470000.0,
+    "volume_avg50": 30058278.0,
+    "updown_vol_ratio_50d": 0.743,
+    "obv_slope_20d": -0.48,
+    "obv_divergence": null,
+    "cmf20": -0.167,
+    "mfi14": 50.694,
+    "vwap20": 726.448,
+    "vs_vwap20": -17.234,
+    "avwap_from_52w_high": 916.134,
+    "vs_avwap_high": -34.371,
+    "high_date": "2026-06-25",
+    "distribution_days_25": 9,
+    "accumulation_days_25": 4,
+    "biggest_vol_day": "2026-11-05",
+    "biggest_vol_day_move": -17.459,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     546180600.0,
+     570356500.0,
+     605606000.0,
+     579001100.0,
+     602813100.0,
+     576582700.0,
+     554842400.0,
+     527700500.0,
+     548135200.0,
+     527922200.0,
+     550013800.0,
+     585817300.0,
+     613991700.0,
+     643181400.0,
+     621608600.0,
+     643678500.0,
+     664626400.0,
+     642399200.0,
+     662122300.0,
+     693225500.0,
+     738960900.0,
+     711623400.0,
+     693361700.0,
+     671580500.0,
+     702440000.0,
+     672529300.0,
+     652610400.0,
+     628626600.0,
+     599399400.0,
+     571555700.0,
+     610650800.0,
+     580136200.0,
+     605876700.0,
+     585572500.0,
+     606607500.0,
+     574431500.0,
+     595681400.0,
+     618530300.0,
+     641725200.0,
+     672436500.0,
+     650046200.0,
+     619173500.0,
+     589271400.0,
+     610557900.0,
+     574651800.0,
+     496779100.0,
+     541667000.0,
+     573839100.0,
+     545417700.0,
+     582129300.0,
+     554490900.0,
+     526569900.0,
+     499443200.0,
+     465940600.0,
+     438425000.0,
+     403023500.0,
+     343600400.0,
+     393574300.0,
+     354432900.0,
+     301962900.0
+    ],
+    "price_spark": [
+     955.93,
+     958.009,
+     1016.43,
+     1000.103,
+     1027.608,
+     977.256,
+     975.107,
+     923.885,
+     927.454,
+     926.404,
+     977.346,
+     1015.64,
+     1043.796,
+     1095.988,
+     1071.711,
+     1080.36,
+     1082.11,
+     1053.814,
+     1064.912,
+     1064.942,
+     1097.217,
+     1074.721,
+     1063.792,
+     1045.396,
+     1087.829,
+     1035.677,
+     1028.838,
+     988.884,
+     953.04,
+     914.13,
+     931.24,
+     878.84,
+     904.9,
+     896.07,
+     913.67,
+     856.49,
+     877.55,
+     903.7,
+     928.76,
+     983.23,
+     934.27,
+     884.74,
+     833.59,
+     855.1,
+     795.23,
+     656.39,
+     690.0,
+     733.15,
+     725.11,
+     811.3,
+     798.44,
+     778.31,
+     719.02,
+     712.42,
+     705.27,
+     690.44,
+     594.51,
+     707.7,
+     629.79,
+     601.25
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-50% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 28 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "High-volume selloff: 1.7x normal volume on a -4.5% day"
+    },
+    {
+     "level": "warn",
+     "text": "9 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 0,
+    "form144_count": 3
+   }
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "theme": "AI infra - compute",
+   "price": 406.03,
+   "chg_1d": -1.752,
+   "chg_1w": -23.411,
+   "chg_1m": -27.528,
+   "chg_3m": -14.819,
+   "chg_ytd": 89.592,
+   "vs_50dma": -25.954,
+   "vs_200dma": -6.22,
+   "rsi14": 38.013,
+   "atr_pct": 12.922,
+   "rvol20": 133.245,
+   "drawdown_from_52w_high": -37.478,
+   "rs_vs_spy_1m": -20.647,
+   "rs_vs_smh_1m": -3.241,
+   "earnings": {
+    "next_date": "2027-02-02",
+    "days_until": 68,
+    "eps_est": 2.931,
+    "rev_est_b": 17.06,
+    "history": [
+     {
+      "date": "2026-11-03",
+      "hour": 16,
+      "est": 1.95,
+      "actual": 2.09,
+      "surprise_pct": 7.44
+     },
+     {
+      "date": "2026-08-04",
+      "hour": 16,
+      "est": 1.61,
+      "actual": 1.66,
+      "surprise_pct": 3.21
+     },
+     {
+      "date": "2026-05-05",
+      "hour": 16,
+      "est": 1.29,
+      "actual": 1.37,
+      "surprise_pct": 5.82
+     },
+     {
+      "date": "2026-02-03",
+      "hour": 16,
+      "est": 1.32,
+      "actual": 1.53,
+      "surprise_pct": 15.53
+     }
+    ],
+    "beats_last4": 4,
+    "last_date": "2026-11-03"
+   },
+   "volume": {
+    "rvol": 1.655,
+    "volume_last": 51340800.0,
+    "volume_avg50": 31027188.0,
+    "updown_vol_ratio_50d": 1.029,
+    "obv_slope_20d": -0.107,
+    "obv_divergence": null,
+    "cmf20": -0.099,
+    "mfi14": 49.923,
+    "vwap20": 485.425,
+    "vs_vwap20": -16.356,
+    "avwap_from_52w_high": 507.799,
+    "vs_avwap_high": -20.041,
+    "high_date": "2026-10-06",
+    "distribution_days_25": 5,
+    "accumulation_days_25": 6,
+    "biggest_vol_day": "2026-11-19",
+    "biggest_vol_day_move": -7.724,
+    "score": -3,
+    "verdict": "Distribution",
+    "obv_spark": [
+     804032800.0,
+     789164700.0,
+     808843400.0,
+     837009900.0,
+     859162300.0,
+     843156800.0,
+     862183000.0,
+     837372900.0,
+     854506900.0,
+     876824600.0,
+     905289300.0,
+     937156600.0,
+     981650900.0,
+     1009933700.0,
+     993595500.0,
+     1018914400.0,
+     1036546500.0,
+     1014422400.0,
+     997908500.0,
+     1014657600.0,
+     1031792100.0,
+     1051657400.0,
+     1037939900.0,
+     1062185800.0,
+     1043624700.0,
+     1020136500.0,
+     1006403200.0,
+     991023300.0,
+     1008956000.0,
+     986636500.0,
+     957801900.0,
+     935226400.0,
+     955426100.0,
+     940239100.0,
+     958237700.0,
+     930230300.0,
+     945408200.0,
+     962205000.0,
+     982804900.0,
+     1001653500.0,
+     984780200.0,
+     945082700.0,
+     912941700.0,
+     948196800.0,
+     999181600.0,
+     927944200.0,
+     973704000.0,
+     1024965000.0,
+     1072124100.0,
+     1117996900.0,
+     1173408400.0,
+     1124020800.0,
+     1086905200.0,
+     1050610500.0,
+     1084639100.0,
+     1012978400.0,
+     942697500.0,
+     996698100.0,
+     950467700.0,
+     899126900.0
+    ],
+    "price_spark": [
+     457.06,
+     456.16,
+     477.57,
+     505.74,
+     521.1,
+     503.6,
+     516.13,
+     493.41,
+     504.2,
+     512.5,
+     545.09,
+     559.82,
+     615.52,
+     623.77,
+     614.61,
+     629.26,
+     630.63,
+     607.87,
+     607.57,
+     611.76,
+     615.73,
+     633.91,
+     631.75,
+     649.42,
+     645.86,
+     620.68,
+     608.1,
+     594.24,
+     605.53,
+     570.82,
+     562.23,
+     528.75,
+     538.05,
+     534.74,
+     552.72,
+     507.93,
+     516.79,
+     531.28,
+     560.26,
+     578.44,
+     566.42,
+     504.8,
+     466.84,
+     483.9,
+     488.78,
+     404.4,
+     449.04,
+     508.58,
+     515.21,
+     552.9,
+     585.3,
+     534.06,
+     504.28,
+     503.41,
+     530.14,
+     489.19,
+     424.39,
+     453.46,
+     413.27,
+     406.03
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-37% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 21 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "5 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 12,
+    "form144_count": 4
+   }
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "theme": "AI infra - networking/custom silicon",
+   "price": 130.93,
+   "chg_1d": -0.486,
+   "chg_1w": -10.038,
+   "chg_1m": -46.245,
+   "chg_3m": -45.762,
+   "chg_ytd": 54.331,
+   "vs_50dma": -39.101,
+   "vs_200dma": -30.851,
+   "rsi14": 35.12,
+   "atr_pct": 11.662,
+   "rvol20": 140.031,
+   "drawdown_from_52w_high": -58.604,
+   "rs_vs_spy_1m": -39.364,
+   "rs_vs_smh_1m": -21.958,
+   "earnings": {
+    "next_date": "2026-12-01",
+    "days_until": 5,
+    "eps_est": 1.101,
+    "rev_est_b": 3.15,
+    "history": [
+     {
+      "date": "2026-08-27",
+      "hour": 16,
+      "est": 0.93,
+      "actual": 0.94,
+      "surprise_pct": 0.99
+     },
+     {
+      "date": "2026-05-27",
+      "hour": 16,
+      "est": 0.79,
+      "actual": 0.8,
+      "surprise_pct": 0.64
+     },
+     {
+      "date": "2026-03-05",
+      "hour": 16,
+      "est": 0.79,
+      "actual": 0.8,
+      "surprise_pct": 1.05
+     },
+     {
+      "date": "2025-12-02",
+      "hour": 16,
+      "est": 0.74,
+      "actual": 0.76,
+      "surprise_pct": 3.01
+     }
+    ],
+    "beats_last4": 4,
+    "last_date": "2026-08-27"
+   },
+   "volume": {
+    "rvol": 1.12,
+    "volume_last": 28539800.0,
+    "volume_avg50": 25478572.0,
+    "updown_vol_ratio_50d": 0.772,
+    "obv_slope_20d": -0.41,
+    "obv_divergence": null,
+    "cmf20": -0.218,
+    "mfi14": 48.622,
+    "vwap20": 157.817,
+    "vs_vwap20": -17.037,
+    "avwap_from_52w_high": 236.225,
+    "vs_avwap_high": -44.574,
+    "high_date": "2026-06-04",
+    "distribution_days_25": 10,
+    "accumulation_days_25": 6,
+    "biggest_vol_day": "2026-11-05",
+    "biggest_vol_day_move": -16.427,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     938877700.0,
+     957646600.0,
+     978864700.0,
+     999482900.0,
+     1019960800.0,
+     1003493200.0,
+     1020803400.0,
+     998606600.0,
+     1011349500.0,
+     1027726900.0,
+     1048696800.0,
+     1072332400.0,
+     1093798600.0,
+     1113725200.0,
+     1100041600.0,
+     1086616900.0,
+     1099044800.0,
+     1082128400.0,
+     1099227300.0,
+     1111206200.0,
+     1130236400.0,
+     1146141900.0,
+     1133246100.0,
+     1184531600.0,
+     1160709300.0,
+     1131509600.0,
+     1146592400.0,
+     1127488400.0,
+     1145928100.0,
+     1119845100.0,
+     1095944200.0,
+     1074437700.0,
+     1092442200.0,
+     1109187100.0,
+     1123587700.0,
+     1098626200.0,
+     1111666000.0,
+     1126209600.0,
+     1141662400.0,
+     1158004700.0,
+     1115976700.0,
+     1072786600.0,
+     1011319500.0,
+     1050731600.0,
+     1004163500.0,
+     937518200.0,
+     971080300.0,
+     1004848500.0,
+     980110000.0,
+     1014049800.0,
+     992408600.0,
+     968592200.0,
+     945356700.0,
+     972475400.0,
+     952949100.0,
+     922885300.0,
+     882401900.0,
+     919292200.0,
+     891110500.0,
+     862570700.0
+    ],
+    "price_spark": [
+     206.435,
+     208.784,
+     223.501,
+     225.361,
+     234.959,
+     226.91,
+     236.048,
+     218.772,
+     221.652,
+     229.66,
+     240.707,
+     244.197,
+     257.324,
+     262.303,
+     260.843,
+     258.893,
+     261.883,
+     251.845,
+     263.212,
+     264.152,
+     268.021,
+     272.231,
+     271.191,
+     286.947,
+     284.618,
+     274.6,
+     275.28,
+     265.86,
+     268.73,
+     245.28,
+     241.24,
+     227.83,
+     237.09,
+     240.42,
+     244.76,
+     223.47,
+     228.51,
+     233.78,
+     243.57,
+     251.65,
+     218.34,
+     196.4,
+     171.41,
+     171.97,
+     159.8,
+     133.55,
+     141.2,
+     154.6,
+     154.39,
+     168.8,
+     164.45,
+     156.76,
+     145.36,
+     148.74,
+     145.54,
+     138.47,
+     122.28,
+     144.74,
+     131.57,
+     130.93
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-59% off 52-week high"
+    },
+    {
+     "level": "warn",
+     "text": "Earnings in 5 day(s) (2026-12-01) \u2014 event risk; implied move typically ~29%"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 39 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "10 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 7,
+    "form144_count": 2
+   }
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "theme": "Aerospace - launch/space systems",
+   "price": 47.02,
+   "chg_1d": 2.262,
+   "chg_1w": -11.4,
+   "chg_1m": -19.362,
+   "chg_3m": -30.372,
+   "chg_ytd": -32.597,
+   "vs_50dma": -22.152,
+   "vs_200dma": -39.194,
+   "rsi14": 39.837,
+   "atr_pct": 12.063,
+   "rvol20": 118.442,
+   "drawdown_from_52w_high": -68.701,
+   "rs_vs_spy_1m": -12.481,
+   "rs_vs_smh_1m": 4.926,
+   "earnings": {
+    "eps_est": -0.03,
+    "rev_est_b": 0.28,
+    "history": [
+     {
+      "date": "2026-11-09",
+      "hour": 16,
+      "est": -0.07,
+      "actual": -0.12,
+      "surprise_pct": -80.59
+     },
+     {
+      "date": "2026-08-10",
+      "hour": 16,
+      "est": -0.08,
+      "actual": -0.08,
+      "surprise_pct": -4.34
+     },
+     {
+      "date": "2026-05-07",
+      "hour": 16,
+      "est": -0.04,
+      "actual": -0.02,
+      "surprise_pct": 58.2
+     },
+     {
+      "date": "2026-02-26",
+      "hour": 16,
+      "est": -0.1,
+      "actual": -0.09,
+      "surprise_pct": 8.19
+     }
+    ],
+    "beats_last4": 2,
+    "last_date": "2026-11-09",
+    "next_date": "2027-02-25",
+    "days_until": 91
+   },
+   "volume": {
+    "rvol": 0.972,
+    "volume_last": 19815400.0,
+    "volume_avg50": 20391494.0,
+    "updown_vol_ratio_50d": 0.828,
+    "obv_slope_20d": -0.086,
+    "obv_divergence": null,
+    "cmf20": -0.068,
+    "mfi14": 49.331,
+    "vwap20": 54.373,
+    "vs_vwap20": -13.523,
+    "avwap_from_52w_high": 78.163,
+    "vs_avwap_high": -39.843,
+    "high_date": "2026-05-27",
+    "distribution_days_25": 8,
+    "accumulation_days_25": 5,
+    "biggest_vol_day": "2026-11-05",
+    "biggest_vol_day_move": -12.183,
+    "score": -3,
+    "verdict": "Distribution",
+    "obv_spark": [
+     311641400.0,
+     330554600.0,
+     345506600.0,
+     369884700.0,
+     343405900.0,
+     324449700.0,
+     339841100.0,
+     325391800.0,
+     345840500.0,
+     363584100.0,
+     385540100.0,
+     353241500.0,
+     379280200.0,
+     401329000.0,
+     382070300.0,
+     407375200.0,
+     426235600.0,
+     411223200.0,
+     391538500.0,
+     369109900.0,
+     392422500.0,
+     419261800.0,
+     400154000.0,
+     427183200.0,
+     406682500.0,
+     383619000.0,
+     368684400.0,
+     354185400.0,
+     338596900.0,
+     313287800.0,
+     264724400.0,
+     240676200.0,
+     257753300.0,
+     240808100.0,
+     258665900.0,
+     241991400.0,
+     255435300.0,
+     268106400.0,
+     289447800.0,
+     301851900.0,
+     316477700.0,
+     299868300.0,
+     283424200.0,
+     297586800.0,
+     278815600.0,
+     242030700.0,
+     262906900.0,
+     294903700.0,
+     327024600.0,
+     351457000.0,
+     337933100.0,
+     324624400.0,
+     310824500.0,
+     296614500.0,
+     281896800.0,
+     266360500.0,
+     244814300.0,
+     263342800.0,
+     247610000.0,
+     267425400.0
+    ],
+    "price_spark": [
+     63.1,
+     63.81,
+     64.26,
+     65.87,
+     63.07,
+     61.96,
+     62.95,
+     62.55,
+     63.55,
+     63.7,
+     67.82,
+     64.57,
+     69.89,
+     71.98,
+     70.31,
+     73.61,
+     73.95,
+     72.19,
+     69.7,
+     69.68,
+     70.46,
+     73.92,
+     73.02,
+     75.06,
+     71.92,
+     68.4,
+     68.21,
+     65.71,
+     64.22,
+     59.18,
+     55.25,
+     50.84,
+     51.36,
+     50.9,
+     53.67,
+     51.22,
+     52.6,
+     53.82,
+     58.31,
+     58.6,
+     59.1,
+     54.73,
+     52.07,
+     54.43,
+     52.37,
+     45.99,
+     53.07,
+     58.86,
+     62.71,
+     66.15,
+     64.07,
+     61.53,
+     57.37,
+     55.05,
+     53.07,
+     50.99,
+     45.42,
+     49.63,
+     45.98,
+     47.02
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-69% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 12 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "8 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 8,
+    "form144_count": 9
+   }
+  },
+  {
+   "ticker": "RDW",
+   "name": "Redwire",
+   "theme": "Aerospace - space infrastructure",
+   "price": 5.89,
+   "chg_1d": -0.169,
+   "chg_1w": -13.636,
+   "chg_1m": -33.746,
+   "chg_3m": -47.737,
+   "chg_ytd": -22.5,
+   "vs_50dma": -33.523,
+   "vs_200dma": -45.041,
+   "rsi14": 35.397,
+   "atr_pct": 12.183,
+   "rvol20": 141.721,
+   "drawdown_from_52w_high": -77.259,
+   "rs_vs_spy_1m": -26.865,
+   "rs_vs_smh_1m": -9.458,
+   "earnings": {
+    "eps_est": -0.07,
+    "rev_est_b": 0.14,
+    "history": [
+     {
+      "date": "2026-11-04",
+      "hour": 16,
+      "est": -0.09,
+      "actual": -0.06,
+      "surprise_pct": 35.14
+     },
+     {
+      "date": "2026-08-05",
+      "hour": 16,
+      "est": -0.13,
+      "actual": -0.09,
+      "surprise_pct": 30.77
+     },
+     {
+      "date": "2026-05-06",
+      "hour": 16,
+      "est": -0.17,
+      "actual": -0.12,
+      "surprise_pct": 28.47
+     },
+     {
+      "date": "2026-02-25",
+      "hour": 16,
+      "est": -0.16,
+      "actual": -0.22,
+      "surprise_pct": -37.56
+     }
+    ],
+    "beats_last4": 3,
+    "last_date": "2026-11-04",
+    "next_date": "2027-02-24",
+    "days_until": 90
+   },
+   "volume": {
+    "rvol": 0.958,
+    "volume_last": 12634900.0,
+    "volume_avg50": 13184218.0,
+    "updown_vol_ratio_50d": 0.711,
+    "obv_slope_20d": -0.315,
+    "obv_divergence": null,
+    "cmf20": -0.21,
+    "mfi14": 48.233,
+    "vwap20": 7.271,
+    "vs_vwap20": -18.99,
+    "avwap_from_52w_high": 13.039,
+    "vs_avwap_high": -54.829,
+    "high_date": "2026-05-28",
+    "distribution_days_25": 8,
+    "accumulation_days_25": 3,
+    "biggest_vol_day": "2026-11-05",
+    "biggest_vol_day_move": -19.819,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     256963300.0,
+     268846200.0,
+     277797500.0,
+     293095400.0,
+     280628200.0,
+     294573500.0,
+     282583600.0,
+     272922200.0,
+     283231100.0,
+     292816000.0,
+     305792800.0,
+     274059600.0,
+     288061600.0,
+     300640600.0,
+     288012300.0,
+     302428700.0,
+     315764500.0,
+     303897100.0,
+     290102800.0,
+     278160800.0,
+     290747600.0,
+     306111600.0,
+     288095000.0,
+     307006300.0,
+     292887800.0,
+     281732500.0,
+     272560800.0,
+     263887500.0,
+     254077900.0,
+     241698800.0,
+     257776200.0,
+     246004900.0,
+     255353300.0,
+     242915300.0,
+     255473500.0,
+     244395000.0,
+     254464100.0,
+     246436200.0,
+     259524200.0,
+     268535500.0,
+     278057800.0,
+     266125100.0,
+     253396400.0,
+     265639800.0,
+     247840200.0,
+     221669400.0,
+     236607600.0,
+     256431700.0,
+     243737400.0,
+     254456800.0,
+     242887500.0,
+     232022600.0,
+     222716300.0,
+     211727700.0,
+     222076500.0,
+     209450400.0,
+     190426300.0,
+     203666600.0,
+     193512000.0,
+     180877100.0
+    ],
+    "price_spark": [
+     10.33,
+     10.37,
+     10.53,
+     11.23,
+     10.7,
+     10.87,
+     10.62,
+     10.49,
+     10.75,
+     10.79,
+     11.55,
+     10.74,
+     11.6,
+     11.76,
+     11.27,
+     11.6,
+     11.62,
+     11.2,
+     10.73,
+     10.44,
+     10.57,
+     10.88,
+     10.43,
+     10.62,
+     10.24,
+     9.76,
+     9.58,
+     9.22,
+     9.16,
+     8.62,
+     8.91,
+     8.39,
+     8.46,
+     8.3,
+     8.56,
+     8.14,
+     8.36,
+     8.32,
+     8.89,
+     9.01,
+     9.16,
+     8.39,
+     7.83,
+     8.12,
+     7.72,
+     6.19,
+     7.21,
+     8.15,
+     8.13,
+     8.4,
+     8.03,
+     7.73,
+     7.05,
+     6.78,
+     6.82,
+     6.51,
+     5.65,
+     6.42,
+     5.9,
+     5.89
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-77% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 27 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "8 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 2,
+    "form144_count": 0
+   }
+  },
+  {
+   "ticker": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "theme": "Semis ETF",
+   "price": 422.46,
+   "chg_1d": -1.005,
+   "chg_1w": -8.069,
+   "chg_1m": -24.288,
+   "chg_3m": -26.272,
+   "chg_ytd": 17.308,
+   "vs_50dma": -21.928,
+   "vs_200dma": -19.631,
+   "rsi14": 36.935,
+   "atr_pct": 7.656,
+   "rvol20": 93.422,
+   "drawdown_from_52w_high": -36.844,
+   "rs_vs_spy_1m": -17.407,
+   "rs_vs_smh_1m": 0.0,
+   "earnings": {},
+   "volume": {
+    "rvol": 1.388,
+    "volume_last": 14007200.0,
+    "volume_avg50": 10089092.0,
+    "updown_vol_ratio_50d": 0.557,
+    "obv_slope_20d": -0.442,
+    "obv_divergence": null,
+    "cmf20": -0.2,
+    "mfi14": 45.302,
+    "vwap20": 471.631,
+    "vs_vwap20": -10.426,
+    "avwap_from_52w_high": 550.163,
+    "vs_avwap_high": -23.212,
+    "high_date": "2026-06-22",
+    "distribution_days_25": 8,
+    "accumulation_days_25": 3,
+    "biggest_vol_day": "2026-11-05",
+    "biggest_vol_day_move": -11.212,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     93169900.0,
+     98793400.0,
+     108244600.0,
+     116544900.0,
+     120003200.0,
+     113382200.0,
+     118581500.0,
+     107953600.0,
+     114067300.0,
+     120066100.0,
+     126230300.0,
+     132526800.0,
+     142412800.0,
+     149043900.0,
+     142927500.0,
+     137282100.0,
+     141938700.0,
+     136114800.0,
+     141786300.0,
+     146209900.0,
+     151314900.0,
+     158639800.0,
+     162238500.0,
+     157173900.0,
+     149991000.0,
+     138787500.0,
+     133272500.0,
+     127012300.0,
+     118979200.0,
+     107042000.0,
+     91952000.0,
+     73564400.0,
+     81743100.0,
+     74233200.0,
+     81968600.0,
+     66716600.0,
+     74177900.0,
+     84366100.0,
+     92433200.0,
+     98989300.0,
+     92971800.0,
+     75369800.0,
+     66504000.0,
+     75599800.0,
+     62185900.0,
+     33225300.0,
+     50086700.0,
+     64935200.0,
+     54719200.0,
+     70103300.0,
+     59893000.0,
+     47492800.0,
+     37454500.0,
+     25203400.0,
+     18035000.0,
+     7444200.0,
+     -16048800.0,
+     3146100.0,
+     -11730500.0,
+     -25737700.0
+    ],
+    "price_spark": [
+     550.48,
+     552.6,
+     567.01,
+     573.73,
+     574.29,
+     560.28,
+     568.53,
+     541.5,
+     542.11,
+     545.56,
+     560.61,
+     573.0,
+     596.03,
+     607.46,
+     601.41,
+     600.52,
+     606.56,
+     600.01,
+     606.9,
+     609.0,
+     617.81,
+     630.6,
+     633.9,
+     632.5,
+     625.03,
+     607.27,
+     603.33,
+     590.99,
+     588.12,
+     564.74,
+     558.84,
+     539.79,
+     548.46,
+     546.36,
+     556.7,
+     523.35,
+     527.2,
+     541.62,
+     557.98,
+     567.67,
+     561.67,
+     522.49,
+     508.31,
+     518.52,
+     504.27,
+     447.73,
+     463.96,
+     487.41,
+     483.63,
+     506.96,
+     501.73,
+     486.75,
+     461.9,
+     460.1,
+     459.54,
+     447.48,
+     400.06,
+     460.18,
+     426.75,
+     422.46
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-37% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 17 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "8 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 0,
+    "form144_count": 0
+   }
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "theme": "AI software - enterprise workflow",
+   "price": 92.16,
+   "chg_1d": 0.458,
+   "chg_1w": 1.733,
+   "chg_1m": -40.457,
+   "chg_3m": -33.425,
+   "chg_ytd": -39.839,
+   "vs_50dma": -26.219,
+   "vs_200dma": -18.492,
+   "rsi14": 30.999,
+   "atr_pct": 4.968,
+   "rvol20": 103.329,
+   "drawdown_from_52w_high": -46.881,
+   "rs_vs_spy_1m": -33.576,
+   "rs_vs_smh_1m": -16.17,
+   "earnings": {
+    "next_date": "2027-01-27",
+    "days_until": 62,
+    "eps_est": 1.072,
+    "rev_est_b": 4.37,
+    "history": [
+     {
+      "date": "2026-10-28",
+      "hour": 16,
+      "est": 1.02,
+      "actual": 1.0,
+      "surprise_pct": -2.26
+     },
+     {
+      "date": "2026-07-22",
+      "hour": 16,
+      "est": 0.86,
+      "actual": 0.9,
+      "surprise_pct": 5.05
+     },
+     {
+      "date": "2026-04-22",
+      "hour": 16,
+      "est": 0.97,
+      "actual": 0.97,
+      "surprise_pct": 0.36
+     },
+     {
+      "date": "2026-01-28",
+      "hour": 16,
+      "est": 0.89,
+      "actual": 0.92,
+      "surprise_pct": 3.95
+     }
+    ],
+    "beats_last4": 3,
+    "last_date": "2026-10-28"
+   },
+   "volume": {
+    "rvol": 0.997,
+    "volume_last": 15479100.0,
+    "volume_avg50": 15527226.0,
+    "updown_vol_ratio_50d": 0.586,
+    "obv_slope_20d": -0.403,
+    "obv_divergence": null,
+    "cmf20": -0.388,
+    "mfi14": 24.17,
+    "vwap20": 101.976,
+    "vs_vwap20": -9.626,
+    "avwap_from_52w_high": 112.541,
+    "vs_avwap_high": -18.11,
+    "high_date": "2025-12-11",
+    "distribution_days_25": 9,
+    "accumulation_days_25": 2,
+    "biggest_vol_day": "2026-10-29",
+    "biggest_vol_day_move": -26.95,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     140123300.0,
+     158296100.0,
+     145791000.0,
+     131176900.0,
+     120502200.0,
+     134354400.0,
+     145084400.0,
+     162586200.0,
+     147881700.0,
+     138026100.0,
+     128168400.0,
+     108917800.0,
+     119810800.0,
+     107230100.0,
+     118596300.0,
+     109017600.0,
+     100778000.0,
+     88842000.0,
+     78761700.0,
+     87794500.0,
+     98011800.0,
+     89152000.0,
+     96988100.0,
+     106464700.0,
+     98433900.0,
+     110268300.0,
+     116556100.0,
+     106923200.0,
+     93709300.0,
+     107082200.0,
+     124711200.0,
+     109182100.0,
+     118746300.0,
+     129543000.0,
+     142608200.0,
+     160015100.0,
+     171115900.0,
+     156376800.0,
+     142895700.0,
+     114109400.0,
+     37682200.0,
+     2448700.0,
+     26899400.0,
+     41510200.0,
+     21344700.0,
+     -3733200.0,
+     -18858500.0,
+     -5805500.0,
+     -24801200.0,
+     -10201200.0,
+     -21093000.0,
+     -12621200.0,
+     -25321300.0,
+     -49296100.0,
+     -69219600.0,
+     -90320600.0,
+     -109979600.0,
+     -94307900.0,
+     -81612000.0,
+     -66132900.0
+    ],
+    "price_spark": [
+     136.72,
+     145.59,
+     141.26,
+     134.21,
+     131.11,
+     131.17,
+     132.53,
+     142.35,
+     141.9,
+     139.82,
+     138.47,
+     135.47,
+     137.68,
+     137.0,
+     140.78,
+     137.78,
+     135.62,
+     131.45,
+     129.94,
+     134.01,
+     137.76,
+     134.38,
+     136.08,
+     137.97,
+     137.87,
+     139.75,
+     140.86,
+     140.32,
+     138.61,
+     139.98,
+     148.57,
+     141.97,
+     145.36,
+     149.54,
+     153.12,
+     157.0,
+     158.96,
+     158.18,
+     154.78,
+     150.13,
+     109.67,
+     105.12,
+     106.01,
+     109.16,
+     108.81,
+     102.36,
+     101.97,
+     102.76,
+     99.61,
+     102.76,
+     100.66,
+     102.25,
+     99.37,
+     92.9,
+     90.59,
+     88.87,
+     87.61,
+     91.72,
+     91.74,
+     92.16
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-47% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 34 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "9 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 24,
+    "form144_count": 3
+   }
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet (Class C)",
+   "theme": "AI hyperscaler - cloud/TPU/search",
+   "price": 270.98,
+   "chg_1d": -2.025,
+   "chg_1w": -2.944,
+   "chg_1m": -14.471,
+   "chg_3m": -19.707,
+   "chg_ytd": -13.477,
+   "vs_50dma": -14.053,
+   "vs_200dma": -18.84,
+   "rsi14": 36.136,
+   "atr_pct": 4.097,
+   "rvol20": 55.908,
+   "drawdown_from_52w_high": -32.007,
+   "rs_vs_spy_1m": -7.591,
+   "rs_vs_smh_1m": 9.816,
+   "earnings": {
+    "next_date": "2027-02-03",
+    "days_until": 69,
+    "eps_est": 3.253,
+    "rev_est_b": 142.33,
+    "history": [
+     {
+      "date": "2026-10-28",
+      "hour": 16,
+      "est": 2.98,
+      "actual": 2.67,
+      "surprise_pct": -10.53
+     },
+     {
+      "date": "2026-07-22",
+      "hour": 16,
+      "est": 2.91,
+      "actual": 2.85,
+      "surprise_pct": -2.15
+     },
+     {
+      "date": "2026-04-29",
+      "hour": 16,
+      "est": 2.63,
+      "actual": 2.76,
+      "surprise_pct": 4.95
+     },
+     {
+      "date": "2026-02-04",
+      "hour": 16,
+      "est": 2.64,
+      "actual": 2.82,
+      "surprise_pct": 6.78
+     }
+    ],
+    "beats_last4": 2,
+    "last_date": "2026-10-28"
+   },
+   "volume": {
+    "rvol": 1.254,
+    "volume_last": 27832500.0,
+    "volume_avg50": 22186176.0,
+    "updown_vol_ratio_50d": 0.787,
+    "obv_slope_20d": -0.324,
+    "obv_divergence": null,
+    "cmf20": -0.242,
+    "mfi14": 42.923,
+    "vwap20": 281.337,
+    "vs_vwap20": -3.681,
+    "avwap_from_52w_high": 335.758,
+    "vs_avwap_high": -19.293,
+    "high_date": "2026-05-13",
+    "distribution_days_25": 8,
+    "accumulation_days_25": 6,
+    "biggest_vol_day": "2026-10-29",
+    "biggest_vol_day_move": -12.293,
+    "score": -4,
+    "verdict": "Distribution",
+    "obv_spark": [
+     -423324200.0,
+     -410465900.0,
+     -423166400.0,
+     -409016100.0,
+     -428343000.0,
+     -411924100.0,
+     -396103400.0,
+     -373619000.0,
+     -386980000.0,
+     -399849700.0,
+     -384534000.0,
+     -350425100.0,
+     -332172900.0,
+     -352338000.0,
+     -375621400.0,
+     -359656400.0,
+     -345797700.0,
+     -359668500.0,
+     -373670800.0,
+     -349430700.0,
+     -369475700.0,
+     -351977800.0,
+     -337995600.0,
+     -324818200.0,
+     -313473500.0,
+     -327460500.0,
+     -316317600.0,
+     -304463400.0,
+     -290018300.0,
+     -310124700.0,
+     -293699000.0,
+     -310739300.0,
+     -298018700.0,
+     -312809000.0,
+     -332107100.0,
+     -353201200.0,
+     -364057700.0,
+     -381047100.0,
+     -363260700.0,
+     -327904800.0,
+     -421038700.0,
+     -466155200.0,
+     -495387000.0,
+     -472014700.0,
+     -440305500.0,
+     -481455400.0,
+     -456835200.0,
+     -432795200.0,
+     -447930800.0,
+     -429563300.0,
+     -407377000.0,
+     -425902700.0,
+     -447147100.0,
+     -467649900.0,
+     -445807400.0,
+     -475066400.0,
+     -513530500.0,
+     -482087500.0,
+     -506179600.0,
+     -534012100.0
+    ],
+    "price_spark": [
+     333.563,
+     338.86,
+     335.31,
+     335.38,
+     328.38,
+     330.39,
+     335.45,
+     345.71,
+     341.43,
+     339.36,
+     343.68,
+     344.41,
+     350.87,
+     347.41,
+     334.98,
+     339.01,
+     341.08,
+     339.16,
+     337.32,
+     340.74,
+     334.93,
+     340.35,
+     343.83,
+     344.59,
+     347.37,
+     344.86,
+     347.86,
+     348.97,
+     349.52,
+     343.65,
+     344.91,
+     336.91,
+     340.16,
+     336.4,
+     330.95,
+     320.76,
+     317.28,
+     314.19,
+     316.83,
+     321.89,
+     282.32,
+     278.22,
+     278.04,
+     278.27,
+     287.3,
+     281.74,
+     283.93,
+     286.01,
+     284.92,
+     290.63,
+     295.35,
+     292.52,
+     281.26,
+     277.6,
+     279.2,
+     271.02,
+     264.0,
+     279.53,
+     276.58,
+     270.98
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-32% off 52-week high"
+    },
+    {
+     "level": "warn",
+     "text": "8 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": false,
+   "insider_activity_30d": {
+    "form4_count": 10,
+    "form144_count": 5
+   }
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "theme": "AI cloud - OCI data centers",
+   "price": 103.88,
+   "chg_1d": -5.132,
+   "chg_1w": -8.789,
+   "chg_1m": -20.417,
+   "chg_3m": -31.378,
+   "chg_ytd": -45.991,
+   "vs_50dma": -20.059,
+   "vs_200dma": -31.458,
+   "rsi14": 37.781,
+   "atr_pct": 8.006,
+   "rvol20": 87.28,
+   "drawdown_from_52w_high": -57.837,
+   "rs_vs_spy_1m": -13.536,
+   "rs_vs_smh_1m": 3.871,
+   "earnings": {
+    "next_date": "2026-12-14",
+    "days_until": 18,
+    "eps_est": 1.89,
+    "rev_est_b": 21.33,
+    "history": [
+     {
+      "date": "2026-09-10",
+      "hour": 16,
+      "est": 1.74,
+      "actual": 1.92,
+      "surprise_pct": 10.45
+     },
+     {
+      "date": "2026-06-10",
+      "hour": 16,
+      "est": 1.96,
+      "actual": 2.11,
+      "surprise_pct": 7.52
+     },
+     {
+      "date": "2026-03-10",
+      "hour": 16,
+      "est": 1.69,
+      "actual": 1.79,
+      "surprise_pct": 5.69
+     },
+     {
+      "date": "2025-12-10",
+      "hour": 16,
+      "est": 1.64,
+      "actual": 2.26,
+      "surprise_pct": 38.04
+     }
+    ],
+    "beats_last4": 4,
+    "last_date": "2026-09-10"
+   },
+   "volume": {
+    "rvol": 1.095,
+    "volume_last": 38324600.0,
+    "volume_avg50": 34997448.0,
+    "updown_vol_ratio_50d": 0.706,
+    "obv_slope_20d": -0.374,
+    "obv_divergence": null,
+    "cmf20": -0.216,
+    "mfi14": 26.664,
+    "vwap20": 120.247,
+    "vs_vwap20": -13.611,
+    "avwap_from_52w_high": 142.941,
+    "vs_avwap_high": -27.326,
+    "high_date": "2026-06-01",
+    "distribution_days_25": 8,
+    "accumulation_days_25": 4,
+    "biggest_vol_day": "2026-11-04",
+    "biggest_vol_day_move": -1.949,
+    "score": -5,
+    "verdict": "Distribution",
+    "obv_spark": [
+     -528322800.0,
+     -503221100.0,
+     -476709800.0,
+     -439047000.0,
+     -466511600.0,
+     -523336300.0,
+     -603774900.0,
+     -645934600.0,
+     -677487300.0,
+     -643120900.0,
+     -615378500.0,
+     -654703400.0,
+     -632285100.0,
+     -601025100.0,
+     -623707400.0,
+     -680336800.0,
+     -704007800.0,
+     -740067900.0,
+     -694358200.0,
+     -716679800.0,
+     -691220700.0,
+     -655811400.0,
+     -637741800.0,
+     -617700200.0,
+     -633439600.0,
+     -675852200.0,
+     -650322300.0,
+     -671855400.0,
+     -645529600.0,
+     -698043200.0,
+     -666661100.0,
+     -702770200.0,
+     -679021000.0,
+     -652269200.0,
+     -678598300.0,
+     -715218400.0,
+     -695995000.0,
+     -719003500.0,
+     -692976800.0,
+     -611043000.0,
+     -650409900.0,
+     -691462800.0,
+     -750212100.0,
+     -665916700.0,
+     -777744800.0,
+     -834620700.0,
+     -787017600.0,
+     -759292800.0,
+     -782687200.0,
+     -743891000.0,
+     -766485200.0,
+     -789075600.0,
+     -809221800.0,
+     -835135200.0,
+     -850529900.0,
+     -878311100.0,
+     -926101500.0,
+     -885554800.0,
+     -906629100.0,
+     -944953700.0
+    ],
+    "price_spark": [
+     145.213,
+     153.472,
+     158.195,
+     161.921,
+     161.034,
+     152.376,
+     149.726,
+     144.256,
+     139.833,
+     142.632,
+     150.035,
+     147.066,
+     148.013,
+     148.65,
+     144.027,
+     139.026,
+     136.595,
+     132.111,
+     137.282,
+     136.794,
+     137.561,
+     141.776,
+     141.955,
+     144.237,
+     143.031,
+     135.19,
+     141.4,
+     137.39,
+     143.2,
+     130.55,
+     134.47,
+     128.23,
+     129.59,
+     131.14,
+     129.13,
+     125.54,
+     126.16,
+     126.06,
+     130.53,
+     144.54,
+     139.56,
+     130.67,
+     119.22,
+     126.19,
+     123.73,
+     115.16,
+     116.1,
+     119.79,
+     117.98,
+     128.38,
+     127.11,
+     125.35,
+     119.09,
+     115.0,
+     113.89,
+     110.57,
+     101.19,
+     113.68,
+     109.5,
+     103.88
+    ]
+   },
+   "flags": [
+    {
+     "level": "alert",
+     "text": "Below 200 DMA \u2014 long-term trend broken"
+    },
+    {
+     "level": "alert",
+     "text": "-58% off 52-week high"
+    },
+    {
+     "level": "info",
+     "text": "Lagging SPY by 14 pts over 1 month"
+    },
+    {
+     "level": "warn",
+     "text": "8 distribution days in 25 sessions \u2014 institutional selling"
+    }
+   ],
+   "planned": true,
+   "insider_activity_30d": {
+    "form4_count": 5,
+    "form144_count": 0
+   }
+  }
+ ],
+ "portfolio": {
+  "weights": {
+   "MU": 12.5,
+   "AMD": 12.5,
+   "MRVL": 12.5,
+   "RKLB": 12.5,
+   "RDW": 12.5,
+   "SMH": 12.5,
+   "NOW": 12.5,
+   "GOOG": 12.5
+  },
+  "weights_assumed_equal": true,
+  "theme_exposure_pct": {
+   "AI infra / Semis": 50.0,
+   "Aerospace": 25.0,
+   "AI software": 12.5,
+   "AI hyperscaler": 12.5
+  },
+  "avg_pairwise_corr_3m": 0.578,
+  "beta_vs_spy_3m": 2.739,
+  "port_rvol_20d": 48.924,
+  "corr_matrix": {
+   "MU": {
+    "MU": 1.0,
+    "AMD": 0.8,
+    "MRVL": 0.85,
+    "RKLB": 0.68,
+    "RDW": 0.78,
+    "SMH": 0.9,
+    "NOW": 0.28,
+    "GOOG": 0.36
+   },
+   "AMD": {
+    "MU": 0.8,
+    "AMD": 1.0,
+    "MRVL": 0.82,
+    "RKLB": 0.8,
+    "RDW": 0.85,
+    "SMH": 0.92,
+    "NOW": 0.14,
+    "GOOG": 0.42
+   },
+   "MRVL": {
+    "MU": 0.85,
+    "AMD": 0.82,
+    "MRVL": 1.0,
+    "RKLB": 0.72,
+    "RDW": 0.73,
+    "SMH": 0.88,
+    "NOW": 0.42,
+    "GOOG": 0.54
+   },
+   "RKLB": {
+    "MU": 0.68,
+    "AMD": 0.8,
+    "MRVL": 0.72,
+    "RKLB": 1.0,
+    "RDW": 0.89,
+    "SMH": 0.82,
+    "NOW": 0.06,
+    "GOOG": 0.19
+   },
+   "RDW": {
+    "MU": 0.78,
+    "AMD": 0.85,
+    "MRVL": 0.73,
+    "RKLB": 0.89,
+    "RDW": 1.0,
+    "SMH": 0.87,
+    "NOW": 0.11,
+    "GOOG": 0.18
+   },
+   "SMH": {
+    "MU": 0.9,
+    "AMD": 0.92,
+    "MRVL": 0.88,
+    "RKLB": 0.82,
+    "RDW": 0.87,
+    "SMH": 1.0,
+    "NOW": 0.14,
+    "GOOG": 0.32
+   },
+   "NOW": {
+    "MU": 0.28,
+    "AMD": 0.14,
+    "MRVL": 0.42,
+    "RKLB": 0.06,
+    "RDW": 0.11,
+    "SMH": 0.14,
+    "NOW": 1.0,
+    "GOOG": 0.71
+   },
+   "GOOG": {
+    "MU": 0.36,
+    "AMD": 0.42,
+    "MRVL": 0.54,
+    "RKLB": 0.19,
+    "RDW": 0.18,
+    "SMH": 0.32,
+    "NOW": 0.71,
+    "GOOG": 1.0
+   }
+  }
+ },
+ "filings": {
+  "MU": [
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000195004726011002/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000195004726011000/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-09",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000195004726010899/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-05",
+    "what": "Exec/director change",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
+   }
+  ],
+  "AMD": [
+   {
+    "form": "8-K",
+    "date": "2026-11-20",
+    "what": "5.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000215/xslF345X06/wk-form4_1795122423.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-18",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/xslF345X06/wk-form4_1795036763.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000211/xslF345X06/wk-form4_1794950949.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000209/xslF345X06/wk-form4_1794950650.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000207/xslF345X06/wk-form4_1794950524.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000205/xslF345X06/wk-form4_1794950405.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000203/xslF345X06/wk-form4_1794950257.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000201/xslF345X06/wk-form4_1794950130.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000199/xslF345X06/wk-form4_1794949930.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-17",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000195004726011199/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/xslF345X06/wk-form4_1794870238.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-16",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000195004726011155/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-16",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000195004726011119/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-13",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000195/xslF345X06/wk-form4_1794604681.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-13",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000193/xslF345X06/wk-form4_1794604616.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000195004726010998/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "what": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-03",
+    "what": "Earnings results, Reg FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+   }
+  ],
+  "MRVL": [
+   {
+    "form": "4",
+    "date": "2026-11-24",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026075833/xslF345X06/wk-form4_1795563420.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026074618/xslF345X06/wk-form4_1794960225.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026074462/xslF345X06/wk-form4_1794947404.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-16",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000195824426000721/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026074228/xslF345X06/wk-form4_1794865144.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026074226/xslF345X06/wk-form4_1794865102.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026074222/xslF345X06/wk-form4_1794865053.xml"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-12",
+    "what": "Exec/director change",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000026/mrvl-20261111.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-03",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026069600/xslF345X06/wk-form4_1793741924.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-02",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000195004726010538/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-02",
+    "what": "Material agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-02",
+    "what": "Earnings results, Reg FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm"
+   }
+  ],
+  "RKLB": [
+   {
+    "form": "4",
+    "date": "2026-11-25",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000157/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-25",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000156/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-25",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000155/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-25",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000154/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-25",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000153/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-25",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000195004726011541/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-25",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000195004726011532/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-23",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000152/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-23",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000151/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-23",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000150/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-23",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000149/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-23",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000148/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-18",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000147/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "10-Q",
+    "date": "2026-11-09",
+    "what": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-09",
+    "what": "Earnings results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-03",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000145/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-03",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000144/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-02",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000195004726010592/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-02",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000195004726010566/xsl144X01/primary_doc.xml"
+   }
+  ],
+  "RDW": [
+   {
+    "form": "4",
+    "date": "2026-11-23",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000146/xslF345X06/wk-form4_1795468158.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000144/xslF345X06/wk-form4_1794953782.xml"
+   },
+   {
+    "form": "10-Q",
+    "date": "2026-11-05",
+    "what": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000142/rdw-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-04",
+    "what": "Earnings results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/rdw-20261104.htm"
+   }
+  ],
+  "NOW": [
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000133494426000042/xslF345X06/wk-form4_1795122675.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000166742226000044/xslF345X06/wk-form4_1795122670.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539126000038/xslF345X06/wk-form4_1795122662.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960926000043/xslF345X06/wk-form4_1795122657.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-19",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000211192926000022/xslF345X06/wk-form4_1795122651.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-18",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000195917326008120/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000178106426000024/xslF345X06/wk-form4_1794959571.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000211192926000020/xslF345X06/wk-form4_1794959563.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960926000041/xslF345X06/wk-form4_1794959557.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000166742226000042/xslF345X06/wk-form4_1794959549.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539126000036/xslF345X06/wk-form4_1794959544.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000133494426000040/xslF345X06/wk-form4_1794959535.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-17",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000210346926000016/xslF345X06/wk-form4_1794959529.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-16",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000195917326008028/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000211192926000018/xslF345X06/wk-form4_1794358409.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000166742226000040/xslF345X06/wk-form4_1794358403.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000178106426000022/xslF345X06/wk-form4_1794358398.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539126000034/xslF345X06/wk-form4_1794358391.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960926000039/xslF345X06/wk-form4_1794358385.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-10",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000133494426000038/xslF345X06/wk-form4_1794358379.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-09",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000195917326007841/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960926000037/xslF345X06/wk-form4_1793235984.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000133494426000036/xslF345X06/wk-form4_1793235977.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000166742226000038/xslF345X06/wk-form4_1793235971.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000210346926000014/xslF345X06/wk-form4_1793235965.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000178106426000020/xslF345X06/wk-form4_1793235957.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-28",
+    "what": "FORM 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539126000032/xslF345X06/wk-form4_1793235951.xml"
+   },
+   {
+    "form": "10-Q",
+    "date": "2026-10-28",
+    "what": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-10-28",
+    "what": "Earnings results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26-8xk.htm"
+   }
+  ],
+  "GOOG": [
+   {
+    "form": "8-K",
+    "date": "2026-11-24",
+    "what": "Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-23",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526472910/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "424B5",
+    "date": "2026-11-19",
+    "what": "424B5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526467927/d115240d424b5.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526464050/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-16",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526463983/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000196858226001139/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000196858226001138/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000196858226001137/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-11-12",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000196922326001174/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-05",
+    "what": "Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm"
+   },
+   {
+    "form": "424B5",
+    "date": "2026-11-02",
+    "what": "424B5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526442515/d125079d424b5.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-30",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526442116/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "144",
+    "date": "2026-10-29",
+    "what": "144",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000192109426001121/xsl144X01/primary_doc.xml"
+   },
+   {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "what": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-10-28",
+    "what": "Earnings results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434841/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434840/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434839/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434837/xslF345X06/ownership.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434831/xslF345X06/ownership.xml"
+   }
+  ],
+  "ORCL": [
+   {
+    "form": "4",
+    "date": "2026-11-20",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000127/xslF345X06/form4.xml"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-20",
+    "what": "Shareholder vote",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-11-04",
+    "what": "Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm"
+   },
+   {
+    "form": "424B5",
+    "date": "2026-11-04",
+    "what": "424B5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526445847/d181425d424b5.htm"
+   },
+   {
+    "form": "424B5",
+    "date": "2026-11-02",
+    "what": "424B5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442729/d181425d424b5.htm"
+   },
+   {
+    "form": "8-K",
+    "date": "2026-10-28",
+    "what": "Reg FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000125/xslF345X06/form4.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000123/xslF345X06/form4.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000121/xslF345X06/form4.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-10-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000119/xslF345X06/form4.xml"
+   }
+  ]
+ },
+ "earnings_releases": {
+  "MU": {
+   "form": "8-K",
+   "date": "2026-09-30",
+   "what": "Earnings results",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+   "text": "EX-99.1 2 a2026q4ex991-pressrelease.htm EX-99.1 EARNINGS RELEASE Document Exhibit 99.1 FOR IMMEDIATE RELEASE Contacts Satya Kumar Mark Plungy Investor Relations Media Relations satyakumar micron.com mplungy micron.com (408) 450-6199 (408) 203-2910 MICRON TECHNOLOGY, INC. REPORTS RECORD FISCAL FOURTH-QUARTER AND FULL-YEAR 2026 RESULTS AI-driven demand and strong operational execution position Micron for a record fiscal 2027 BOISE, Idaho, September 30, 2026 Micron Technology, Inc. (Nasdaq MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended September 3, 2026. Fiscal Q4 2026 Highlights Revenue of $54.23 billion versus $41.46 billion for the prior quarter and $11.32 billion for the same period last year GAAP net income of $37.70 billion, or $32.87 per diluted share Non-GAAP net income of $38.40 billion, or $33.42 per diluted share Operating cash flow of $43.97 billion versus $25.39 billion for the prior quarter and $5.73 billion for the same period last year Fiscal 2026 Highlights Revenue of $133.19 billion versus $37.38 billion for the prior year GAAP net income of $84.97 billion, or $74.33 per diluted share Non-GAAP net income of $86.76 billion, or $75.52 per diluted share Operating cash flow of $89.68 billion versus $17.53 billion for the prior year Micron delivered record fiscal 2026 results, and we expect an even stronger fiscal 2027, said Sanjay Mehrotra, Chairman and CEO of Micron Technology. AI is becoming Super Intelligence (SI), and memory enhances this intelligence and the competitiveness of our customers platforms. We are increasing our investments in technology, products and manufacturing to help drive SI forward with our customers, and our Strategic Customer Agreements provide added confidence in the durability of Micron s financial performance. Quarterly Financial Results (in millions, except per share amounts) GAAP (1) Non-GAAP (2) FQ4-26 FQ3-26 FQ4-25 FQ4-26 FQ3-26 FQ4-25 Revenue $ 54,229 $ 41,456 $ 11,315 $ 54,229 $ 41,456 $ 11,315 Gross margin 47,047 35,056 5,054 47,204 35,199 5,169 Percent of revenue 86.8 % 84.6 % 44.7 % 87.0 % 84.9 % 45.7 % Operating expenses 3,296 1,738 1,400 2,568 1,518 1,214 Operating income 43,751 33,318 3,654 44,636 33,681 3,955 Percent of revenue 80.7 % 80.4 % 32.3 % 82.3 % 81.2 % 35.0 % Net income 37,701 28,243 3,201 38,398 28,857 3,469 Diluted earnings per share 32.87 24.67 2.83 33.42 25.11 3.03 1 Annual Financial Results (in millions, except per share amounts) GAAP (1) Non-GAAP (2) FY-26 FY-25 FY-26 FY-25 Revenue $ 133,188 $ 37,378 $ 133,188 $ 37,378 Gross margin 107,504 14,873 108,032 15,286 Percent of revenue 80.7 % 39.8 % 81.1 % 40.9 % Operating expenses 8,164 5,103 6,841 4,440 Operating income 99,340 9,770 101,191 10,846 Percent of revenue 74.6 % 26.1 % 76.0 % 29.0 % Net income 84,969 8,539 86,758 9,470 Diluted earnings per share 74.33 7.59 75.52 8.29 Investments in capital expenditures, net (2) were $10.77 billion for the fourth quarter of 2026 and $27.37 billion for the full year of 2026. Adjusted free cash flow (2) was $33.20 billion for the fourth quarter of 2026 and $62.31 billion for the full year of 2026. Micron ended the year with cash, marketable investments, and restricted cash of $73.48 billion. On September 30, 2026, Micron s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on October 29, 2026, to shareholders of record as of the close of business on October 14, 2026. Quarterly Business Unit Financial Results FQ4-26 FQ3-26 FQ4-25 Cloud Memory Business Unit Revenue $ 16,283 $ 13,769 $ 4,543 Gross margin 83 % 83 % 59 % Operating margin 76 % 78 % 48 % Core Data Center Business Unit Revenue $ 18,002 $ 11,524 $ 1,577 Gross margin 90 % 87 % 41 % Operating margin 85 % 83 % 25 % Mobile and Client Business Unit Revenue $ 13,114 $ 11,521 $ 3,760 Gross margin 90 % 87 % 36 % Operating margin 88 % 86 % 29 % Automotive and Embedded Business Unit Revenue $ 6,824 $ 4,634 $ 1,434 Gross margin 84 % 79 % 31 % Operating margin 79 % 75 % 20 % 2 Business Outlook The following table presents Micron s guidance for the first quarter of 2027 FQ1-27 GAAP (1) Outlook Non-GAAP (2) Outlook Revenue $61.5 billion $1.5 billion $61.5 billion $1.5 billion Gross margin Approximately 85.95% Approximately 86.25% Operating expenses Approximately $2.31 billion Approximately $2.06 billion Diluted earnings per share $37.84 $1.00 $38.15 $1.00 Further information regarding Micron s business outlook is included in the prepared remarks and slides, which have been posted at investors.micron.com . Product Highlights We began sampling the industry's first 512GB ultra dense high-capacity DDR5 RDIMM modules capable of speeds up to 9,200 MT s. We have completed multiple customer qualifications of our 1-gamma based, 8,800 MT s high-speed server RDIMM modules. Our industry leading server LPDDR SOCAMM portfolio revenue more than doubled sequentially in the fourth quarter of 2026. Our 7600 PCIe Gen 5 and 9650 PCIe Gen 6 SSD high-performance products are now shipping to market-leading customers for KV-cache applications. Our 6600 ION SSD achieved a strong volume ramp in the fourth quarter of 2026. We are now shipping 6-channel 1-gamma LPDDR5X for flagship mobile devices. We have secured design wins with every Tier 1 OEM customer for AI workstation product. Our 4600 SSD secured additional qualifications with leading PC OEMs. We began sampling 1-gamma based LPDDR6 products to multiple physical AI markets. Investor Webcast Micron will host a conference call on Wednesday, September 30, 2026 at 2 30 p.m. Mountain Time to discuss its fourth-quarter and full-year financial results and provide forward-looking guidance for its first quarter. A live webcast of the call will be available online at investors.micron.com . A webcast replay will be available for one year after the call. We encourage you to visit our website at micron.com throughout the quarter for the most current information on the company, including informa"
+  },
+  "AMD": {
+   "form": "8-K",
+   "date": "2026-11-03",
+   "what": "Earnings results, Reg FD disclosure",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+   "text": "EX-99.1 2 q32026991.htm EX-99.1 Document NEWS RELEASE Contact Carolyn Guss AMD Communications corporate.pressinquiry amd.com Liz Stine AMD Investor Relations investor.relations amd.com AMD Reports Third Quarter 2026 Financial Results AMD delivers record quarter as Data Center segment revenue grows 97% year-over-year, driven by record sales of AMD Instinct GPUs and AMD EPYC CPUs SANTA CLARA, Calif. November 3, 2026 AMD (NASDAQ AMD) today announced financial results for the third quarter of 2026. Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP(*) basis, gross margin was 56%, operating income was $3.9 billion, net income was $3.5 billion and diluted earnings per share was $2.09. We delivered a record quarter with revenue exceeding the high end of our guidance as Data Center segment sales nearly doubled year-over-year, said Dr. Lisa Su, AMD chair and CEO. Demand for our Instinct and EPYC products continued to strengthen, and we expect growth to accelerate further in the fourth quarter as we scale Helios and Venice production. With our leadership product portfolio and deep customer and supply chain relationships, we are confident in our ability to sustain very strong revenue growth and expanding profitability over the coming years. Third quarter revenue grew 45% year-over-year to a record $13.4 billion, while non-GAAP earnings per share grew 74%, demonstrating the significant operating leverage in our business model as our Data Center business drives scale, said Jean Hu, AMD executive vice president, chief financial officer and treasurer. Our fourth-quarter outlook reflects accelerating revenue and earnings growth, driven by strong demand across our Data Center portfolio. 1 GAAP Quarterly Financial Results Q3'26 Q3'25 Y Y Q2'26 Q Q Revenue ($M) $13,377 $9,246 Up 45% $11,536 Up 16% Gross profit ($M) $7,210 $4,780 Up 51% $6,203 Up 16% Gross margin 54% 52% Up 2 ppts 54% Flat Operating expenses ($M) $4,378 $3,510 Up 25% $4,213 Up 4% Operating income ($M) $2,832 $1,270 Up 123% $1,990 Up 42% Operating margin 21% 14% Up 7 ppts 17% Up 4 ppts Net income ($M) $2,428 $1,243 Up 95% $2,297 Up 6% Diluted earnings per share $1.46 $0.75 Up 95% $1.38 Up 6% Non-GAAP(*) Quarterly Financial Results Q3'26 Q3'25 Y Y Q2'26 Q Q Revenue ($M) $13,377 $9,246 Up 45% $11,536 Up 16% Gross profit ($M) $7,483 $4,992 Up 50% $6,488 Up 15% Gross margin 56% 54% Up 2 ppts 56% Flat Operating expenses ($M) $3,560 $2,754 Up 29% $3,394 Up 5% Operating income ($M) $3,923 $2,238 Up 75% $3,094 Up 27% Operating margin 29% 24% Up 5 ppts 27% Up 2 ppts Net income ($M) $3,471 $1,965 Up 77% $2,760 Up 26% Diluted earnings per share $2.09 $1.20 Up 74% $1.66 Up 26% Segment Summary Data Center segment revenue was a record $8.5 billion, up 97% year-over-year, driven by strong demand for AMD EPYC processors and the launch of AMD Instinct MI450 Series GPUs. Client and Gaming segment revenue was $3.7 billion, down 8% year-over-year. Client business revenue was $2.9 billion, up 7% year-over-year, driven by sales of AMD Ryzen mobile processors. Gaming business revenue was $773 million, down 40% year-over-year, due to lower semi-custom and graphics revenue. Embedded segment revenue was $1.1 billion, up 29% year-over-year, led by growth in aerospace and defense, automotive, communications and industrial end markets. Recent Highlights AMD solutions and software are powering superintelligence infrastructure at scale Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads on the first AMD Helios rackscale solutions, powered by AMD Instinct MI450 Series GPUs and 6 th Gen AMD EPYC CPUs. HPE announced that Vultr will deploy the first AMD Helios by HPE systems. Oracle Cloud Infrastructure announced its OCI Compute E7 cloud compute instances will be powered by 6 th Gen AMD EPYC CPUs, supporting enterprise applications and the CPU services surrounding models. 2 AMD introduced the AMD Helion reference architecture, an open, flexible blueprint for building rack-scale agentic systems that lets customers configure the mix of CPUs and GPUs based on their workloads. AMD ROCm 10 was released , bringing AI-native developer experiences to AMD platforms with ROCm.AI, along with performance improvements and updated libraries, compilers, frameworks, tools and model support. The EuroHPC JU selected AMD Instinct MI430X GPUs and 6 th Gen AMD EPYC processors to power the LUMI-AI supercomputer. Google Cloud and Microsoft announced general availability of storage-optimized cloud instances powered by 5 th Gen AMD EPYC CPUs. AMD is expanding its capabilities across the full superintelligence stack through strategic acquisitions AMD announced an agreement to acquire World Labs , bringing leading model research expertise to AMD to help shape superintelligence infrastructure and strengthen the open ecosystem. AMD announced an agreement to acquire Taalas , adding specialized inference silicon technology to further differentiate AMD system-level solutions and deliver breakthrough inference performance and efficiency. AMD advanced its adaptive and embedded portfolio and expanded its role in physical AI systems AMD began sampling the AMD Versal AI Core XQRVC1902 space-grade adaptive SoC designed to support missions lasting up to 15 years. Kodiak AI announced that its next generation autonomous truck platform is powered by AMD EPYC processors. AMD introduced AMD Ross , an agentic tool for embedded system design that helps customers accelerate time to market and improve performance for AMD embedded solutions. AMD expanded its PC offerings for local agentic superintelligence and gaming The AMD Ryzen AI Halo platform powered by Ryzen AI Max PRO 400 Series processors is now available , bringing the performance, memory and software ecosystem developers and creators need to build and run models locally. HP, Lenovo, Frame"
+  },
+  "MRVL": {
+   "form": "8-K",
+   "date": "2026-11-02",
+   "what": "Earnings results, Reg FD disclosure",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
+   "text": "EX-99.1 2 d81187dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 MARVELL AND LUMENTUM TO COMBINE, CREATING A CATEGORY LEADER IN AI CONNECTIVITY Combines two of the fastest-growing enablers of AI, bringing together complementary electrical and optical technologies to address increasingly complex connectivity requirements across next-generation AI infrastructure Expected to create a broad full-stack connectivity portfolio that is intended to enable end-to-end extreme co-design, high-volume production of fully-optimized, pre-validated optical solutions and faster time to market for customers Expected to expand the combined company s total addressable market to $550 billion The transaction is expected to enhance the combined company s long-term revenue growth, non-GAAP gross margin and non-GAAP operating margin profile, provide line of sight to more than $1 billion in annual run-rate cost synergies, and is expected to be accretive to Marvell non-GAAP earnings per share in year one post-close SANTA CLARA, Calif. and SAN JOSE, Calif. November 2, 2026 Marvell Technology, Inc. (NASDAQ: MRVL) and Lumentum (NASDAQ: LITE) today announced that they have entered into a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction. Under the terms of the agreement, Lumentum stockholders will receive a fixed exchange ratio of 4.500 shares of Marvell common stock for each share of Lumentum common stock they own. The transaction has an implied enterprise value of $115 billion for Lumentum, representing approximately $1,132 per share of Lumentum common stock and a premium of approximately 23.9% based on each company s unaffected closing share price as of October 28, 2026, the last trading day before market speculation regarding a potential transaction began. Post-closing, current Marvell stockholders will own approximately 67% of the combined company on a fully diluted basis, while Lumentum stockholders will own approximately 33%. The AI infrastructure industry is at an inflection point. Rapidly growing bandwidth requirements and the physical limitations of copper-based connectivity are accelerating the transition toward optical technologies. As AI infrastructure scales to increasingly complex architectures, particularly scale-up and scale-in, the industry is shifting from discrete, modular components toward highly integrated optical solutions that require much closer co-design of electrical and optical technologies to deliver greater bandwidth, performance and energy efficiency. The combination brings together best-in-breed technology to meet this need, joining Marvell s strengths in electrical and optical interconnect, network switching, custom XPU and XPU attach, and advanced semiconductor technologies with Lumentum s expertise in high-performance lasers, optical transceivers, optical circuit switching (OCS) and specialized compound semiconductor manufacturing. Following closing, the combined company is expected to offer a highly complementary portfolio spanning leading-edge CMOS, silicon photonics, compound semiconductors, advanced packaging and manufacturing capabilities. The combination is intended to enable deeper integration and co-design across the electrical and optical signal chain, positioning Marvell to deliver highly optimized connectivity solutions across a wide range of distances, from distributed data centers to connections within advanced semiconductor packages. AI infrastructure is undergoing a fundamental architectural shift toward optical connectivity, creating an opportunity that comes along once in a generation, said Matt Murphy, Chairman and CEO of Marvell. The companies that move first and help define this transition will set the standard for decades to come. By bringing together two leaders with highly complementary technologies, exceptional talent and specialized manufacturing capabilities, we intend to help shape the next era of AI connectivity and create exceptional stockholder value. Joining Marvell creates a company uniquely positioned to capitalize on a market opportunity of $550 billion and generate significant, sustainable stockholder value, said Michael Hurlston, President and CEO of Lumentum. Surging AI data traffic requires rapid hardware innovation, and this combination enhances our ability to deliver next-generation solutions at scale. Together with Marvell, we will meet our customers complete interconnect needs, spanning scale-across and scale-out today to scale-up and scale-in domains tomorrow. By offering extreme co-design around our customers demanding requirements, we will help them achieve faster time to market, accelerated innovation cycles, and category-defining performance. Compelling Strategic and Financial Rationale The combination is expected to deliver substantial strategic and financial benefits: Creates a category leader in AI connectivity: Combining Marvell s electrical and optical interconnect, switching and custom silicon technologies with Lumentum s high-performance lasers, optical transceivers and OCS capabilities will create a comprehensive connectivity portfolio spanning scale-across, scale-out, scale-up and scale-in. Upon closing, the combined company anticipates being positioned to address customer connectivity requirements across a broad range of distances and topologies, from distributed data centers to advanced semiconductor packages. Enables end-to-end extreme co-design and accelerates customer innovation: As AI infrastructure becomes increasingly complex, customers require higher levels of integration and optimization across digital, analog and optical technologies. By bringing together complementary technologies and engineering expertise across the signal chain, the combined company expects to be positioned to develop highly-optimized, pre-validated optical solutions designed to improve bandwidth, performance and power efficiency, accelerate customer time to market and support high-volume production. Combines highly specialized"
+  },
+  "RKLB": {
+   "form": "8-K",
+   "date": "2026-11-09",
+   "what": "Earnings results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm",
+   "text": "EX-99.1 2 rklb-11092026ex991.htm EX-99.1 Document MEDIA RELEASE Exhibit 99.1 Rocket Lab Announces Third Quarter 2026 Financial Results Posts Record Revenue, $1.2 Billion or 52% Sequential Quarterly Backlog Growth, Positive GAAP Operating Cash Flow, and Guides to Record Revenue and Gross Margin Expansion in Q4 2026 Long Beach, California. November 9, 2026 Rocket Lab Corporation (Nasdaq RKLB), a global leader in launch services and space systems, today shared the financial results for fiscal third quarter ended September 30, 2026. Rocket Lab founder and CEO, Sir Peter Beck, says Q3 2026 was a defining quarter for Rocket Lab. We delivered a record $268 million in revenue ($34 million higher than Q2 2026) alongside a record backlog which has grown to $3.57 billion. Nearly $1 billion of that backlog comes from new launch contracts, signed in Q3 2026 alone, as well as $470 million signed for Space Systems. Our end-to-end space strategy is delivering exactly as designed the world's most critical and ambitious missions increasingly rely on Rocket Lab for launch, spacecraft, and components, sometimes all on a single mission, and every part of our business is growing as a result. Highlights for the Third Quarter 2026, plus business updates since September 30, 2026. Record quarterly revenue of $268 million, a 73% increase year-on-year. Record backlog of approximately $3.6 billion, a 52% increase since end of Q2 2026. Positive GAAP operating cash flow of $7.2M. Approximately $1 billion in new launch contracts signed across Electron, HASTE, and Neutron, bringing Rocket Lab s total launch backlog to 117 launches a new record. Secured over $515M in Neutron launch contracts from constellation operators in Q3, growing the rocket s backlog to 16 missions ahead of its debut and lifting the base launch price to $70 million for several of these missions as industry launch capacity tightens. With first launch now targeted for no earlier than 2027, critical milestones continue to be achieved across assembly, integration, testing, and delivery of first flight hardware to Launch Complex 3. Twelve Rocket Lab-built spacecraft successfully launched to orbit and now operating, including eight satellite platforms for Globalstar s direct-to-device communications constellation, twin spacecraft conducting Mars science for NASA, the responsive space VICTUS HAZE mission for the United States Space Force, and a single spacecraft for Viasat s NASA Communications Services Depot. More than 55 spacecraft now in development and build across Rocket Lab s production complexes, including spacecraft for NASA, the Space Development Agency, USSF, and commercial constellation operators. Fully funded Rocket Lab s pending acquisition of Iridium Communications through a completed ATM equity offering and received approval by Iridium lenders to maintain Iridium s credit facility post-transaction, and obtained overwhelming approval from Iridium shareholders in favor of the acquisition. rocketlabcorp.com media rocketlabusa.com MEDIA RELEASE Fourth Quarter 2026 Guidance For the fourth quarter of 2026, Rocket Lab expects Revenue between $270 million and $290 million. GAAP Gross Margins between 34% and 36%. Non-GAAP Gross Margins between 39% and 41%. GAAP Operating Expenses between $162 million and $168 million. Non-GAAP Operating Expenses between $136 million and $142 million. Interest Income net $45 million. Adjusted EBITDA loss of between $14 million and $20 million. Basic Weighted Average Common Shares Outstanding of 681 million, including approximately 41 million of Series A Convertible Participating Preferred Shares. See Use of Non-GAAP Financial Measures below for an explanation of our use of Non-GAAP financial measures, and the reconciliation of historical Non-GAAP measures to the comparable GAAP measures in the tables attached to this press release. We have not provided a reconciliation for the forward-looking Non-GAAP Gross Margin, Non-GAAP Operating Expenses or Adjusted EBITDA expectations for Q4 2026 described above because, without unreasonable efforts, we are unable to predict with reasonable certainty the amount and timing of adjustments that are used to calculate these non-GAAP financial measures, particularly related to stock-based compensation and its related tax effects. Stock-based compensation is currently expected to range from $17 million to $19 million in Q4 2026. Conference Call Information Rocket Lab will host a conference call for investors at 2 p.m. PT (5 p.m. ET) today to discuss these business highlights and financial results for our third quarter, other updates, and to provide our outlook for the fourth quarter 2026. The live webcast and a replay of the webcast will be available on Rocket Lab s Investor Relations website https investors.rocketlabcorp.com Rocket Lab Investor Relations Contact Patrick Vorenkamp investors rocketlabusa.com Rocket Lab Media Contact Murielle Baker media rocketlabusa.com About Rocket Lab Rocket Lab (Nasdaq RKLB) is an end-to-end space company delivering rockets, satellites, and spacecraft components for commercial, government, and defense missions. Driven by its industry-leading small-lift rockets Electron and HASTE and its upcoming reusable Neutron medium-lift rocket, Rocket Lab delivers reliable and responsive launch for the world s most important missions from constellation deployment to missile defense. Rocket Lab s satellites and components have powered more than 1,700 missions in Earth orbit, as well as deep-space exploration of the Moon, Mars, and beyond. Learn more at www.rocketlabcorp.com . rocketlabcorp.com media rocketlabusa.com MEDIA RELEASE Forward Looking Statements This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. We intend such forward-looking statements to be covered by the safe harbor provisions for forward looking statements contained in Section 27A of the Securities Act of 1933, as amende"
+  },
+  "RDW": {
+   "form": "8-K",
+   "date": "2026-11-04",
+   "what": "Earnings results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/rdw-20261104.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/exhibit991redwire09302026e.htm",
+   "text": "EX-99.1 2 exhibit991redwire09302026e.htm EX-99.1 Document Exhibit 99.1 1000 Riverside Avenue, Suite 600 Investor Relations Contact Jacksonville, FL 32204 USA investorrelations rdw.com Redwire Corporation Reports Third Quarter 2026 Financial Results, Expands Backlog, Achieves Record Gross Margins JACKSONVILLE, Fla. November 4, 2026 Redwire Corporation (NYSE RDW, Redwire or the Company ), a global leader in space and defense technology solutions, today announced results for its third quarter ended September 30, 2026. Redwire continued to see durable demand across our space and defense tech portfolio during the third quarter as evidenced by our record Backlog 1 of $619.7 million, a nearly 75% increase year-over-year, and Book-to-Bill 1 increasing to 1.73, stated Peter Cannito, Chairman, Chief Executive Officer, and President of Redwire. Although revenue timing continues to be uneven, with another quarter of record gross margins expanding from 16.3% to 32.3% year-over-year, the quality of our revenue is improving as we deliver mission-critical products and solutions across multiple domains. Third Quarter 2026 Highlights Awarded a $20 million contract from the Defense Advanced Research Projects Agency ( DARPA ) to complete additional testing and experimentation on a scaled version of Redwire s SabreSat spacecraft for a precursor flight test in very low-Earth orbit ( VLEO ). Received follow-on contract from Axiom Space to develop and deliver two Roll-Out Solar Array ( ROSA ) wings for Axiom Space s second space station module. Subsequent to the end of the third quarter of 2026, Redwire launched key technologies to the International Space Station, including four microgravity investigations and the fourth and final pair of Roll-Out Solar Arrays, completing a historic power modernization effort. Secured follow-on orders for the Stalker platform from key customers including the U.S. National Guard to meet evolving mission requirements and modernize and sustain fleet capabilities. Revenues increased 5.4% year-over-year to $109.0 million for the third quarter of 2026. Year-over-year improvement in gross margins to a record 32.3% for the third quarter of 2026 compared to 16.3% for the third quarter of 2025. Net Loss improved by $18.0 million year-over-year to $(23.2) million for the third quarter of 2026. Diluted EPS improved by $0.20 per share year-over-year to $(0.09) per share for the third quarter of 2026. Adjusted EBITDA 2 decreased by $2.7 million year-over-year to $(5.3) million for the third quarter of 2026 however, Research and Development expense increased $6.7 million or 87.1% over the same period, reflecting our investment in future growth. With $188.7 million in contracts awarded during the third quarter of 2026, achieved meaningful year-over-year increases in Book-to-Bill 1 ratio as of the third quarter of 2026, on a quarterly and last twelve months basis to 1.73 and 1.63, respectively. 1 Book-to-Bill and Backlog are key business measures. Please refer to Key Performance Indicators and the tables included in this press release for additional information. 2 Adjusted EBITDA is not a measure of results under generally accepted accounting principles in the United States. Please refer to Non-GAAP Financial Information and the reconciliation tables included in this press release for details regarding this Non-GAAP measure. Page 1 Ended third quarter 2026 with total liquidity 3 of $538.9 million, a 313.9% increase over the end of 2025. 2026 Forecast For the full year ended December 31, 2026, Redwire reaffirms that it is forecasting revenues of $450 million to $500 million. During the third quarter of 2026, Redwire achieved record gross margins of 32.3%, driven by year-over-year and sequential improvement from both our Space and Defense Tech segments. With a focus on delivering proven capabilities to our customers at scale, we continued to invest in innovation and manufacturing capacity, said Chris Edmunds, Chief Financial Officer of Redwire. With $323.1 million of recorded revenue during the first nine months of 2026 supported by a record $619.7 million in Backlog 4 and $46.8 million of work in process and finished goods inventory, we again reaffirm our 2026 revenue forecast. Webcast and Investor Call Management will conduct a conference call starting at 9 00 a.m. ET on Thursday, November 5, 2026 to review financial results for the third quarter ended September 30, 2026. This release is available in the investor section of Redwire s website at RDW.com. Redwire will live stream a presentation with slides during the call. Please use the following link to follow along with the live stream https event.choruscall.com mediaframe webcast.html webcastid lPYqTb5R. The dial-in number for the live call is 877-485-3108 (toll free) or 201-689-8264 (toll), and the conference ID is 13763085. A telephone replay of the call will be available for two weeks following the event by dialing 877-660-6853 (toll-free) or 201-612-7415 (toll) and entering the access code 13763085. The webcast replay and accompanying investor presentation will be available on November 5, 2026 in the investor section of Redwire s website at RDW.com. Any replay, rebroadcast, transcript or other reproduction or transmission of this conference call, other than the replay accessible by calling the number and website above, has not been authorized by Redwire and is strictly prohibited. Investors should be aware that any unauthorized reproduction of this conference call may not be an accurate reflection of its contents. About Redwire Corporation Redwire Corporation (NYSE RDW) is an integrated space and defense tech company focused on advanced technologies. We are building the future of aerospace infrastructure, autonomous systems and multi-domain operations leveraging digital engineering and AI automation. Redwire s approximately 1,400 employees located throughout North America and Europe are committed to delivering innovative space and airborn"
+  },
+  "NOW": {
+   "form": "8-K",
+   "date": "2026-10-28",
+   "what": "Earnings results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26-8xk.htm",
+   "text": ""
+  },
+  "GOOG": {
+   "form": "8-K",
+   "date": "2026-10-28",
+   "what": "Earnings results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+   "text": "EX-99.1 2 googexhibit991q32026.htm EX-99.1 Document Exhibit 99.1 Alphabet Announces Third Quarter 2026 Results MOUNTAIN VIEW, Calif. October 28, 2026 Alphabet Inc. (NASDAQ GOOG, GOOGL) today announced financial results for the quarter ended September 30, 2026. Consolidated Alphabet revenues increased 25% to $127.6 billion, reflecting strong performance across the business and our 13th consecutive quarter of double-digit revenue growth. Google Services revenues increased 11% to $96.3 billion, led by 12% growth in Google Search other with the year-over-year Search query growth rate the highest it has been in the last five years. Google Cloud delivered record growth as revenues increased 103% to $30.7 billion, led by strong growth in Google Cloud Platform (GCP) across enterprise AI infrastructure and enterprise AI solutions, as well as core GCP services. TPU systems sales were also a meaningful contributor to revenue growth. Consolidated Alphabet operating income increased 30% and operating margin was 31.8%. Net income available to common stockholders was $26.2 billion and EPS was $2.12. Sundar Pichai, CEO of Google and Alphabet, said We had a strong quarter and are now on a half-trillion dollar revenue run rate. Our deep full stack approach is driving momentum across the business, with Alphabet revenues growing 25% year-over year. Our AI investments are driving overall Search query growth, including commercial queries. In fact, our year-over-year query growth rate is the highest it s been in the last five years. Google Cloud revenues grew 103%, powered by huge demand for our AI infrastructure and AI solutions. We re also seeing strong demand for our TPU systems across a wide range of customers. Gemini 4 Argon and Carbon are now leading at the frontier. Overall, our first-party model APIs are now processing nearly 32 billion tokens per minute, more than four times what we processed a year ago. On top of that, the Gemini app has reached one billion users making it the fastest-growing product in Google s history and we surpassed 150 million YouTube Music and Premium subscribers globally, including trials. We re excited by the range of big opportunities ahead of us. Q3 2026 Financial Highlights (unaudited) The following table summarizes our consolidated financial results for the quarters ended September 30, 2025 and 2026 (in millions, except for per share information and percentages). Quarter Ended September 30, 2025 2026 Revenues $ 102,346 $ 127,577 Change in revenues year over year 16 % 25 % Change in constant currency revenues year over year (1) 15 % 25 % Operating income $ 31,228 $ 40,576 Operating margin 31 % 32 % Other income (expense), net $ 12,759 $ (8,221) Net income available to common stockholders $ 34,979 $ 26,170 Diluted net income per common share $ 2.87 $ 2.12 (1) Non-GAAP measure. See the section captioned Reconciliation from GAAP Revenues to Non-GAAP Constant Currency Revenues and GAAP Percentage Change in Revenues to Non-GAAP Percentage Change in Constant Currency Revenues for more details. Q3 2026 Supplemental Information (in millions, except for number of employees unaudited) Revenues, Traffic Acquisition Costs (TAC), and Number of Employees Quarter Ended September 30, 2025 2026 Google Search other $ 56,567 $ 63,350 YouTube ads 10,261 11,207 Google Network 7,354 7,455 Google advertising 74,182 82,012 Google subscriptions, platforms, and devices 12,870 14,290 Google Services total 87,052 96,302 Google Cloud 15,157 30,709 Other Bets 344 372 Hedging gains (losses) (207) 194 Total revenues $ 102,346 $ 127,577 Total TAC $ 14,876 $ 16,366 Number of employees 190,167 204,757 Segment Operating Results Quarter Ended September 30, 2025 2026 Operating income (loss) Google Services $ 33,527 $ 39,157 Google Cloud 3,594 11,121 Other Bets (1,426) (2,047) Alphabet-level activities (1) (4,467) (7,655) Total income from operations $ 31,228 $ 40,576 (1) Alphabet-level activities primarily reflect expenses related to our shared AI research and development. Additional Information Relating to the Quarter Ended September 30, 2026 (unaudited) At-the-Market Program During the three months ended September 30, 2026, we issued 12 million shares of Class A stock for net proceeds of $4.3 billion and 24 million shares of Class C stock for net proceeds of $8.1 billion. As of September 30, 2026, $27.6 billion remained available for future issuance under the ATM Program. Issuance of Senior Unsecured Notes In the third quarter of 2026, we issued senior unsecured notes for net proceeds of $28.7 billion, to be used for general corporate purposes. Preferred and Common Dividend Programs In October 2026, the company's Board of Directors declared a quarterly cash dividend of $15.63 per share on each of our Series A and Series B mandatory convertible preferred stock (equivalent to approximately $0.78 per share on each of our Series A and Series B Depositary Shares) and a quarterly cash dividend of $0.22 per share on our Class A, Class B, and Class C stock. The mandatory convertible preferred stock dividend is payable on November 15, 2026 to stockholders of record for each of the company's Series A and Series B shares as of November 1, 2026, and t he common stock dividend is payable on December 14, 2026 to stockholders of record for each of the company's Class A, Class B, and Class C shares as of December 7, 2026. 2 Webcast and Conference Call Information A live audio webcast of our third quarter 2026 earnings release call will be available on YouTube at https www.youtube.com watch v X9mmCagxJTo. The call begins today at 1 30 PM (PT) 4 30 PM (ET). This press release, including the reconciliations of certain non-GAAP measures to their nearest comparable GAAP measures, is also available at http abc.xyz investor. We also provide announcements regarding our financial performance, including SEC filings, investor events, press and earnings releases, and blogs, on our investor relations website (http abc.xyz investor). We "
+  },
+  "ORCL": {
+   "form": "8-K",
+   "date": "2026-09-10",
+   "what": "Earnings results, Other events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm",
+   "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+   "text": "EX-99.1 2 orcl-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 For Immediate Release Contact: Ken Bond Deborah Hellinger Oracle Investor Relations Oracle Corporate Communications 1.650.607.0349 1.212.508.7935 ken.bond@oracle.com deborah.hellinger@oracle.com Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues &#x2022; Q1 GAAP Earnings per Share up 55% in USD and up 54% in constant currency to $1.56, non-GAAP Earnings per Share up 30% in USD and constant currency to $1.92. &#x2022; Record Q1 Total Revenues up 30% in USD and constant currency to $19.3 billion. &#x2022; Record Q1 Total Cloud Revenues up 62% in USD up 61% in constant currency to $11.6 billion. o Q1 Cloud Infra (IaaS) Revenue up 121% in USD up 120% in constant currency to $7.4 billion. o Q1 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.2 billion. &#x2022; Remaining Performance Obligations or RPO up $209 billion year-over-year to $664 billion AUSTIN, Texas, September 10, 2026 -- Oracle Corporation (NYSE: ORCL) today announced Q1 FY27 results with strong revenue growth. Total quarterly revenues increased 30% to $19.3 billion, reflecting strong execution in our infrastructure business, with the delivery of 850MW additional datacenter capacity. Cloud revenues (IaaS + SaaS) increased 62% to $11.6 billion, driven by 121% growth in Cloud Infrastructure (IaaS), and 10% growth in Cloud Applications (SaaS). Software revenues were down 3% to $5.5 billion, reflecting our customers&#x2019; continuing migration from on-premises software to the Cloud. Services revenues were $1.4 billion, up 5%, and Hardware revenues were $0.8 billion, up 15%. Oracle generated Q1 GAAP operating income of $6.7 billion, up 57%, while non-GAAP operating income rose to $8.2 billion, up 31%, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications. GAAP net income available to common shareholders reached $4.7 billion, up 60%, and non-GAAP net income available to common shareholders grew to $5.8 billion, up 34%. Q1 GAAP earnings per share increased to $1.56, up 55%, and non-GAAP earnings per share climbed to $1.92, up 30%. Oracle&#x2019;s strong operating income translated to a record Q1 operating cash flow of $23 billion, up 184%. Free cash flow was negative $5 billion for Q1 as Oracle continued to execute on investments to support the growth of its Cloud Infrastructure business. Remaining Performance Obligations Customer demand for AI Cloud Training and Inferencing Services continues to grow faster than supply. Oracle booked more than $30 billion of additional AI cloud contracts in Q1 increasing its RPO to $664 billion. Based on the structuring of those new contracts, the Company confirms there is no incremental impact on its plans to raise capital. Since the end of Q4, Oracle also delivered more than 300,000 GPUs to its AI Cloud customers and almost triple the capacity delivered in Q4 FY26. Capital Investment Program and Capital Funding During Q1 FY 2027, Oracle successfully completed the sale of $20 billion of common stock (before commissions) through an At-the-Market (ATM) equity program, as part of its previously disclosed capital investment program. Guidance for Q2 FY 2027 Oracle is providing the following forward-looking guidance for Q2 FY 2027: &#x2022; Total revenues are expected to grow between 30% and 34% in constant currency and USD. &#x2022; Total Cloud revenue is expected to grow between 64% and 70% in constant currency and between 65% and 71% in USD. &#x2022; Non-GAAP earnings per share is expected to be between $1.83 and $1.91 in constant currency and between $1.85 and $1.93 in USD, which represents growth of 19% to 23% in constant currency and 21% to 25% in USD excluding a one-time gain from Q2 FY2026 1 . Guidance for Full FY 2027 For fiscal year 2027, we now expect total revenue to be at least $90 billion, and non-GAAP EPS to be at $8.10. New Oracle AI Data Platform Automatically Generates Enterprise Ontology Virtually all of Oracle&#x2019;s enterprise customers want to use AI to reason on their private data and to use AI agents to automate their business processes. To do this efficiently, customers must first precisely describe the semantic details of their private data and business processes in an Enterprise Ontology (a model defining the core concepts, relationships and rules of the business). Palantir pioneered the use of AI on private enterprise data by carefully crafting Enterprise Ontologies for each of their customers. The new Oracle AI Data Platform fully automates the creation of Enterprise Ontologies&#x2014;making it inexpensive, easy and fast and for any enterprise to use the most advanced AI models to reason on their private data and automate their business processes. New 100% Agentic AI Health Care Management System for Hospitals and Clinics Oracle&#x2019;s AI Health Care Management and Electronic Health Records system is an all-new 100% Agentic system made up of a collection of AI agents for every medical specialty from General Medicine to Oncology to Radiology. These specialized AI agents assist medical professionals in diagnosing and treating their patients&#x2014;leading to better quality of care and better outcomes. AI is on the brink of making quality healthcare accessible to more people throughout the world. Common Stock Quarterly Dividend The board of directors declared a quarterly cash dividend of $0.50 per share of outstanding common stock. This dividend will be paid to stockholders of record as of the close of business on October 9, 2026, with a payment date of October 23, 2026. Footnote 1 &#x2013; Q2 FY26 results included a one-time net investment gain from the sale of Oracle's interest in Ampere. Including the investment gain, Q2 FY27 non-GAAP earnings per share is expected to decline between -19% and -15% in constant currency and decline between -18% and -14% in USD. Earnings Conference Call and Webcast Oracle will hold a conference call "
+  }
+ },
+ "earnings_call_news": {
+  "MU": [
+   {
+    "title": "If Micron is Between $585-$600 Days Before Dec. 17 Earnings, Buy It",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmJ1TXdKNmxKbFpDY0lTRi1aS2pGV2lsRlk0V2ZrUVBjM0ZJaXU4cXhhMkJITmNWU0VWSlhUUEk0MmFKZWNMYS1aRERuOWhvOWZGN3djTkVaTUxKcl83b19WczRTOTcwbWpzVFJ1eEQxR1hlQnhPQWpFWjRIUWJEMzRjbVltV2ZTVGZ2cE9yZEY3dVVDNXhlb2VKdzdVbVJ6QVh3NkROclZ1b0U?oc=5",
+    "published": "2026-11-25 13:45"
+   },
+   {
+    "title": "Micron Is Down 32% in a Month. Can MU Stock Get Back to $1,000?",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnJHOTNFTllMeGE2X3RoOTdjMG5IRUhkQmE4a2tMaV96VUhOdnR5bmxnc3hFMnNCdzZyeHNiWEdtWG5LMS1oN1ZFRHYxWV9KQ1lJelMwaXlha0tTa3pCSk03aDFISGs0VV9Gc3p5R3pyb3dBUzNmTGZKdkprNEcxUXBNVmFrdUhKTklWbk9MZ3B2U05CLW54UmQ3VXluX3lHdE1qbg?oc=5",
+    "published": "2026-11-20 18:55"
+   },
+   {
+    "title": "Prediction: Micron Stock Is Going to Soar After Its December Earnings Report",
+    "source": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHVLUzdvd3E4NlNvVW1IZ1ZESFVNckQ0V0lIZWtYZ0RLMFVZZ2NlVlliTW1PTklGUTZGMXRMS2ZOVi1qZ3lBV1YzYU1PVlJRTDRCdnJZSW9SUFJ3ZGF0eTFKcEVpUV9zY1VYQkhGcW41MkRNeFFZUlFHWFA3TU1TeU1NVm52VUhETkJN?oc=5",
+    "published": "2026-11-20 12:00"
+   },
+   {
+    "title": "Micron Slides 40% From June Peak as Traders Pile Into Leveraged Short ETF",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZGM1a0k3N0h3dWRQRTBCTFh0Q091X3UxcmpXM3JYUk9XeHhhMmQ0dEpnY2tnYlRyZ3RlNGRZUWV3aDVQVi1BclBpUDE0VTlSNk1TM2kzNUZncEZuNnFraE41WU1UVGUtR2Fpei00RloxdHlmZUE?oc=5",
+    "published": "2026-11-05 08:00"
+   },
+   {
+    "title": "SK Hynix Jumps 7%, Micron Rises 3% on Memory Shortage Call Through 2030 While Seagate Slips Despite Upbeat Guidance",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeVNReGxhbnBQeHdLSG1kczcwcFRpdFMxaEdfYnZwNXZFR0NHeVd2SEc3aTQ1U1lsN1pUQ2t6bkhibDBEUHQ5LXVZUHpzVm1aSDNYX3hVV1Q0ZU1rd2RKc3pXVlJEajg2bVE0NENyRlNBeFJqbU1YTjhOaHhRX3BrRlFyeFVZN09xX29uUkJ0bkFMZGZsUHVoSXU2aFNQdlJrcXZFbWdyNFp6V191RmZ2RGNnM1BQbEJQSnhlLWhETlBoQk90NldEZno5NGw2clpJQXRzWndvMVYtcFlaRXZQUkFLaUQ3cXJuY2NvQg?oc=5",
+    "published": "2026-10-28 07:00"
+   }
+  ],
+  "AMD": [
+   {
+    "title": "AMD Just Crushed Nvidia by 32 Points After Scandal. Here\u2019s How NVDA Can Come Back",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0JfNmlLTGtaZmNZT0dUZUw2b0QyeDlPdzQ5NHdHMDYzRUk2NkVaOHpSd09VY3ZkdXBzWWZsejNXVkkzZTA5QzQxZ1UxMzFYSTl6YlJBOEFtaHNQRkRIN2xWUGRGbktzTkw5V3RyUVZkdGF3am1GT3ExcDZxZE5UQzNFVlhYR1VuZ19PYUlaYU56QXo5c1JCY0wwRmgzemdqQ0dNMGJMSHR2azZiWEQ2VmdMMkNkQjRFZFlBNFplWEM?oc=5",
+    "published": "2026-11-14 08:00"
+   },
+   {
+    "title": "Why Advanced Micro Devices Stock Popped Today",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFlWSGFGeENKcjcxc0lhYnVEMDAxa2tpVDh4WGFLVnVmWTdSMDNaWkYxLWw0Qmp4cmF5RkRQS0k4SmlZUFk3Qk1TOTNFTmRJcmkzVS10a0R3amlpTEhzTkpucDh2ZkdiX0ZDX2JiUHV6bVRvUkJia18tVnRiTGVLeUlKT2xoXzc1aG5WQlVnX0FERmF4cGhQYW43YTNMMVo4SGdLYkdENXFpZXZXNTlWQ1ZOOUNDTmpMU3kweVc4ai1sWXNGQW1SYQ?oc=5",
+    "published": "2026-11-11 08:00"
+   },
+   {
+    "title": "UBS Cuts AMD Price Target to $700, Supply-Chain Resilience Stands Out",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RYlNJNm0ycFlOaTJxaFR3bFdyeVF2cEJYOEpJd2dCT2JCcG9YRUxKTDM1dzVaWGVTejlWTUdXSGtJRWljZEhfUHQ5STBWME1xWFBTVnpfcmF6X0x0eWI3N3o0OTBsV1lpUFhxSndGVFZwR1VDV0E?oc=5",
+    "published": "2026-11-05 08:00"
+   },
+   {
+    "title": "Advanced Micro Devices (NASDAQ:AMD) Q3 2026 Earnings: Data Center Nearly Doubles and Guidance Tops Consensus",
+    "source": "ChartMill",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV0swN190MXdjV0QxZWoxR3I2ZTJMVXJCNVFNWk56UDBRVlFRaDZ6YnV6blEyd2RXb2NJRTNpSWd2Q2tqX3VSSU8yT0tlX3kyZ3NQYlVIVjBITEVmQ3NfbThNdlg2cHdqVnFTbDc1WDBjclZvNDc1MXZvd2dqdXVsNHhrYjc3MGtpaURFa3Q0QldlTHBvcWZqSC1ER29jRnd5RzFpeGoxZ1ZXRmplbl9mSl9xbDZkQ1hWWWI1NUNVeHBneDBqVFQxUmNUVzZYeUZ1N3kySWNVdlBoZFJHTThrZW5xSmhGd1ZZelNv?oc=5",
+    "published": "2026-11-04 08:00"
+   },
+   {
+    "title": "What Advanced Micro Devices (AMD) Said on Its Q3 Earnings Call",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWZUcXVhY1ZRaWVNMUI4cnpiS0dwMGZWTEs1QV9JNGloQ2I0Z2w4Z1F0TERKYm8yOE5RSmJZQVlsNGw4RUMyUG9EaVVBSW5BMEJFS05uU1c3ZGVTNXJ6OFlLbkpKdjBJX01aZUZiSEdIYURUWG9iQnFFalNDNWJuQTdHUzJzYk95dVdkUEoxbXVrUGIyUWtTUTQ0bEc5dnpMUjljYWhxQVB4cXJ5VGpMNEhVVTU3eEF5cEhBZ09R?oc=5",
+    "published": "2026-11-03 08:00"
+   }
+  ],
+  "MRVL": [
+   {
+    "title": "Marvell Is Still Down 41% in a Month. Did Today Just Mark the Bottom for MRVL Stock?",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlRyYTlzWlV4NW9mMHMxWXRUX0pONUtjOGRGUXVMQVNlcFhicUlSSklyYkNoeUZBcFVKR1FVSENNZVhoTDBiT05BV21mdDFkd1YwUXpxZjVodER4OUNKNWpmanRiU1E2VExiaXE3OUJKeGJ3ZW9DUEplX3lKUzFVTWdnb2tJUU8wblF1aDEtRXc0cG9ZMEVVUzR6ZDQtY3c1bURvOFlZUkM2cFFHVnVwdFZENzE1QkVFZV81YWRRTUpWa0tIZktPMlRBc2hnTWdGRlJvUF8xZ1Q3NmYtaklCakJ1cTdXaVlGZ05qMm5lWFFqZw?oc=5",
+    "published": "2026-11-23 20:02"
+   },
+   {
+    "title": "Marvell's Dec. 1 Earnings Report Is a Referendum on Its Post-Lumentum Growth Story",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQkY5LU5TaUluQmcwZUM5bTZwLUpJdnpHblVMcUdISXNoTFVGUnBNTmIwbTZMNzI0V3RpNnFfY2h2aUJEbklVOVpSSjBjcy0tWmd2VnRrQi1qU0ViUWtNUGFUcXBzR0o3WFFSWjd6RG9MMmRJMEE?oc=5",
+    "published": "2026-11-20 22:05"
+   },
+   {
+    "title": "Marvell's Q3 earnings report on Dec 1 could tri...",
+    "source": "Pluang",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckhYVkliN2JfMkt5bmRLaHZQSnppY1lpT2dZV2FldGZiZHQ2dU13T3hCOFR2SXVFdE5NMkQ2SkExNVFLU2piNTFhc3NQOUdfd1BsMWVDeWdHdGRRRXJrajNoaEpGZmxZcUI1c2k2c3d4YjZ5cUQ3dFZzYTZ5VXFGVnBKZ2ZwdU9TMTlvNVRSWnp3cmdTT1gzYjQ2LUVwcjM0TjJzUnl0dDVOeVowckow?oc=5",
+    "published": "2026-11-20 08:00"
+   },
+   {
+    "title": "Will Marvell Stock Hit $300? Marvell Stock Price Prediction and Analyst Targets",
+    "source": "MEXC",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZ2dlVxZVg1YVpvemhwNUFYOUNFTy1YTnltQjJieENiRzgxa2FHTUctRXI3aHNESk53TEdlUEtQRTRCRjducE8xOWdsU2NQci12eFc3dlZMUFpXNVQySVB1bGF4Wms5SXJYcWpwSFctLWlocC1SWXJzODdTTk45enFkdmJHQXR4bTVBeTdVZjYzWDFCQ1g2aVZCVHVUa1dtNm9jY0JVNUw3b19tMUZmSmR5YlE?oc=5",
+    "published": "2026-11-06 08:00"
+   },
+   {
+    "title": "Marvell Technology Faces a Multi-Front War Against Taiwan\u2019s Custom Silicon Ecosystem",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXJkbHZMamNyRlhNMnYxOGppQUk1eGlFR25EcTR2MTVSb3BYaERBRGhMby1vazAxaVRiczhFOTVYY3F5UXNiR3haRUFBcUJKdGdvYTJZTDhyc3kyNG8zVWhpZFlBUEhtS2s4VFdKUnl2NGhpRnI3cXRwMFVHOUlCaS1HUTlzb1pnd3E0U1ZFbFdjczJ2VnJuS0wtak00UnNVb0N6NTRpZnRGRWRtVTJzSDQwZUJsdnNsUTBHUHR0VnM4LVN6NWc?oc=5",
+    "published": "2026-10-23 07:00"
+   }
+  ],
+  "RKLB": [],
+  "RDW": [
+   {
+    "title": "RDW Stock Rises Overnight: Redwire CEO Keeps Buying Shares, But Mizuho Sees 22% Downside",
+    "source": "Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDFUVnJYMG1PMEdiUGtiYnlrZUNacDRWX0ZUbk14aWRmU0lBRElEZUlSNzRpZXNyeVUwTlU1MjMtdkNyOXF3MW14MzVBRW00U25SQzI1NUlIb2h5R0NGY0ZVcm9rbHFVNmhRT21kYUI1TkZCNnBFRWc2MWZOOWRucE8yY1FQS1gxbmxId0lpb09vZ1FmdllkRnI0R1NveHNfRk9UaHFxS19RbF9XN2FPRmtTYkZkcS1oNWhMaEJLSFpnbTNFaUhUazVZZ0Zqdk04aGhLMGJvNEZ6Zw?oc=5",
+    "published": "2026-11-24 00:02"
+   },
+   {
+    "title": "Redwire (NYSE:RDW) Stock Forecast & Analyst Predictions",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNmoybHd2TWZjRWJucDktYmVJRjk1WU1MeW5wem5Yck8xTTJWSUt2ZFRaOG1JWU9wNUpmTVV3RVpZSjdPVWJfVm93M09DS0hvMUhDeXBoYk1iR1JnT2JmSW5peEVnODA1ZVNJMVc1QmQtY1lPUzJiVw?oc=5",
+    "published": "2026-11-23 08:00"
+   },
+   {
+    "title": "Redwire Climbs 4% on $15 Million AscendArc Solar Deal and Oppenheimer Initiation; AST SpaceMobile Jumps 8%, Rocket Lab Gains 3%",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOckZ0cGdtUXR1c2VlaGYxcDh2U0xHRHZpTTNGR1VpN3liellDQzlTdGpxcUprZS12ZEhENXFuRzhpNFBNUlRFUlpDbXI0eDNLQjdrMzM3ZW5fejNYa1IwVjgzWEEtN2p0dDZKemhfWHl0cHdMUXdheEZYcUltRmtidmRkOHVWZFhqdEpoVDRpU2k1RFZFNWM4TXRRd0l0UDdPdXA2aFUwS0N0Vm52YzA5T1BRZG1ZLTZLSkF5Rnpsclk2SGxkcXpiV1dVclFjM0k4UlJRS1Bnd1QzbVd4MXlNLVA1bkdFWGoyXzJaRE5EVUo4czg4U1NuNw?oc=5",
+    "published": "2026-11-19 14:10"
+   },
+   {
+    "title": "Everpure Q3 Earnings Call Highlights",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtwNS00ZDJzUGhZeGxMWVU5aFJnYm5lOTJITVdUenh0aWhtQ2xpaWdnY0l6NmZWYURMNGlidEl5SlhoQU5kY1VmNTdyRWQ5cGR0YTVqTkthaFlTWUZMY1pOdG9qTjZrUlJGUXh2NnZQS19yczRiZDR6a1dLeHE0WXVCZDJJRVk4VUpWZnhvLS1aU1FCSW9QdW94V2tsZw?oc=5",
+    "published": "2026-11-19 01:13"
+   },
+   {
+    "title": "Learn Why The Bull Case For Redwire Stock Could Change Following Earnings Miss",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUtXYzhjUll5LXFvTDNqU1gwX2VPTkd4ZXUyTTZkZ050NFF1S1BSNUxTdm55aFFBSkhyNEFRcUlEVlVSMnlOQnI5SEg5ck5sM2F5OHJKWHhGQmFFYUNXQmk3SXBqVlZhTk56Vy1rOXhqQ01QMlNvZmdYR0FkU2ZxRXN0eTRVOE1icU1uc09Eb3VwTkZ3XzI0Y0VtZXdKY1FOZzZwNWZJazVpTHVpS1hReHgzSW9kOUMwVHBoN1VwZXlDYUNGR3A3NXJn0gHPAUFVX3lxTE5Td01KN2RMZGdLNlRCZks4V0xvY1JtU1lYOUpZWlZHbWI0OEpmSEdzZXNISVdGWjlFN0dPVUluaGJ2ZUM4bWxHQ1hXSTlYRDdEb0dpdzdGT0NXYTN3OW9lVDU1WGNBVkZ5ODNaVW9nWG9DcERZX2VDSDgtdHAwWVJHTWpLN2RKVjBHV3RQWlExbUs2NTlmdXhfcDg2T1pXQmdPMGdBRmtnamdsSDhMMjFGUnJNUFU0N0hoTzRnbEl5MVJ6QXhESzZrd2hOUUJvTQ?oc=5",
+    "published": "2026-11-16 08:00"
+   }
+  ],
+  "NOW": [
+   {
+    "title": "Q2 2026 ServiceNow Inc Earnings Call Transcript",
+    "source": "GuruFocus",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HY25vSzh4UUVYZEF4TjYyRm5MTkRLX0dFWWV0d01zaWNiYWxkdXI0MEhkUVhQNy0zZUVjLW9wNG41cFBPdU1vQWVLc0E3emg0bVBGQnlISFFrcjdKRGk3R1Q3el9ORGtQWjdCcQ?oc=5",
+    "published": "2026-11-23 12:30"
+   },
+   {
+    "title": "ServiceNow (NOW) Faces Investor Scrutiny Amid cRPO Questions, $41 Billion Market Capitalization Gone \u2013 HBSS",
+    "source": "GlobeNewswire",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdWotNW1LN2sxS29saU9oS2VPbVQ2eHJORUZvWTU0NDd5Zy1YeWNkT2g4eFNsbzB3UXlRT1FCX19wN1l0RHpsYXhsNEFvOGpORTVFa2JyUkMzQ2o0OHRYbFllQXplTlIycnBsSkRvQVRpc1RwRjFlQkxPSkF0bmJ6Zlg5US1qd0g2ZDBIN0JIeWFQMm9yYk00ang1RndkSzdtaWpnZGxfZWhxVGJ4TmYxQXh1OWNTOW9kMk81STdBMUJhVHhFV1Faek5KZDFtaTRNVEZBSGZMbzN3eGpvcEFITzRLeHNjNERETzgyYjlWRkpZTVMtbXhrS24yTlhnSGg2T1BB?oc=5",
+    "published": "2026-11-21 16:01"
+   },
+   {
+    "title": "ServiceNow shares rise 9% on Salesforce earnings beat and AI momentum",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmcwSDRUa0ZwVTA5SHljSWl5Z1RRZ0I2Tk9XR0ktZmJxN2FaaDBkVGRfbEY2cjdPZ0t4UVBzZFZyZy1MRkZnQ0s2WE5OMGIwRXJuckdCVG0tRDVrZWlseHhfOUlJMW5IUmlLcF9wTXhLdUxnM3RlUkp2T2s2S1U4bGNIeXFwMk9KZ3pWa0Jjc29OUWZVU2ZzSE1IcWJBeHE4MjZwNHJtMWlrZG5oY1R2alFERQ?oc=5",
+    "published": "2026-11-18 21:44"
+   },
+   {
+    "title": "ServiceNow Just Dropped 35% in a Month on a Backlog Guide. Dan Ives Calls the Selloffs \u201cViolent Air Pockets\u201d",
+    "source": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVWVwclp4V1VBRkFxT21ITGhDTnBMSFFSRm53cThpUGZsb3JQRFQ1cUx0My1Ga2R2ZktpWlpzR3BCUElFT24wM0pRajA5RDNidHdyblNoMXMtYzlQVjU0bzZWdklvMDVQRktBTWstSkNlUEpNWDQxMnEzdzY2OXFocm12eTRQSkhkNUZqT0FHQTQ1SGp3RFFubFBCb0pMZjJvVEhBRGluVWdjUzhWejNOMzJmc1JSR0hyQkNCdUJLNmpIMjltOHE5aGpB?oc=5",
+    "published": "2026-11-18 19:30"
+   },
+   {
+    "title": "ServiceNow's Record Plunge Leaves Shares at 21x 2027 Earnings as AI Bookings Swell",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82TnB2SHdLWGNEYURlT01ZTjZkZU50SDVxR2N3Q1BJVmoxbE9HM1B4VUtZcl8wczI2WlhFRjIyUEpCeWNjNDdTTFJPdFN5RkY4THhzS2U2MXdiVy1lNngwWDRzVWRaQ2w2SEMtZUpPVkZpandWekE?oc=5",
+    "published": "2026-11-16 08:00"
+   }
+  ],
+  "GOOG": [],
+  "ORCL": [
+   {
+    "title": "Oracle (NYSE:ORCL) Stock Forecast & Analyst Predictions",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTXd2MnJ4V2FZSTZ6VEF0SGxiUk9DNTBsQm1nWWdRLTZzaGFPc21UdVZGZEk4QkYwNUpHLV84OEhUbVBkNDBvNUtyVXdLRVRYTU5EaXN6c0ZJTGdnTmkycWhDdWtaXy1hV250d1M4S0kyZw?oc=5",
+    "published": "2026-11-20 08:00"
+   },
+   {
+    "title": "Oracle's 40% 6 Month Slide Continues: This Analyst Maintains His Buy Rating, Predicting 230% Returns",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGJqMjdrQmh5cEdjN0lrXzE2dFhUUjBfeDRZQXJvWDZPMGF2TjdNSjZOX2lJRUNDbkdXUklaNEIxelVTcEhmOE1zRlZPR2JMaF80SW1RSzdPcjJqUW9Wa2Z0Sk1ycl9oYjN5ZFpxMi1sdmJhS1k4SjFxNjNFbEhTT0NDM0VaS2NHelFiN0EwWWpVT0J2OTVNTWdIVm8waVRBdlBLejE3eExqYlVxcmhNUG9WWFBuQkUtaURfMUs3RGw0MFRqdE9YMEhTVU00UFpCN05xTGln?oc=5",
+    "published": "2026-11-17 08:00"
+   },
+   {
+    "title": "Michael Burry Closed His Oracle Puts, but Oracle Is Still Down 38% This Year. What Will It Take to Get ORCL Stock Back to $200?",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdGluM3pIT3FVemlPYVpMZERTem1Bd1NnUGFKTTRTX1JvZFBUY2hoalowY19jQXIwNzdxMngwODAxX3p4cHVKZjRqa2k1RGZFRGJjdG51aVZ4VmpoZl9GU2Y2VVFiSHhEOTdHdmFMSjIzYWF3TnVrTF9mY1FWSlVhTEtmbzhXN1UtTW0tNDhsUWRpcElmU3VZQXJtVUlKTWhrdTR4NUFVUVZNbzltZXpuZ1UxZHNrc1hjekhQeVIxdFdXOW1sV016SkJFSG5qRUUzdDdyWEJCblplY2RtN0FFbS1zT29SbGNRSmlVY01vbkV0VzdNYXFSWWRR?oc=5",
+    "published": "2026-11-17 08:00"
+   },
+   {
+    "title": "[Cerebras Systems Q3 2026 Earnings Call] Cerebras Posts First Profit as Revenue Jumps 70% to $231M, Lands Microsoft and Oracle, but Flags OpenAI Capacity Delays",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRQnRaVjQ5aHJUSnNSemI5eEMzWWowTWRDRUFDQ2E2UUJQY2l6OFI3WGdQV2paTXdHYmxCREVOaW1IeW1YS1ZlSU5qS1JweGZUeW4wR3JWSzg1Q1o4a1E?oc=5",
+    "published": "2026-11-13 00:34"
+   },
+   {
+    "title": "Oracle Investor Day 2026: Accelerating Value Creation",
+    "source": "Oracle - Investor Relations",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObE5oQ1NLTjB3NU5FT0Fvd3RwOExqel9HTjdBU18zODdwSnoyTUJyUEFyV2h6M29QWGNpeUJJUnliZjVEbmJTV0dDNGd3X0NZX2J2dEo3WnBRY2c4Y2xZemZ4UWZMNmJnNHViamlGN1FvMnVrRTJQczN3NnJtTFhRRUxkc1RvSElwM0pON0NpT1RtM0tYNGxiT0RNM2h2bzNVbk91Nk02RThyaFlSQTJ4TUNFTjNROE9oSlhSVllKX2U5dGs?oc=5",
+    "published": "2026-10-28 07:00"
+   }
+  ]
+ },
+ "news": {
+  "MU": [
+   {
+    "title": "Micron Technology (MU) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards",
+    "source": "GuruFocus",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVNiS0NPajJhVlNrT1QzQ0FUbHdTNWd6Z3BSb19LLXBTbUEzeTN3dGlFeUtrdlFPTjZzMWVaYzRwaElmam9SZGRUaWdCMmU2NlZIeExmS0hBUEUyNXdmeW1sNXBfMDZPZjRISHZxaG9haUF2SUZXdnBPbk8wNXJmOEl5dndVM1R5RzN4ZGNTUVR3Y1JsTjZQR2FSYTQ2T2FpMnQ4QnZaT0YzbzBrM2FLcGF5SnRhRFBB?oc=5",
+    "published": "2026-11-25 23:02"
+   },
+   {
+    "title": "Micron Technology Options Spot-On: On November 25th, 1.66 Million Contracts Were Traded, With 3.63 Million Open Interest",
+    "source": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU9abUdyQlZuUlhpSzBzRmRVSnBiTHhSc0lnZ2VjR1ZibFhZVDZFczVxY1h2ZXlyYXZhM2hYTm9HanZnOU53TklWcGt2UTM3MUxRU002enJfUmg1ZmxoM0dWd0Z2cVVhcVpwUThFUXNRR0cyNEw5VjFKdlFtWjU0SWlMUkkzYkpmTk9zajREWTBiUGdqa3l5aWU3S0lCeDhk?oc=5",
+    "published": "2026-11-25 21:40"
+   },
+   {
+    "title": "MU Stock Alert: What to Know as Micron Reveals Surprising Spending Increase",
+    "source": "Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWgwRmxaQm4tRHVtY1FnUElyZFZNTk15dG05S1hlWmo5aTZZVUZSRHBjb0lIS0FBZktDZXRoUTEwZkllVUd2Rzl3SFU2Y2poeFM4cUNPWmxXVmc5ZHRYSHNpUzRDSUt1TWRxa2xwTlJyMlRYTUN0ZU02SkhoRzNlVWVQVkRQT0FTcDBzZnZlUXlMYmxESWhIbkVIODRZU3Q4NUtYMmNfaVd1VGVOaTA3LWxtYnJGNV9pVGc?oc=5",
+    "published": "2026-11-25 21:36"
+   },
+   {
+    "title": "$1.45 Trillion in AI Spending Is Still Coming. Why the Latest Forecast Cuts Don't Scare Me.",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU2E1eF9WVEF3SzNVcDlHV0JpdHhybXFXRllMOTBKR3VmazBzTDZOWHBJNDFhNVRsc2RyZjBvMWpDLUJPSUFfMDU3YWxMdHZVZDJUejhsRW0yU09nMzVhSkV5QUhUenhTQlNKMTA4V2gxa3NPLXByeXp1ZEFVMndEQjJCZkJBYjVFWWI2c25lcm5YZHZsN1pSdDR6U2NwWld5T3o0ZjhpenFoMnR0RUdEUlEzN1lxWE43cVFVd0hPQ19UUEtjaWJNNG1JMmNFWXhSazRpemtnTURNMWN5YTVQYW1ieW5kclltY01UVUF3TDZkaTkyZVJSV0ZTUFRNcHMy?oc=5",
+    "published": "2026-11-25 21:18"
+   },
+   {
+    "title": "Micron Could Generate Half a Trillion Dollars in Free Cash Flow. Why I'd Buy It Over Anthropic.",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZHRIRGxnVTNkOHZ1Z3dVREFuTnplV3Y3bS1fV0kzNUh1X2ZLYUxKTS1mQm56SWUzczdDLXpDUEdzMWFjSTVPOXFLUEdia2FyWjFPXzJ0UW9CYlZFMHh1TzhORFoyUFVhUU9lRVJ4OEZhbXY2UFR2QnpCTDFFZWEwLUtIODhiNTI2UFd4MEdKYWN6Mm1LMkkyUnlKQXkzUVJUNVR2YTRJcjFVbnJzRXJRS3pZMGdwNEFnWVhMTTNYMlA4Y3pTWERzM0hDYURkTVhySmh3a2RqdGNsQmVXLTBwbkdYM2I4N1h1dE1FZDhRb2FlWmRQUndsQlZKOFN3S2dyMmJSdnh1T2M?oc=5",
+    "published": "2026-11-25 21:18"
+   },
+   {
+    "title": "Micron Technology shares technical analysis: Seller pressure keeps downtrend in focus",
+    "source": "Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcS1aTlRBQzVFQlBMdTNFMUhPemRRdmVNUUsyY2dEZGdfR0ZUejV3dExXaDRJVi1WaEp5NEtUYXVOaWVlMjYyaUEzOGROcU9DYndsZHN2WXc0R0xoZjBFdmEzZUhZemhZNE9ZM1ZPZUxyOVJ4LXpFM1ZpS2ptbmNyd1Ezc1BNZ3BzcHlSQlByOFVCTlVTVXhpQQ?oc=5",
+    "published": "2026-11-25 19:55"
+   }
+  ],
+  "AMD": [
+   {
+    "title": "AMD Sees Server Revenues Doubling in 2027: Will the Momentum Last?",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEVEUUU3THBwTm1CUVVPZUhyN08tSG5lbVpPYWh5NVFRMmxpQ0ZoMGNDdU9YMEUyMEtUTm1WUTRBY2hGZDkzaExrcHphaTlKaGRmWnptNHI4S3AtVlh3NHE0MU05RGtYSVZ2VVFxeHBzdmtNREJHQm1uc0xKbjhaR1lySVZjazFIakNvRWdlY1k1SjdzY3BISFNCb1lPWlMyVFBVVF8xanZVdUZJT1loN3BYTjZkVVF2T0lITXI2b29seURocS1PRmJtbzlrU0hXdnVYR0kzQ2ZfOGFubHZFd01Jd2E?oc=5",
+    "published": "2026-11-26 03:11"
+   },
+   {
+    "title": "ADVANCED MICRO DEVICES, INC. AMD INVESTORS: Contact Kirby",
+    "source": "GlobeNewswire",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPa0xkelVMNDdzcW03Y0l2S3YzRHozQllIWmowLW5Tc19uWVVTT2xIWkNRN2RnTHpJeElDamFnUFBkdjVHdEhoc1hCRDFxRmh6VGdwYUx3dW5OZWMtX21XZTdkOGVJcjdIZ2puaW9rNGlXVFlhRVFfWEJkLWRfYXQ4OE14bjNaTUxQWUxrQUNhVUQtVVV0S2dNb3o3MzFiSEl2a0w3emRpYjZsVlozZHF3LWFILVVXVTlQUVdxVC1lU3I4Qng4TVl1ZktPOVFWSHNyVmg2NFE0akxUMVZRQjZmVFRoQ19tb180VDN2YjVQZmlMR081UDN5eTlZOURURmR6bzhOcHR0Nl9Bb1pBem92WTFiNGktYjllSnNQRFU2dU9XWjItLVRYeWZRMzR3Nm1VUS1N?oc=5",
+    "published": "2026-11-25 23:00"
+   },
+   {
+    "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Price Down 1.8% - What's Next?",
+    "source": "MarketBeat",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUo1d2FBRVQzYmJNQUJEZWs3OWhabHpPNlBCc1Q2UFJNVm00MTM1MkZVZkc5MjI5T1c1VGIyQmxxZ0ZzdWdsZS02Z1VHUmoxSFFmeWdSc1lGMzNXWklnbUN5bVN1OFFKUGJJbVFFMUFWWktUMHJndzZlQ0ZxdzJza0pGbDJQckNxQVhxTXl2endmQWNlNUxEYUhta0lVMlgtemJ4b3d2TVJUaG1mVnpnVHdTUUd2dzcwZDN3ZGxlU2VXdw?oc=5",
+    "published": "2026-11-25 22:27"
+   },
+   {
+    "title": "Prediction: AMD Stock Could Rally 58% as Analysts Maintain Strong Buy Rating",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWkxOdU01SzNIV196RU9WazhvcnhyeGs0QlJBdW5neUg5SzRwOVBYd0d1R25UbXpvTnBndlNCWGowNGpEbGpJRGJqQjFON1p6WUNNMkRJOUxjVDZDSWRHZWMzSm5HNk1CWFZDc3ZFcEwzVW9UQWtLVUhTSUNsR0dZVG05T1BDOUY3Wl9lMzludUU1NDRUc2J4ektoVkEwUQ?oc=5",
+    "published": "2026-11-25 21:31"
+   },
+   {
+    "title": "David Tepper Sold All of His AMD Stock. His Biggest Position Is Micron.",
+    "source": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTGl1bWtTekVZUlZjbHA2eERfTFVwdnRyYldoVlNkUjYtOHBYVlBobEZBTXZIRkRQNGZyT3BaYk1vc0N0YUtzLXhrYTlGTk9lT0o5bEZaeDNaSUxHLVZQcy01REF3VDRDRUpleV9pMTEzbG5qM2JDclZnQjJWMUY5eTBLTTgzbVdlRXFuZ052WTNpU1AzRDFfRm9FWEhySzhzZzhBVFBrT2VTWnhuZVlpUnBR?oc=5",
+    "published": "2026-11-25 19:00"
+   },
+   {
+    "title": "Trending Industry Today: Advanced Micro Devices Leads Losses In Data Center Stocks",
+    "source": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXpYZjRidHZOcnRIQXV5R2RwYV85aUNZUzRGZHNUVGlVVUFKdURVUWFiNXVuZkhpMklfYml3bFpMRjNOc2lYcHVYVGdyOFc4c1pBamdEZXQxWFpUTU4yWFVjd3duTENVLWluNzhRbGtPQzF3aE5NWlJ2TmUzMF9tdXVCX0NPLXdabHpaTjBuNDhoN1ExM0h5QWNwaGM1TU80UThqVDBxaXh2R2Qtem55OA?oc=5",
+    "published": "2026-11-25 16:50"
+   }
+  ],
+  "MRVL": [
+   {
+    "title": "Marvell (MRVL) Stock May Be Undervalued Despite A New Short ETF",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdyMHY5UTd1dExpcVJsaFBCcFdlNW1RTmdHTnd3V3o3UE9ad2dETnJJa1V0dXhDWmVkU1R3R2JRak5GbHZfMkg5ZUtmdEY5dDZoRENVenFVZjNFLTdJQWc2VjRlUTZ6aWRTVFFyNGhzVnRzZDgzNFhjM3p6elR3aG8yOHRVUzRnTlg3TWVQVXBrcFRWMk11ZGwxbkpjRG1hY0l1VjBrSHFscmo5T2t1N0dnV29zbE0zNC1MbFZfMlAwekY3eEdTMTNBLWNOak1LLXhxaTF1QjN0TFNrNlNMcNIB4AFBVV95cUxOYUdyMHY5UTd1dExpcVJsaFBCcFdlNW1RTmdHTnd3V3o3UE9ad2dETnJJa1V0dXhDWmVkU1R3R2JRak5GbHZfMkg5ZUtmdEY5dDZoRENVenFVZjNFLTdJQWc2VjRlUTZ6aWRTVFFyNGhzVnRzZDgzNFhjM3p6elR3aG8yOHRVUzRnTlg3TWVQVXBrcFRWMk11ZGwxbkpjRG1hY0l1VjBrSHFscmo5T2t1N0dnV29zbE0zNC1MbFZfMlAwekY3eEdTMTNBLWNOak1LLXhxaTF1QjN0TFNrNlNMcA?oc=5",
+    "published": "2026-11-26 01:11"
+   },
+   {
+    "title": "What Is Driving Marvell Technology (NASDAQ:MRVL) Amid AI Demand Shifts?",
+    "source": "Kalkine Media",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZG1WX2k1Z0MzcGlPV3kwRU5sZXI1bTZlUlBWdzhCYl9HcTIwQnRITWthSnFTOHAzVmlfb0J1dXBSUlhhNlhuRjZEZXM1Nk4yZmlKeXp5MkpYbE9qYmNPdU5tMC12bmR4ZWZsYzlDNk4tYUFJTFhGTVpsYzE3QUlVQjJqcnhyYldXQ2pKbjVya2R0anA0dnIwYVA3ZHNrekNjeFhyNHpNRjd4a3g5REdvdDd0cw?oc=5",
+    "published": "2026-11-25 21:48"
+   },
+   {
+    "title": "Marvell Technology Stocks Fall 8.47% as Data Center Exposure Bites",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjhMZDB6Y3JNbjNaU0J5YVhJSWRHNWNVUU83TXZOQUV0MHFGR05abWhXLW90dlAxSEhRd3RMVlhobklaLVlBeUlJRmwzRjV3ODBidGx3aDRqNGUwMkhpa29JTUFidU9rYVpLVWNjcHhFVVZBUFJ1WF9uVV8xUFJINWF0YkJZYlNZbTZHM0Z0YW51d1lwSFptYTYzXzNWWWpza2U3SktlRHh3NEhEeVJqQ044QVR1dkwxX0ZBQVU3OGdxUUk?oc=5",
+    "published": "2026-11-25 17:59"
+   },
+   {
+    "title": "Marvell Stock Drops 8%: What's Happening?",
+    "source": "Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU9aMmhleWl0Q1djNWprSWRhSzRTM0YxLURoSDV1c0RaWjlqd0ZtUmh5WnN4bVRYZzdWTjU5WXFMcjZSSEZiT1F2YllUUWhTY0M1MV9jWG13cHZsaVlVSFNYY3NZQUZ0UHo2YjdrTzMyem5xRnBGT1N2SXZaY0JIQ2wtejl0ZEFqeVlXR0xINFVpeEhiSDhVcVZkaVdvOG8?oc=5",
+    "published": "2026-11-25 15:59"
+   },
+   {
+    "title": "Marvell Technology Shares Decline Amid Broad Selling Pressure in AI Sector : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+    "source": "\uc7ac\uacbd\uc77c\ubcf4",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PNUFMdk9Jc0ZvME1lUXBXSUN3SVZkU3daOXk4bW12U3JGMUFwTW1yd183T0dsc0dVVERNc2Rudk9oT0JzODgzQmQxYk5IUXdCT3pRLTNLSFBCSmZyU2xNLVln?oc=5",
+    "published": "2026-11-25 15:25"
+   },
+   {
+    "title": "Marvell Technology stock: Susquehanna cuts target to 225 dollars",
+    "source": "ad-hoc-news.de",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlM1Y3RScDR1ZExlSGY2MnFSc2FFR2wtSTlYQ3NhUGpnTkdGWEVrUGxOSm9ZSm1vTG1henQxQ2NpNC05NWp2QUhjZzBqYUQ2dmVVV0FIYzczeFV2cE5sTVNlQkhDZkx1RkV0UDBDV0RKRnNkeTVjUW9aOGJoamFCeFdkTnpvRWlkYTQ3SG9fRGZvMkxoVzNKYUVnejg4dUhSSEdKT1hsVE04aXVFdV9hNk5kalBZUDQzRS1peU03VG1DSUp1?oc=5",
+    "published": "2026-11-25 15:14"
+   }
+  ],
+  "RKLB": [
+   {
+    "title": "Rocket Lab Launches Synspective Radar Satellite Thursday Into 38-Degree Orbit That Skips Poles",
+    "source": "Tech Times",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONU1uY2Y4bE1MM2FDZlR3WU90SlFKWFZpd0VTX1JyTVVIRDNtVVBqMnVsVjBOT0FTTWEzWEJqbWxWZEZDdEJTQkhqYzVNVUdTUjZGNlFwWHZvRmxVNDBDZWJsQmJmeHZTdWJnZUpISlp3RllIdWpqRVhsTmFScnhJVzgyODdfUlk2dU5KZURTbG5ueHZFaG14R2VLOWNaNnFRZ24yU2tXaEktOE13aFA0LTM3bU94RC1Mb3BieHJTSVhxeEtIRjVQM3dPZVNEQ0tfdm94S2VZcVJfN3hw?oc=5",
+    "published": "2026-11-26 02:39"
+   },
+   {
+    "title": "Mizuho Calls Rocket Lab\u2019s Business Model \u201cAmong Our Favorites.\u201d It Still Sees 6% Downside",
+    "source": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdNQndMTU5HUkphNjBHTnUyWGlQTUZ4alhPOG9GcnlqU3pCYU9tVk1MMGprX0lndnJaOGwxS2dSdi0tV1RCMUdMMWljd3BlY3M0bjJQOEFnOHhXUi02c0dQTHBCZXc4ckY2VUV4OXlZUU1xcFRjS0FGNnNZMWVOQURNbm5kZjJxQldmNkVvbUhfNThOc3FQdjRSZlRnNEMtVmJZV3NaMmZaT0NFbXlr?oc=5",
+    "published": "2026-11-26 02:26"
+   },
+   {
+    "title": "RKLB Stock Rebounds Into Thanksgiving: CFO, COO And Other Execs Sell Nearly $4M In Shares Ahead Of Electron Launch",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFZSd0FiY1dnbUR6UU9uWktqTzUxNU45dHhETGU5R3g0NEd3YnZDMG1KOFFOd1dsSXB6Wk1oak1lOGJoVktmanFEWUJJdGN0dWdBTFJ2dEhrcmdjejhwWFRGTVlVanF6UjRpcmJqdWNIWHc0UVMyQ3JBemdDNmtoOHZ3MkFSVnBJQ1gwTjJsaTJCczhwS2lFQTNna0FfeWJWSGZj?oc=5",
+    "published": "2026-11-26 01:50"
+   },
+   {
+    "title": "Rocket Lab Options Spot-On: On November 25th, 135.45K Contracts Were Traded, With 1.25 Million Open Interest",
+    "source": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmFkX3ZJQnZ3MHhLNTM0MnE4b2VrUFlMRHlzZy1rWHd2SnE3T3hHNnZiMS00WW5JaEpzS1k1S3Z3ZU9BT2dfbWF2T1JINkgxU2JlTm5tcEFxazNqbGVibHQySWJrOWNfdmt1b2V3QkIxeGwyN1pEVVVZY0JSY3BBb3JaaDB4dVhCR2Z4YWlGb2k5MzRzWVUzWWJSNA?oc=5",
+    "published": "2026-11-26 01:30"
+   },
+   {
+    "title": "Sanmina, Rocket Lab, Advanced Energy, Fluence Energy, and American Superconductor shares are falling, what you need to know",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOMk5kQUJfWGl6ZUkyMkpLb1BWa3dNSUFYMkMyeGk0ZS1tMExrNW9wSmZxM1lYYXZYdG83MXk2X2R6WGtLX2ZQVUxGb255XzBva2JoRTRTSG91ZVNJMEVZTFV3Mkc0UTZiU1ZXUk45SXFXSU1STko4Ti1kNWVwVFEtbmZPZXB1YWpzcnNraVd5V3Z5ZHBtZUdZd3VHU3U3T3ZYWEhLeWN0WklmLXp2d19hUlUxX2dNRFZuWXZpNGNEWFNHZzVXZURyb2Q2OEI2Tms1RUl1OFlUNGtuVnVzZl9sWmxlNk1jMldVY2V0MU1PQXdyUVk4eGliTWVOT2oybVMxUmNYQjlIQTM2R0gtX3JzRlU4N01GaVBsVzBLbTdIdS1lTnVBWUJjb1FXNA?oc=5",
+    "published": "2026-11-25 22:24"
+   },
+   {
+    "title": "RKLB: Rocket Lab officer Arjun Kampani proposes sale of 6,254 shares",
+    "source": "Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmRfUmJrOFFqblhIOV80dko5Z1VQdHQyR3Q5RlNFYWNHb3VpSHppcUJZZE5ZUTRMQ1BNQ1dnd2ZPUDhWb21oNnphZGNIZnZqY1BFSkE2X3o0ZXNUMnZ4REtTSnNXQzctQjNuSTNwZURHd3pOdGZIYzlfUUlJcmo2Rjh4eFY1TlYtVnFF?oc=5",
+    "published": "2026-11-25 21:16"
+   }
+  ],
+  "RDW": [
+   {
+    "title": "Redwire Price (RDWC)",
+    "source": "Coinbase",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3EtTVFRUldZVDJLR2dvSDI2VEduajc4TUtpNXJxdWtDb19FX3RDSmM1LVh1a0dZdmlfTC01M3BGVVF2bnliOUoyekVrQjZvalpJYzJZVnFpRXJHZFZ2ZWFoeVB6b1pCZFVCSWo2dk1iaDN2ejVCN3lFVHYxWXZjV25LM2VrNFc1Y2ZZOEZVbi1OSEs3cUlwSTM3d2hScGI2ZTM3QXdkVQ?oc=5",
+    "published": "2026-11-26 00:25"
+   },
+   {
+    "title": "Redwire Options Spot-On: On November 25th, 85,916 Contracts Were Traded, With 327.83K Open Interest",
+    "source": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMUVxQzlZMFN5SGxtVi1qaXRiM1pOMUlwTVJZcTJheXhHbFFsYjdkaGVRZTY1elZwT0JxVlFlYzh6RENFNUViSkpyMG5XVEZkUFFoTVNBQkUtTVlYSHB1bWgwaUVob0ZJZzJFMm9OckM3b0FCa1RDblJ2ZzlWcHJLaFd1dGw0Nk01LWRGWGZ5RHN5eE1tc3V6UmVSUUFtalVWc3loTTFTV20?oc=5",
+    "published": "2026-11-25 21:30"
+   },
+   {
+    "title": "Quanta, Hubbell, Bloom Energy, Redwire, and Corning stocks trade down, what you need to know",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdEhnSTdEd0lzMzJ2M2syRV9SdHhxRklRM2NUT1FPSXRDeV9Ua0dndXFZVnZ1clROZGRjd1I2NTZVQXBtRWVfSzNYbEc5X1g4UVdscl9RMS1lS2xrZzJKczdPbDlUUzVGaExIRnkwNl9zNGZ3R1ZHOUZsSmgxQ2pKQUIyNXlpOGxwdG9IRlZrZy1PTnIyZ0NhQXg4dHNNWDhsMWRzc08yXy04bmxpMGQyVXFXS0d2TkRfeWdrZ0w4STB1cXF1RnhaVllnZVZidUlNcWdlLXo3REY0cktsRkh5STFn?oc=5",
+    "published": "2026-11-25 16:05"
+   },
+   {
+    "title": "Redwire Corporation (RDW) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUF9ZSy1sOXQ5Q1BFVGhYUEd2U3RBYWRNNmNpa2ZyU2tZUUZSZUdKX0hDYjlfM2RYS2dQNDlTZndpa2VGZ1hnUlV1dTUxY1NN?oc=5",
+    "published": "2026-11-25 13:35"
+   },
+   {
+    "title": "PL Expands European Defense Footprint: A New Growth Opportunity Ahead?",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXU0dWVRNXhhZVhvOTBoR09pTmhESGhKOVNQcXp6OFlOYzliSExUUkJSNUlGcUZKUGdlOGN1LUhiX2hsSnFnQ2Q2NGNkM19xeU8xR0UwY3E0c0xYMmxCd3MtTTF3YmVreDRyZFZzMWJ1aFQ4SHpCY2dpX3dKQWF6Y0hqNjMwQUlQMmFCa2Q0YmJWZGpZMGxRR25nZ0hoazRiQmxGTVhIbGtzX0JiTkFfYlJfc3h3a1ROdFpCTTExTTcyQQ?oc=5",
+    "published": "2026-11-25 12:07"
+   },
+   {
+    "title": "Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkNQZUk5blRHMU0xeFptZEtRcDZodlFRLWYxcHp3TnU3MHc1WDJ4b2RpN3h1R1ZjU3d2V0FfWWpxOHlSS3hDb2ZSZGNhcHdxQ1JqY3FqVjZtaGNRcS1MaFp4cWc2RUYtVHBwZEpzanY2cTZVb2RwY25zNFVRT2VtS0RzUVlYQXdfTGhrRHdnZEZVSzFMZERGUWdxbw?oc=5",
+    "published": "2026-11-25 11:13"
+   }
+  ],
+  "SMH": [
+   {
+    "title": "VanEck Semiconductor ETF (SMH) slides as AI chip stock sell-off deepens",
+    "source": "Beinsure",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0lZX1l6aHhOcG9sNXFRTlU4NkxpamNJNDdLOFBvVndMUjFscG0yYm5aYmEwSW1MWE9Wc0lLTTFxOEprMnJGSjRqQVZ3eWEwam5vbjBPQ3l0cTNNcExiTWJHOVhjbnY1algySlRtMWhSRWY4M0hfZ3ZKZVk3Z1dzcmJiRC1EaUxWd2VjLQ?oc=5",
+    "published": "2026-11-25 21:03"
+   },
+   {
+    "title": "VanEck Semiconductor ETF (SMH) stock price, news, quote and history",
+    "source": "Yahoo Finance Australia",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4cVJMc0tDQVdhTWxVRHhLQXlnLUxhUFZhei1ucVZVSkRVRXJNWWNMUHJEN3JQeEE4Z0FXaEliSnVKYmQ1Q2gzeGk3dTBSRUt1?oc=5",
+    "published": "2026-11-25 15:40"
+   },
+   {
+    "title": "If You Invested $1000 In VanEck Semiconductor ETF Stock 5 Years Ago, You Would Have This Much Today",
+    "source": "Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcEdjWm5PU2pIZFk5OWZPcTRzVVN6YUhSR0tBcUJPanV2MkdtVlp5bS1iRjVtOUd1X1FSRjBRX2JtR19wbEFoZExDZkxhUUxZM2puaXhha19oTzFhTDhqSUJqdTdUR3pfMzh6a3c3SHhlZjdTel93TF9EdTVVaEpGeFR5OXVZb1N6OE9RN3Vvbnc1cjBKbG4xWUJnbUtORm5mXzFuSkl4eTJ6NE5oOGc5ZnMwUjVDMG8zMHpIYnM4MlRPSkxPZlBWWXIyZG91MjQ?oc=5",
+    "published": "2026-11-25 14:00"
+   },
+   {
+    "title": "Anthropic vs Nvidia stock: down 15.7% since debut",
+    "source": "Opening Bell Daily",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVZObFo2U0hxanh5WFJ3QlJJUTVyM2xXb1A2NVFOaVdkcXcxSHBWY0RySVdTTXZ6ZU01NF85NGpHUlRRa0Q2T3Z6ZE03eUtQQlBldlpHWkE1bUhUdktXSlpwSFNOdmJKVHRIZmRCLUxnaHZESTF1Tkp4SGdxc1VvT2JtZHpKblg4LU96Qk9Qcw?oc=5",
+    "published": "2026-11-25 12:47"
+   },
+   {
+    "title": "VanEck Semiconductor ETF (SMH) Price Prediction: Breakdown Presses Semiconductors Below Key Trend Support",
+    "source": "Blockchain News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1hrbzdXc0VfTGExamY3U0FpMkJHQ0IxYnZUaHpHR3llY19Rdm1FZHE2Q1NVVVV0ZWZIa1ZYWXVVQXdxOWNKZjFGTjktOEpIVEJ3dzBQdVdiXzJ5YzdPWG9aV1R6RDVPLWJyR3p1SFd1T193dGQtaWZyQ0VQMjBUVGFpR05CMkJrQms3aVJEUEwyc3d0akxYSENBOHR2aF9EMWdTOTMwOE9Cb2c?oc=5",
+    "published": "2026-11-25 09:08"
+   },
+   {
+    "title": "The Semiconductor ETF Kept Falling After Nvidia Raised Its Forecast. Time to Buy?",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTWVBNnNKa2NYU2MzZU5aaHRKSEF5UkFIUndXMWZYMXo0dnY4QnB2am1iSEtzSFpuYmZGZ0ZSV2ZKTl9qNkxOWTRpbldpY2dpU0ZpcHR4WHd1d0ZSbDZSeFRNbFpWT2l2alVZQ0gxNjI5Qnl5SzVKUUxDQ21mVmdKdldCT2F2RmtTLWNHVl9kdk9ycHFONzNoMWlGZDJPLUE4Z2xZbEItUWlObGwxR2JUSERUM0xSWjRqNW9KWUtTM0dtSlJ4RXNxX3E4T3JuaThWY0VuaXJCZlozcWdyU0hZYkZoZU10ZnBOT0JlZkJuR2M0bzNaN2twSw?oc=5",
+    "published": "2026-11-25 04:57"
+   }
+  ],
+  "NOW": [
+   {
+    "title": "Will ServiceNow (NYSE:NOW) Find Support In Its Fundamentals?",
+    "source": "Kalkine Media",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXRVQnV6X1p4WVBOWlhkRUtVTngtTEtjSFd2UDlkei1zdEFOZGt2SXR5MWNIZ0VuTlRXc1kydmtzRnZ2ZnQxWkcwUnFPbkxiaDVEU20yQWhSb0lXdng5dW5Pd0JNY1Y0TVJ6bW15ZHd3TG1RaTRIbGg2aFVhZDR3QmlpVE5iVjBfUXFmRkR3OGcwZl9nSVFGZWtGSkF6Rm5rMElNbg?oc=5",
+    "published": "2026-11-25 22:01"
+   },
+   {
+    "title": "HP, ServiceNow, Deere",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1aDRBME8waFFwNGtNbTRfUHZWZ3FnLU8ycDRlU3BJX1ZyajRzdjhqa3ROa3NrSUx3ODBWNk9BS3BydjlpSHhCZVBvQUV6TmpuVVVSZWYxWEZLVi1zTTQ2Vm41eFVjMlFjRU5zX0tVemY0WTR2bU03VQ?oc=5",
+    "published": "2026-11-25 18:50"
+   },
+   {
+    "title": "Bronstein, Gewirtz & Grossman, LLC Announces an Investigation Aga",
+    "source": "The National Law Review",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGpzREcwVnNtVGtNdjVUWjhob1IyUjhCZGtRYWI4dmdpUlR5bVBlU1d6NldlOWxEZklWYndydjZrT2laYW1qcUU3UVdXZllqR0w0UzMxb21IemJ4VU0tNXlTcFBSZFV2b2xVeUQyU0w1a0ZwRnRua2txWlB1TWRwVFRTcmlYOEFHU3ExamZhVk5wbjRNVzdKYkMxS0hISTJaZ0ctMlpqUnlKeFdZbXQyZkNaa0JZQQ?oc=5",
+    "published": "2026-11-25 18:11"
+   },
+   {
+    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW Price, Chart & Market Data",
+    "source": "Binance",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PZDN4d2NmVlgzeFk2ZUJiM29McndEMk43QzZmSVFrZEI4ajF2V1ZXckd3QVM3ZUt4TTN2UmNOS3lKRnZPS2FKN2JGekp3Q3ZocmliaHRqb09QWkxxT1cyT0ZNcEFNZFR6RnhNSm1ocEdlUXZWblJkZTNteF8?oc=5",
+    "published": "2026-11-25 14:01"
+   },
+   {
+    "title": "ServiceNow, Inc. $NOW Shares Sold by First Trust Advisors LP",
+    "source": "MarketBeat",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0IxT2xvTkR2RWh5YTFIbkotQndBbllEaUZQQkVPZFRRTC1mRThjSGlrSHRUMkZIZC1ZcVVqSTZ4Nnp5dTE5SGZrRERkVTc5ejJQeDJldUZmWHRyWVFEQTdhMkVWT0dIZVpuT2gwMzhPWlZBWHhNSzZEZjlTTzg3SWdIVVo5bzNINVEtdTIzNGNRdGtpOE56Y2drQ2M1ampLVUpJTlJCNkdmckI5UHpCRFBubXZJcmx5R0E?oc=5",
+    "published": "2026-11-25 08:40"
+   },
+   {
+    "title": "ServiceNow (NYSE:NOW) Shares Purchased by Rep. Harriet M. Hageman",
+    "source": "MarketBeat",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ1ZuRXowa29uTi1ROWRLUnVJbkNsd0FvblBqRGtlMHpDMndlZktnN0c1VFVrWXBUal9JRUxqdG54WWdybGJfbEwyTmZkSDd1R04wcWNRM0FQVmlJd2g5QUdnWUVQbFdVNWRFcDFKOVF4cWgwb0FaNmRGMEE5R1JUZ1pWbGZhTkhqT2lRLUtjbHZsTlhGVFNhZXFyb3pPTThmOThDSUg4TnJSRUxCZkV2bFRxZGQ5Y0QzcVFCeU9EMjV2QQ?oc=5",
+    "published": "2026-11-25 07:08"
+   }
+  ],
+  "GOOG": [
+   {
+    "title": "Alphabet (GOOG) Stock Live Price, Chart & News",
+    "source": "CoinCodex",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94dEQ2WHduSGxFWXNYX2VuaW5zd3J6SG56RkR1aEFOYjc2dnRSV09hMjVFZkJMdEJSWVFRcml3cWx3aG5fMDZpZA?oc=5",
+    "published": "2026-11-25 12:32"
+   },
+   {
+    "title": "Key facts: Alphabet capex $51.4B; Cloud revenue up 103%; Malaysia $15B",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVlVzbUJNMUNBcnRzRkRNSGo3SDQyLXcwZTlBcHd2ak9GRGdlZC0yTDFUOHFxbWVsRXpBZjJvYTU5ZFkxTGgzcTR4R0RjMXRBNHE1MHNjdmRwRTdCNG9XYV92UUY1aDZHbGFsenZzam5PN1hkWTJaZGZPSEpfa1F1Q3NKdF92dEJKOUR3dHBRdVMtdXBzbW5DaTc5VUQtZF9iV1BncWJwMWZIUFluOTltWWNwQmhQUXpNNWgwSEpSWUVHNzZx?oc=5",
+    "published": "2026-11-25 08:00"
+   },
+   {
+    "title": "GOOG stock falls 1.06% as Google TPU report hits chips",
+    "source": "JournalArta",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXlwa0dlaS1wZllNU015Zm5OUEN5SHVGbUhyeEpjNlBXbW5PcXFwNUpvSVlMcWxKVzk3VjE3bndfbHkyckRjTFRpVHVXM0tWVy12S3VnVm5oeFh0SnlkS2ItdW81Q0ZkWUg2S2pkQ2tod3JRbWVDSXJLSlVuVW9QQzE2STQxclJMM0tOTUpoUldOVC1xaERyelAyMGxCRGdiUGp6ZGZLSVN3OG5FeGc?oc=5",
+    "published": "2026-11-25 02:25"
+   },
+   {
+    "title": "GOOG Stock Tests Support Again as Analysts Lower Targets and Google Spending Fears Mount",
+    "source": "FXLeaders",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTFqQUUtb3RCZ2FqNkt1Sk5SdlN6UUp3M0dyRDhqRnJYdUxqMmxJWEtudmtpSW5fTVVLNkRUdEJpY3cybk1oTUVCZi0yTU5FUzBEMjdrSjNOQTNhVGRiSlBGVFJRTWYzT2hiYTFXWXhvRXE1ZGZuNkFOVENFSVBlNHVlLU9TcDFuV2ZHckZhb1VYWGxhLUJqeTRJWlZmY3RhSlEyTlpUU1JCTGUxcHdfdFQtd0gwNGRDZUwyeUctdjd5UWt6WFRZa3l6OA?oc=5",
+    "published": "2026-11-24 08:00"
+   },
+   {
+    "title": "GOOG Stock Quote Price and Forecast",
+    "source": "CNN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tN3FRTUJqdzR0OHRfby0zMld6YVhBbml5OFV4SlVRejVlVDhnVDd1YVVReGw2UWFvR2YzeEdxV0I1bUFQRXRjeWhyMkZHLW9N?oc=5",
+    "published": "2026-11-23 08:02"
+   },
+   {
+    "title": "Google Stock Price Forecast. Should You Buy GOOG?",
+    "source": "StockInvest.us",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DT2JkX0tPN0hFelppd2F1d0EzX2txZ2gzMGw4ZU1OV3htclRTdW82WElhejVzaUk0MGlQdkpINml3RE1wRl81ZA?oc=5",
+    "published": "2026-11-23 08:00"
+   }
+  ],
+  "ORCL": [
+   {
+    "title": "Is Oracle the First AI Casualty as It Sheds 70% of Its Value?",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmlKNF84REdXNnhJclBiOU8xbjlGeVBLS3g3UTI2MFNIQjFWcFBZbzVrVE5CUU52SEVMck5BaGNmSVh4NGQwLUpEcWRJVWVrYVl5dkduWjhrZ2dwWjhnVzZoWVNRRm1ZZ2JaS0o0UTB2QmcxV3hGTk40ZnZ0dGRic1JiYmZqNFF6WEpWbEF4Qk1vNWJzS2VFNjBlRQ?oc=5",
+    "published": "2026-11-26 02:15"
+   },
+   {
+    "title": "Nvidia, Oracle and Amazon pull the S&P 500 lower before the Thanksgiving closure",
+    "source": "Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVndESV9wQWRGZjktQjFtNGpoZ3p4R0txUmRxUllfMXk1RlJFUm5uREljdzhUakIzWUktMHo0ZUdRcjZaWkZGRVc4VDJHSVZBU1NoZm1qT2tYcllmWS1xRktzM05Td3REX3pOMzZOdXRxNzBEazdodEtWQzJrRV96aUhNcUlwTzBTWmtBNkZJYWZrNktTcFltY0lsOUNDMUdxeEdLaEJBLU5ValYtT2EyZFdocGJVUQ?oc=5",
+    "published": "2026-11-26 01:14"
+   },
+   {
+    "title": "Oracle, CoreWeave and other tech stocks bounce back after selloff",
+    "source": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTFkNFMtbmN2M3hMamNGeTh6S3FONEUxUTVDRDBnX1R0VTVGdGV2QXJrcXpfZGM5ejBNUnZ0VDJIcEdKNzU4S3NaeUU3R2ZsMElENWhmb1pVS0hqLUdNeUZlUl8zeGg5dDdUNFdfbU5RUDZaVThxbThTdlJlaHNrTHdLQjhhNmQwekEwVklHS2Z1VnlKZlh1ckhfTXEtUndxcVZwQTlreEF1TGVybzAtMEhaeHgyblI3bFEw?oc=5",
+    "published": "2026-11-25 22:16"
+   },
+   {
+    "title": "Oracle Bonds Yield a Towering 9% on Debt and Data-Center Concerns. Are They a Buy?",
+    "source": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzk4T3NyQWdORGpJSmNzbkwzZlVCTTEzb2V5VEM1T0VvN0FaaXFxalE5UkdGcFVzTUMzR21kbW1nQTM5SjhzYkNCWEE4UFU3YURTODY2X05fUXpVRzc0NjAta2NZVjZuLWh5aEZBMDdpcEFKdElTQ1hZUFZseTRrTklSRGNTc2Ix?oc=5",
+    "published": "2026-11-25 21:46"
+   },
+   {
+    "title": "Why Oracle Stock Slumped Today",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjNBLUd0QzRzN21uVFJWaGpWQkZSUVhOLUNPZUVxVG4tdHlhM1I1UnhqM2pSSGZJc0dCbm1sREROUWFjQkJBWUp3Z3lTZUc3bG5ucGZwbFVGNW1nbUJOUnhqWDZBRWRhNFI5ZUVEelEtY0RMdEI0SzlKSG5xSTRZUXRRVlRhQnpqOHJISDBGQ3EwZFBFVktXV1BwWQ?oc=5",
+    "published": "2026-11-25 20:40"
+   },
+   {
+    "title": "YDSA launches $20 minimum wage petition for student workers",
+    "source": "The Oracle",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWh2TGhJRUFmNlJ6ZjluQ29sZldkOER0bDUyWW1OOXdLbUx0enB6bzhoSkZGRDF0WG9VNmQ4NXI2SUtaNGpLYTZOY3paczNibTNpTnZtTUxuWkdSMjlPWkdRTGNWeTJIbFptN1ExSEZ1TjNEWUJCcWJ6TzNIX3dyYzFDRkRoeTNxY3FINFJwalc4dllUMjdORi14UUo?oc=5",
+    "published": "2026-11-25 20:03"
+   }
+  ],
+  "_market": [
+   {
+    "title": "Asian Stocks Rise as Dip Buyers Stabilize AI Trade: Markets Wrap",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEQtTUQwY0ZyTEpubU1fOUV6eVQzR2llam9uaF9UUnQ5LVNvcWJFT0dRYW9NRHM2cDQtYkpaOF9rS1ZuVE8zaDhmYWk0S1IzdU1sOER5aWJLOTQteFZFTjRkMUJwUTdta0ZnemNITTBEa1VVb1c1MGJkUnZoMFRKNDZjM1d6SDBqZ1g2NDZTenZfSEZK?oc=5",
+    "published": "2026-11-26 03:05"
+   },
+   {
+    "title": "Nvidia\u2019s Market Cap Falls Below Microsoft\u2019s: Analyst Flags Five Overhangs For NVDA Stock",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkwwaEEtY3lVNTJENlZ1NVNGMFZrSTlxYU5tMXFGMnVGdk1fYXo0a2pUTy1NRVBOWGhfSEo4UTNXNlFBY285b016NnVJNHgyZWwzbWpZcHM1NENDekdoUE9DMTFpbXBEcDRTZVZrZll6cm5wSXRlV3FCMXZFczRpUGFleVR6MVlNcnlzN0pvWmV4eEFPQ1NjVzBR?oc=5",
+    "published": "2026-11-26 02:39"
+   },
+   {
+    "title": "Asian stocks enjoy another bounce as tech holds court",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOelNNYmp0cjhETnFlM3lDeVMxLW9mVTJIbXdPRGU1SngycnZLVkJTN2tod1FYdzdiRFotMUNCV1l3UW9USEVMMGtKdkFVanp2QzFCRlotR1ljdGVWTlFoZFMxZlNBNjBmZ1NjYlducUFKaUM4RGt5cjFHMzY1czRxTlVJZTh5Nk4xQnBJeFRKSmx0NWo2X3BHWW9BSFB2bUVLczBEQ3J0aGQ?oc=5",
+    "published": "2026-11-26 02:30"
+   },
+   {
+    "title": "Intercontinental Exchange (ICE) Stock Looks Fully Valued As Its 64% Run Continues",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFJBTUlkVXM3UkhvRlh2WDJVR2FYWmwzbERjVmVSYWdLbnFLT2RXNlZKNnc5Rkw2TjhfTE93M2h6RXlhS0pMbk5HSUFONjBKdEJYQWtHdE9vNl9MbVNteURMb3NFUFpkTlRDZXllS1RpQnI3VGwtTEEwTGNUTU84elBpdG82aU5scVZ3eDlMRjRCZjVQb1hTaFhnNWNnekRDTHc3ZW04cFp6QQ?oc=5",
+    "published": "2026-11-26 02:15"
+   },
+   {
+    "title": "South Korea's Top 1% Investors Sell Semiconductor Heavyweights, Buy PSK Holdings and Korean Air",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUFdHYXhBUWliM3ViajlRandTNEJLOFRUYlB1RGR5MHlYMmhJVjh2Z1hHVy1DOVVJcDliUmp6aXZxWUxxZnhzRTgxQlBtcld2MGgtQU5hODctMlJNd21nU1dKbV83b1U0M3cyRDdEWlpvQVJLM1E?oc=5",
+    "published": "2026-11-26 03:36"
+   },
+   {
+    "title": "BOK\u2019s Shin Says Chip Stocks Look Undervalued, With Market Cap Only 3 Times Annual Profit",
+    "source": "bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfWEl2OVZkd0JsY3RFdDV2bTNUT285bHNQcEhqaDlVMEh6Z1BEWU5ZcERMd3A4c3l3NHFXMzZzMUJib1IxdkN5U29FY1BiRHdJaV9iRQ?oc=5",
+    "published": "2026-11-26 03:32"
+   },
+   {
+    "title": "South Korea's Inverse ETFs Surge 22% as Chip Stocks Plunge; Leveraged Funds Sink 25%",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucElBS2RHYnVremFjRUtSX2tqOVNCNlU5dnY3WUFLeVhpbkZvMGtFYm5ScUZWLU1kUXM2Qjl0eUZpc0VEWGFlUE0xX1p3azhCZW9UQ0hyNTdZdDhrVS05NWd5VWpQVTFHaGhVS3BiRk1rMW92UHc?oc=5",
+    "published": "2026-11-26 03:26"
+   },
+   {
+    "title": "[Opening Market] KOSPI, KOSDAQ Rebound on Bargain Hunting",
+    "source": "Businesskorea",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CT3hTLVpnckRzcmpuZ3ZNdTB3dHJPMU1oQkE3QjBpdXJ2YkpBNVdVZEtCT0FJakJXWG5lWUp2dGJkd3JxSDViMG9LZGVXdC1iRnppRV9HYWU1Y0FZcnVRdVE0V2FieDJMdFdFVVhrTmNEX2R2?oc=5",
+    "published": "2026-11-26 02:19"
+   },
+   {
+    "title": "Gold eases as U.S. inflation data reinforces Fed rate-hike bets",
+    "source": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzh4NXFEZi1yYzF2OVBuUHZSU1p1T01nZjNPaVlMZnVneXlRM0RKalUwR2Jra01XQVpEYkNnWG9GQWlIbndkQ0xVR1RHak4tUVFhbWJTU3VwUGxsMm1jVnNibmVTTHVwZHh1Q2xtYVZmRWlLWWk3RkJrVlZidTJjWU9BTFVwUGFVWnNrYS1CdjlZd2lSTXk2dkNvV1ZJOFJnd0wwRHRta1ZUVk9uSEwwSFNtbWhPeEU?oc=5",
+    "published": "2026-11-26 03:22"
+   },
+   {
+    "title": "Gold Slips Toward $3,575 as Firm Inflation Keeps Fed Hikes on the Table",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtR3R1RXpfSC1PeGl5UUxHOVVvTWpMd0FsZUhhZ0ROejhjMmU2aXFOcENaVFlSaVNUZVBvMlFXUWtzcXFQLWV2Vk5lWnpqN3JETUlrYzZYT21QRXNMRmVEMEpqNGx1Q0otQUNLSVZRcGt1R1VBR1E?oc=5",
+    "published": "2026-11-26 02:58"
+   },
+   {
+    "title": "U.S. Core PCE Inflation Hits 3.3%, Fed Seen Raising Rates in December and January",
+    "source": "Businesskorea",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WbkJJUTlZY29IUU1hWnFPTWpVUDlMcW9ualVYczFmdDNzSzFfcmxSc2lkV09yakxwMnV6TTFPTmxPcllnNDF1aE92TFBiekluUVhEa3FCTHJJM0tEV0ZHVFNQTXAtWEhlSlZGeUpGVk1GWFBN?oc=5",
+    "published": "2026-11-26 02:53"
+   },
+   {
+    "title": "Inflation report to provide Fed\u2019s preferred gauge of prices ahead of possible rate hike",
+    "source": "weisradio.com",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0VzZXV5RmZKR1lNcE10dWxjQlpUdXllMjNaWm9tb0ktMVpQLXNRZ0lxY0IzekY0TnIxVi1TSUQ2NVc1VXVHU3pRTUNMaW94bzNGR0pVTzFiQWM3b1NBZlczOXVXaEZmeGFWQ0FxM0NkVk9kZzAtWU5IcUpxMEx2Mzc3X00zVmtraDlRWW9jVUc5ek00UlhDUnc2RTdUM3lZakI4cjhyNFVNMzFrZFRzenU5cldfRHBTMnZGQg?oc=5",
+    "published": "2026-11-26 02:00"
+   },
+   {
+    "title": "Ford Motor (F) Enters Space Race On Questions Over Whether The Stock Is Fully Valued",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFdyV1ROY0t6cmttOGE1SXpCSkp1ZDFrY21yRlQtZkpmSFQ4NW1zQWRxRjFpZmVFaUctNHU3NXBOXzlqa2c0UDE5YmR1aGtQamVaZG96RUxvQWRxNE1MNXh0ME94aHV0c0RQYkFaVlpJUGxvZG5xdE9mbDh3ZDE0bTdzWjA3QXNWSDFPdXVTVlV5SHN3?oc=5",
+    "published": "2026-11-26 01:13"
+   },
+   {
+    "title": "SpaceX-linked stocks surge in Korea after orbital data center approval",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTlyX0pQZ0hiQW8tTFdUM1EwRjhFb2FpR0xNUGQwQzdrNUtqOHRidjhlRE13ZXgzWVJ3RE9jclE3aVlqSkliVEdrTWduQVFBM2Z3VWlWYkN2eHYxRzhrYWdWa3RrSnRIRjFlQTZPekdhV3g3T2hMbm1WU1drU0tyVy1vQl9YRlg1ekxCcFJBUW1vTTZ00gGUAUFVX3lxTFBpOXJfSlBnSGJBby1MV1QzUTBGOEVvYWlHTE1QZDBDN2s1S2o4dGJ2OGVETXdleDNZUndET2NyUTdpWWpKSWJUR2tNZ25BUUEzZndVaVZiQ3Z4djFHOGthZ1ZrdGtKdEhGMWVBNk96R2FXeDdPaExubVZTV2tTS3JXLW9CX1hGWDV6TEJwUkFRbW9NNnQ?oc=5",
+    "published": "2026-11-26 00:56"
+   },
+   {
+    "title": "SpaceX Stock Falls 5% to $119.66 as Black Eyes $100",
+    "source": "shattered.io",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaC10V2VsdnV4bmJ2VkpQSG5OdTRoWEhCT2tNajVsM2lhVE9KQjJsSldLUkRqZURUbS13THgwdS1BMDh6d2RyQk9IejFKUXdYd3BVWmNCcEpPbThyVVYyR2JiUjFOT3pGOUhuemVFeEFkdkNwb0h1TGRkRGh6dUc0dmhSR2FyZFhSdmxRQk41d0Fwd0FZVWt3RGROTQ?oc=5",
+    "published": "2026-11-26 00:44"
+   },
+   {
+    "title": "Why Did Firefly Aerospace Stock Drop Today?",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUsxd3pMV3Myc2JpMkhJekNvYmJXOE5HOEctU0NvdGhYWGFSYkdiVGZyOGY1WnlIdUh1SThNM2d2WFVUOGhZcmhoeGtaUjAweTBaMWp4RWYxQVJ2VG1KSUxTV3BpZUFDWXR2RnJQU2c3bzFtVDgtaUI5OTluMVFGS2JabGxNMHd5czFRRFhrdTV6LV95ZGxUNmZsZ1Y0U0NnbHlHcmRPa2hsaVZYdUpZbEtGUEtlV0ZhRjl0MU9MMUZMZmh0VllZ?oc=5",
+    "published": "2026-11-25 22:59"
+   }
+  ]
+ },
+ "summary": {
+  "state": "Stress",
+  "headline": "Stress signals still dominate",
+  "meaning": "Most conditions that mark a healthy market are not met. In this state moves are large in both directions, and a rally is unconfirmed until volatility, credit and breadth improve together.",
+  "met": 1,
+  "n": 8,
+  "prev_met": null,
+  "posture": "RISK-OFF",
+  "score": -8,
+  "prev_score": null,
+  "changed": [],
+  "holdings_line": "",
+  "read": [
+   [
+    "good",
+    "The S&P 500 (SPY) fell 0.3% after opening -2.2%, so buyers won back most of the early drop. Closed near the day's high (92% of the range) \u2014 buyers stepped in before the close."
+   ],
+   [
+    "good",
+    "The Nasdaq 100 (QQQ) fell 0.7% after opening -3.3%, so buyers won back most of the early drop. Closed near the day's high (96% of the range) \u2014 buyers stepped in before the close."
+   ],
+   [
+    "good",
+    "Semis (SMH) fell 1.0% after opening -5.6%, so buyers won back most of the early drop. Closed near the day's high (98% of the range) \u2014 buyers stepped in before the close."
+   ],
+   [
+    "info",
+    "MU 1.7\u00d7 fell on heavy volume (1.5\u00d7 normal or more), so there is more conviction behind those moves."
+   ],
+   [
+    "info",
+    "RKLB moved on about normal or light volume, so there is less conviction behind those moves."
+   ],
+   [
+    "good",
+    "Recovered from an opening drop: MU (-8.7% at the open, -4.5% at the close), AMD (-7.4% at the open, -1.8% at the close), MRVL (-6.6% at the open, -0.5% at the close), RDW (-4.9% at the open, -0.2% at the close), SMH (-5.6% at the open, -1.0% at the close), GOOG (-4.8% at the open, -2.0% at the close)."
+   ],
+   [
+    "bad",
+    "Every holding is still below its 20-day VWAP: the average buyer of the past month is underwater, which tends to bring selling into rallies."
+   ],
+   [
+    null,
+    "Volume read is Distribution for MU, AMD, MRVL, RKLB, RDW, SMH, NOW, GOOG. These reads look back up to 25 sessions, so they lag turning points; a move to Mixed would be the first change to look for."
+   ],
+   [
+    "bad",
+    "VIX term structure has been in backwardation for 7 sessions; a close below 1.00 would end it."
+   ]
+  ],
+  "checks": [
+   {
+    "key": "term",
+    "label": "VIX term structure (VIX/VIX3M)",
+    "ok": false,
+    "txt": "1.08",
+    "target": "below 1.00 (no backwardation)",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "vix",
+    "label": "VIX",
+    "ok": false,
+    "txt": "28.3",
+    "target": "below 20",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "spy200",
+    "label": "S&P 500 vs its 200-day",
+    "ok": false,
+    "txt": "-1.9%",
+    "target": "above (about 731)",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "breadth",
+    "label": "Large caps above their 50-day",
+    "ok": true,
+    "txt": "52%",
+    "target": "50% or more",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "semis",
+    "label": "Semis above their 50-day",
+    "ok": false,
+    "txt": "0%",
+    "target": "50% or more",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "credit",
+    "label": "Credit appetite (HYG/IEF, 20d)",
+    "ok": false,
+    "txt": "-2.50%",
+    "target": "above \u22121%",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "aifin",
+    "label": "AI financing stress",
+    "ok": false,
+    "txt": "HIGH",
+    "target": "LOW or ELEVATED",
+    "prev_txt": null,
+    "prev_ok": null
+   },
+   {
+    "key": "vwap",
+    "label": "Your holdings above their 20-day VWAP",
+    "ok": false,
+    "txt": "0 of 8",
+    "target": "at least half",
+    "prev_txt": null,
+    "prev_ok": null
+   }
+  ],
+  "events": [
+   {
+    "ticker": "MRVL",
+    "date": "2026-12-01",
+    "days_until": 5,
+    "holding": true,
+    "planned": false,
+    "why": "Your holding \u2014 AI infra - networking/custom silicon",
+    "eps_est": 1.101,
+    "last_surprise_pct": 0.99,
+    "beats_last4": 4
+   }
+  ],
+  "levels": [
+   {
+    "ticker": "SPY",
+    "planned": false,
+    "price": 716.7,
+    "vwap20": null,
+    "ma200": 730.772,
+    "low10": 689.81,
+    "vs_vwap20": null,
+    "vs_ma200": -1.926,
+    "vs_low10": 3.898
+   },
+   {
+    "ticker": "QQQ",
+    "planned": false,
+    "price": 633.93,
+    "vwap20": null,
+    "ma200": 682.544,
+    "low10": 608.45,
+    "vs_vwap20": null,
+    "vs_ma200": -7.122,
+    "vs_low10": 4.188
+   },
+   {
+    "ticker": "MU",
+    "planned": false,
+    "price": 601.25,
+    "vwap20": 726.448,
+    "ma200": 776.301,
+    "low10": 594.51,
+    "vs_vwap20": -17.234,
+    "vs_ma200": -22.549,
+    "vs_low10": 1.134
+   },
+   {
+    "ticker": "AMD",
+    "planned": false,
+    "price": 406.03,
+    "vwap20": 485.425,
+    "ma200": 432.96,
+    "low10": 406.03,
+    "vs_vwap20": -16.356,
+    "vs_ma200": -6.22,
+    "vs_low10": 0.0
+   },
+   {
+    "ticker": "MRVL",
+    "planned": false,
+    "price": 130.93,
+    "vwap20": 157.817,
+    "ma200": 189.344,
+    "low10": 122.28,
+    "vs_vwap20": -17.037,
+    "vs_ma200": -30.851,
+    "vs_low10": 7.074
+   },
+   {
+    "ticker": "RKLB",
+    "planned": false,
+    "price": 47.02,
+    "vwap20": 54.373,
+    "ma200": 77.328,
+    "low10": 45.42,
+    "vs_vwap20": -13.523,
+    "vs_ma200": -39.194,
+    "vs_low10": 3.523
+   },
+   {
+    "ticker": "RDW",
+    "planned": false,
+    "price": 5.89,
+    "vwap20": 7.271,
+    "ma200": 10.717,
+    "low10": 5.65,
+    "vs_vwap20": -18.993,
+    "vs_ma200": -45.041,
+    "vs_low10": 4.248
+   },
+   {
+    "ticker": "SMH",
+    "planned": false,
+    "price": 422.46,
+    "vwap20": 471.631,
+    "ma200": 525.652,
+    "low10": 400.06,
+    "vs_vwap20": -10.426,
+    "vs_ma200": -19.631,
+    "vs_low10": 5.599
+   },
+   {
+    "ticker": "NOW",
+    "planned": false,
+    "price": 92.16,
+    "vwap20": 101.976,
+    "ma200": 113.069,
+    "low10": 87.61,
+    "vs_vwap20": -9.626,
+    "vs_ma200": -18.492,
+    "vs_low10": 5.193
+   },
+   {
+    "ticker": "GOOG",
+    "planned": false,
+    "price": 270.98,
+    "vwap20": 281.337,
+    "ma200": 333.882,
+    "low10": 264.0,
+    "vs_vwap20": -3.681,
+    "vs_ma200": -18.84,
+    "vs_low10": 2.644
+   },
+   {
+    "ticker": "ORCL",
+    "planned": true,
+    "price": 103.88,
+    "vwap20": 120.247,
+    "ma200": 151.556,
+    "low10": 101.19,
+    "vs_vwap20": -13.611,
+    "vs_ma200": -31.458,
+    "vs_low10": 2.658
+   }
+  ],
+  "scenarios": [
+   [
+    "good",
+    "Confirmation of a healthier market would come from: VIX term structure (VIX/VIX3M): below 1.00 (no backwardation) (now 1.08); VIX: below 20 (now 28.3); S&P 500 vs its 200-day: above (about 731) (now -1.9%); Semis above their 50-day: 50% or more (now 0%)."
+   ],
+   [
+    "bad",
+    "A close back below the S&P 500's 10-day low (about 690) would mean the bounce failed and the recent lows are being retested."
+   ],
+   [
+    null,
+    "One-day rebounds in a stressed market are common; the signal is whether gains hold for several sessions while the checklist count rises."
+   ]
+  ],
+  "headlines": [
+   {
+    "title": "South Korea's Top 1% Investors Sell Semiconductor Heavyweights, Buy PSK Holdings and Korean Air",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUFdHYXhBUWliM3ViajlRandTNEJLOFRUYlB1RGR5MHlYMmhJVjh2Z1hHVy1DOVVJcDliUmp6aXZxWUxxZnhzRTgxQlBtcld2MGgtQU5hODctMlJNd21nU1dKbV83b1U0M3cyRDdEWlpvQVJLM1E?oc=5",
+    "published": "2026-11-26 03:36"
+   },
+   {
+    "title": "BOK\u2019s Shin Says Chip Stocks Look Undervalued, With Market Cap Only 3 Times Annual Profit",
+    "source": "bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfWEl2OVZkd0JsY3RFdDV2bTNUT285bHNQcEhqaDlVMEh6Z1BEWU5ZcERMd3A4c3l3NHFXMzZzMUJib1IxdkN5U29FY1BiRHdJaV9iRQ?oc=5",
+    "published": "2026-11-26 03:32"
+   },
+   {
+    "title": "South Korea's Inverse ETFs Surge 22% as Chip Stocks Plunge; Leveraged Funds Sink 25%",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucElBS2RHYnVremFjRUtSX2tqOVNCNlU5dnY3WUFLeVhpbkZvMGtFYm5ScUZWLU1kUXM2Qjl0eUZpc0VEWGFlUE0xX1p3azhCZW9UQ0hyNTdZdDhrVS05NWd5VWpQVTFHaGhVS3BiRk1rMW92UHc?oc=5",
+    "published": "2026-11-26 03:26"
+   },
+   {
+    "title": "Gold eases as U.S. inflation data reinforces Fed rate-hike bets",
+    "source": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzh4NXFEZi1yYzF2OVBuUHZSU1p1T01nZjNPaVlMZnVneXlRM0RKalUwR2Jra01XQVpEYkNnWG9GQWlIbndkQ0xVR1RHak4tUVFhbWJTU3VwUGxsMm1jVnNibmVTTHVwZHh1Q2xtYVZmRWlLWWk3RkJrVlZidTJjWU9BTFVwUGFVWnNrYS1CdjlZd2lSTXk2dkNvV1ZJOFJnd0wwRHRta1ZUVk9uSEwwSFNtbWhPeEU?oc=5",
+    "published": "2026-11-26 03:22"
+   },
+   {
+    "title": "Asian Stocks Rise as Dip Buyers Stabilize AI Trade: Markets Wrap",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEQtTUQwY0ZyTEpubU1fOUV6eVQzR2llam9uaF9UUnQ5LVNvcWJFT0dRYW9NRHM2cDQtYkpaOF9rS1ZuVE8zaDhmYWk0S1IzdU1sOER5aWJLOTQteFZFTjRkMUJwUTdta0ZnemNITTBEa1VVb1c1MGJkUnZoMFRKNDZjM1d6SDBqZ1g2NDZTenZfSEZK?oc=5",
+    "published": "2026-11-26 03:05"
+   }
+  ]
+ }
+}
