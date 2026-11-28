@@ -14,12 +14,13 @@ import json
 import math
 import os
 import pathlib
+import re
 import sys
 import webbrowser
 
 import yaml
 
-from agent import ai_financing, capex, catalysts, changes, earnings, news, recent_earnings, summary
+from agent import ai_financing, capex, catalysts, changes, credit, earnings, news, recent_earnings, signals, summary
 from agent.holdings import analyze_holding, portfolio_summary
 from agent.market import MACRO_TICKERS, VOL_TICKERS, compute_market
 from agent.prices import download_closes, download_ohlc
@@ -63,7 +64,8 @@ def main():
     tickers = [h["ticker"] for h in holdings]
 
     universe = set(tickers) | set(cfg["benchmarks"]) | set(VOL_TICKERS) | set(MACRO_TICKERS) | set(cfg["breadth_universe"]) \
-        | set(cfg["sector_etfs"]) | {t for b in cfg["baskets"].values() for t in b}
+        | set(cfg["sector_etfs"]) | {t for b in cfg["baskets"].values() for t in b} \
+        | {str(t) for t in (cfg.get("credit") or {}).get("tickers", [])}
     log(f"Downloading prices for {len(universe)} symbols...")
     closes = download_closes(list(universe), "2y")
     fin_tickers = [str(t) for t in cfg["baskets"].get("ai_financing", [])]
@@ -82,6 +84,11 @@ def main():
     log("Computing market indicators...")
     market = compute_market(closes, cfg)
     fin = ai_financing.analyze(closes, ohlc, fin_tickers) if fin_tickers else {}
+    try:
+        cred = credit.analyze(closes, fin)
+    except Exception as e:
+        log(f"  credit monitor skipped: {type(e).__name__}: {e}")
+        cred = {}
 
     log("Fetching earnings calendars, SEC filings and news...")
     sec = SEC(cfg["sec_user_agent"])
@@ -99,10 +106,17 @@ def main():
         news_f = {h["ticker"]: ex.submit(news.holding_news, h["ticker"], h["name"], ncfg["per_ticker"], ncfg["lookback_days"]) for h in holdings}
         call_f = {h["ticker"]: ex.submit(news.earnings_call_news, h["ticker"], h["name"]) for h in stocks}
         mkt_f = [ex.submit(news.search, q, 4, 2) for q in ncfg["market_queries"]]
+        cred_f = [ex.submit(news.search, q, 4, 3) for q in (cfg.get("credit") or {}).get("news_queries", [])]
         er = {t: _safe(f) or {} for t, f in er_f.items()}
         headlines = {t: _safe(f) or [] for t, f in news_f.items()}
         call_news = {t: _safe(f) or [] for t, f in call_f.items()}
         headlines["_market"] = [n for f in mkt_f for n in (_safe(f) or [])]
+        if cred:
+            seen = set()
+            debt = re.compile(r"\b(bonds?|credit|debt|loans?|yields?|spreads?|lend\w*|default|refinanc\w*|private credit)\b", re.I)
+            cred["headlines"] = sorted((n for f in cred_f for n in (_safe(f) or [])
+                                        if debt.search(n["title"]) and not (n["title"] in seen or seen.add(n["title"]))),
+                                       key=lambda n: n.get("published") or "", reverse=True)[:8]
 
     filings, releases = {}, {}
     for h in stocks:  # sequential to respect SEC rate limits
@@ -140,10 +154,17 @@ def main():
         row["insider_activity_30d"] = sec.insider_summary(filings.get(row["ticker"], []))
     port = portfolio_summary([r for r in rows if not r["planned"]], closes)
 
+    log("Scanning for wedge patterns...")
+    try:
+        sigs = signals.build(ohlc, rows, cfg, as_of, recent)
+    except Exception as e:
+        log(f"  pattern signals skipped: {type(e).__name__}: {e}")
+        sigs = {}
+
     snap = clean({
         "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
         "as_of": as_of, "market_open": market_open,
-        "market": market, "ai_financing": fin, "earnings_calendar": calendar, "recent_earnings": recent, "capex": capex_data, "holdings": rows, "portfolio": port,
+        "market": market, "ai_financing": fin, "earnings_calendar": calendar, "recent_earnings": recent, "capex": capex_data, "holdings": rows, "portfolio": port, "signals": sigs, "credit": cred,
         "filings": filings, "earnings_releases": releases,
         "earnings_call_news": call_news, "news": headlines,
     })
@@ -204,6 +225,10 @@ def main():
               f"({(r['eps_surprise_pct'] or 0):+.1f}%){move}")
         for n in r.get("notes", []):
             print(f"  - {n}")
+    for it in (sigs or {}).get("items", []):
+        if it["signal"] != "No wedge":
+            conf = it.get("confidence") or it.get("confidence_if_triggered") or {}
+            print(f"\nPattern: {it['ticker']} {it['signal']}" + (f" | confidence {conf['grade']} ({conf['win_rate']:.0f}% vs {conf['baseline']:.0f}% base, n={conf['n']})" if conf else ""))
     soon = [c for c in calendar if c["days_until"] <= 14]
     if soon:
         print("\nEarnings next 14 days: " + " | ".join(f"{c['date']} {c['ticker']}{' (held)' if c['holding'] else ''}" for c in soon))

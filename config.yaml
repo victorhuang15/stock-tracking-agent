@@ -49,9 +49,20 @@ calendar:
 
 sector_etfs: [XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLU, XLB, XLRE, XLC]
 
+# Fed rate-decision days (second day of each FOMC meeting), from federalreserve.gov/monetarypolicy/fomccalendars.htm.
+# Add the next year's dates when the Fed publishes them.
+fomc_decisions: ["2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28",
+  "2027-09-15", "2027-10-27", "2027-11-17"]
+
 # SEC EDGAR requires a descriptive User-Agent with contact info.
 # Replace with your own name/email (it is only sent to sec.gov).
 sec_user_agent: "stock-tracking-agent your-email@example.com"
+
+# Credit turning-point monitor: extra credit ETFs and AI-lender stocks, plus AI-debt news searches.
+credit:
+  tickers: [JNK, LQD, BIZD, OWL, ARCC]
+  news_queries: ["AI bonds credit data center debt", "CoreWeave bonds yield", "Oracle bonds yield",
+    "junk bond credit spreads", "private credit data center loans"]
 
 news:
   per_ticker: 6          # headlines per holding

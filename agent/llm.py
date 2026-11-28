@@ -34,6 +34,8 @@ Write a concise briefing in Markdown with these sections:
 5. **Portfolio risk** - concentration, correlation, beta, upcoming event risk.
 6. **Watchlist for the next weeks** - use earnings_calendar (AI bellwethers + holdings, with why each matters)
    for dated catalysts, plus levels (e.g. 50/200-day, VWAPs) worth monitoring.
+6b. **Pattern signals** - use `signals`: wedge setups, their backtested confidence vs the base rate, and the
+   events inside each signal's window. Say plainly when confidence is Low (no measurable edge).
 7. **Risk-management considerations** - frame as scenarios and rule-based considerations
    (e.g. "if X breaks its 200-day, the rules-based signal turns negative"), not as buy/sell instructions.
 

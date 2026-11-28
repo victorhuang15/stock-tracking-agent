@@ -1,0 +1,269 @@
+{
+ "generated": "2026-11-27",
+ "horizon_days": 20,
+ "tickers": 88,
+ "period": "2016-11-28 to 2026-11-25",
+ "signals": 3180,
+ "baseline": {
+  "buy": 58.41025814789895,
+  "sell": 41.58974185210105
+ },
+ "by_signal": {
+  "buy": {
+   "n": 1254,
+   "win_rate": 58.53269537480064,
+   "avg_fwd": 2.8537368561758485,
+   "median_fwd": 1.7020931241268022,
+   "avg_excess_vs_spy": 1.353107932669717,
+   "target_before_stop": 36.64772727272727
+  },
+  "sell": {
+   "n": 1926,
+   "win_rate": 42.679127725856695,
+   "avg_fwd": 1.5982190420779536,
+   "median_fwd": 1.2813875328386626,
+   "avg_excess_vs_spy": 0.6091613855257374,
+   "target_before_stop": 24.355300859598856
+  }
+ },
+ "by_score": {
+  "buy": {
+   "0-2": {
+    "n": 630,
+    "win_rate": 58.41269841269842,
+    "avg_fwd": 2.626593410845982,
+    "median_fwd": 1.5756153558673214,
+    "avg_excess_vs_spy": 1.0363935766203827,
+    "target_before_stop": 33.07984790874524
+   },
+   "3": {
+    "n": 386,
+    "win_rate": 57.51295336787565,
+    "avg_fwd": 3.0716604806614844,
+    "median_fwd": 1.713477133582808,
+    "avg_excess_vs_spy": 1.7179736147237894,
+    "target_before_stop": 37.5
+   },
+   "4-5": {
+    "n": 238,
+    "win_rate": 60.50420168067227,
+    "avg_fwd": 3.10155976166476,
+    "median_fwd": 2.319116601287352,
+    "avg_excess_vs_spy": 1.599712516863872,
+    "target_before_stop": 44.554455445544555
+   }
+  },
+  "sell": {
+   "0-2": {
+    "n": 1557,
+    "win_rate": 42.06807964033398,
+    "avg_fwd": 1.6784246583654479,
+    "median_fwd": 1.3782922151941435,
+    "avg_excess_vs_spy": 0.7476965840421262,
+    "target_before_stop": 22.621564482029598
+   },
+   "3": {
+    "n": 265,
+    "win_rate": 46.41509433962264,
+    "avg_fwd": 1.0418049620163896,
+    "median_fwd": 0.9777191250271544,
+    "avg_excess_vs_spy": -0.27969291910885186,
+    "target_before_stop": 33.05084745762712
+   },
+   "4-5": {
+    "n": 104,
+    "win_rate": 42.30769230769231,
+    "avg_fwd": 1.8152342983922438,
+    "median_fwd": 1.588157082463415,
+    "avg_excess_vs_spy": 0.7999987570463983,
+    "target_before_stop": 28.888888888888886
+   }
+  }
+ },
+ "by_feature": {
+  "buy": {
+   "vol_confirm": {
+    "yes": {
+     "n": 122,
+     "win_rate": 62.295081967213115,
+     "avg_fwd": 3.1335624106869804,
+     "median_fwd": 3.7730813925388462,
+     "avg_excess_vs_spy": 1.334459396968937,
+     "target_before_stop": 48.54368932038835
+    },
+    "no": {
+     "n": 1132,
+     "win_rate": 58.12720848056537,
+     "avg_fwd": 2.823578978392847,
+     "median_fwd": 1.608214362255067,
+     "avg_excess_vs_spy": 1.3551177571887059,
+     "target_before_stop": 35.362014690451204
+    }
+   },
+   "vol_declined": {
+    "yes": {
+     "n": 679,
+     "win_rate": 58.91016200294551,
+     "avg_fwd": 3.548301435099904,
+     "median_fwd": 2.110545896819005,
+     "avg_excess_vs_spy": 2.052889075393559,
+     "target_before_stop": 38.43478260869565
+    },
+    "no": {
+     "n": 575,
+     "win_rate": 58.08695652173913,
+     "avg_fwd": 2.0335466838463985,
+     "median_fwd": 1.446198052502723,
+     "avg_excess_vs_spy": 0.526757678914085,
+     "target_before_stop": 34.511434511434516
+    }
+   },
+   "vwap_aligned": {
+    "yes": {
+     "n": 668,
+     "win_rate": 58.83233532934131,
+     "avg_fwd": 3.1222125960580898,
+     "median_fwd": 1.988878309529063,
+     "avg_excess_vs_spy": 1.4833940903289122,
+     "target_before_stop": 41.94690265486726
+    },
+    "no": {
+     "n": 586,
+     "win_rate": 58.19112627986348,
+     "avg_fwd": 2.547692838699165,
+     "median_fwd": 1.4623059760189627,
+     "avg_excess_vs_spy": 1.2045906061913172,
+     "target_before_stop": 30.549898167006113
+    }
+   },
+   "trend_aligned": {
+    "yes": {
+     "n": 579,
+     "win_rate": 58.72193436960277,
+     "avg_fwd": 2.9201890803647723,
+     "median_fwd": 2.110545896819005,
+     "avg_excess_vs_spy": 1.475722539203341,
+     "target_before_stop": 37.98767967145791
+    },
+    "no": {
+     "n": 675,
+     "win_rate": 58.370370370370374,
+     "avg_fwd": 2.796735614982684,
+     "median_fwd": 1.5742908858299653,
+     "avg_excess_vs_spy": 1.247931847954209,
+     "target_before_stop": 35.50087873462214
+    }
+   },
+   "market_aligned": {
+    "yes": {
+     "n": 977,
+     "win_rate": 58.23950870010235,
+     "avg_fwd": 2.3689347333957422,
+     "median_fwd": 1.5416750363244303,
+     "avg_excess_vs_spy": 1.1731725591030684,
+     "target_before_stop": 36.63003663003663
+    },
+    "no": {
+     "n": 277,
+     "win_rate": 59.56678700361011,
+     "avg_fwd": 4.56367069717283,
+     "median_fwd": 2.5330860867734284,
+     "avg_excess_vs_spy": 1.9877536365491968,
+     "target_before_stop": 36.708860759493675
+    }
+   }
+  },
+  "sell": {
+   "vol_confirm": {
+    "yes": {
+     "n": 226,
+     "win_rate": 44.690265486725664,
+     "avg_fwd": 0.1444308425134794,
+     "median_fwd": 0.9901582881195803,
+     "avg_excess_vs_spy": -0.29151022338698995,
+     "target_before_stop": 32.30769230769231
+    },
+    "no": {
+     "n": 1700,
+     "win_rate": 42.411764705882355,
+     "avg_fwd": 1.7914873556671131,
+     "median_fwd": 1.357832495765765,
+     "avg_excess_vs_spy": 0.7288977288282531,
+     "target_before_stop": 23.35483870967742
+    }
+   },
+   "vol_declined": {
+    "yes": {
+     "n": 1487,
+     "win_rate": 41.29119031607263,
+     "avg_fwd": 2.0240425308862537,
+     "median_fwd": 1.4971796691931383,
+     "avg_excess_vs_spy": 0.8252995172693669,
+     "target_before_stop": 23.025830258302584
+    },
+    "no": {
+     "n": 439,
+     "win_rate": 47.380410022779046,
+     "avg_fwd": 0.15585109707125056,
+     "median_fwd": 0.710909955239214,
+     "avg_excess_vs_spy": -0.12295114728241023,
+     "target_before_stop": 28.974358974358978
+    }
+   },
+   "vwap_aligned": {
+    "yes": {
+     "n": 818,
+     "win_rate": 43.88753056234719,
+     "avg_fwd": 1.4274786351330695,
+     "median_fwd": 1.0960688969407384,
+     "avg_excess_vs_spy": 0.24384395648848006,
+     "target_before_stop": 29.444444444444446
+    },
+    "no": {
+     "n": 1108,
+     "win_rate": 41.7870036101083,
+     "avg_fwd": 1.7242710753639785,
+     "median_fwd": 1.4371091914560985,
+     "avg_excess_vs_spy": 0.8788632419810412,
+     "target_before_stop": 20.78048780487805
+    }
+   },
+   "trend_aligned": {
+    "yes": {
+     "n": 336,
+     "win_rate": 42.26190476190476,
+     "avg_fwd": 1.9725274764148342,
+     "median_fwd": 1.588157082463415,
+     "avg_excess_vs_spy": 0.6399852039424917,
+     "target_before_stop": 25.0
+    },
+    "no": {
+     "n": 1590,
+     "win_rate": 42.76729559748428,
+     "avg_fwd": 1.519119901236952,
+     "median_fwd": 1.2136871530391447,
+     "avg_excess_vs_spy": 0.6026476729546498,
+     "target_before_stop": 24.219292158223457
+    }
+   },
+   "market_aligned": {
+    "yes": {
+     "n": 276,
+     "win_rate": 48.188405797101446,
+     "avg_fwd": 1.3135604246690256,
+     "median_fwd": 0.15986978306806732,
+     "avg_excess_vs_spy": 0.1510691843118453,
+     "target_before_stop": 32.79352226720648
+    },
+    "no": {
+     "n": 1650,
+     "win_rate": 41.75757575757576,
+     "avg_fwd": 1.6458346653536289,
+     "median_fwd": 1.4069965878632407,
+     "avg_excess_vs_spy": 0.6857877173651523,
+     "target_before_stop": 22.963951935914555
+    }
+   }
+  }
+ }
+}

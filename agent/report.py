@@ -1,6 +1,7 @@
 """Render the snapshot as a self-contained HTML report."""
 from __future__ import annotations
 
+import datetime as dt
 import html
 import re
 import urllib.parse
@@ -232,7 +233,8 @@ def _line_chart(cid: str, title: str, xs: list[str], series: list[dict], unit: s
     y0, y1 = math.floor(lo / tick) * tick, math.ceil(hi / tick) * tick
     X = lambda i: L + i / max(len(xs) - 1, 1) * (W - L - R)
     Y = lambda v: T + (y1 - v) / ((y1 - y0) or 1) * (H - T - B)
-    fmt = (lambda v: f"{v:,.0f}%") if unit == "%" else (lambda v: f"${v:,.0f}B")
+    fmt = ((lambda v: f"{v:,.0f}%") if unit == "%" else (lambda v: f"{v:.3f}") if unit == "ratio"
+           else (lambda v: f"${v:,.0f}B"))
     o = [f"<figure class='lc-wrap'><figcaption>{html.escape(title)}</figcaption>"
          f"<div class='lc-legend'>" + "".join(f"<span><i style='background:var({s['var']})'></i>{html.escape(s['name'])}</span>" for s in series) + "</div>"
          f"<div class='lc-box'><svg viewBox='0 0 {W} {H}' class='lc' id='{cid}' role='img' aria-label='{html.escape(title)}'>"]
@@ -244,6 +246,9 @@ def _line_chart(cid: str, title: str, xs: list[str], series: list[dict], unit: s
     for i, q in enumerate(xs):
         if q.endswith("Q1"):
             o.append(f"<text class='xt' x='{X(i):.1f}' y='{H - 8}' text-anchor='middle'>{q[:4]}</text>")
+        elif len(q) == 10 and q[4] == "-" and i > 0 and q[:7] != xs[i - 1][:7]:  # daily dates: label each new month
+            o.append(f"<text class='xt' x='{X(i):.1f}' y='{H - 8}' text-anchor='middle'>"
+                     f"{dt.date(int(q[:4]), int(q[5:7]), 1):%b}</text>")
     ends = []
     for s in series:
         pts = [(X(i), Y(v)) for i, v in enumerate(s["values"]) if v is not None]
@@ -274,7 +279,7 @@ def _line_chart(cid: str, title: str, xs: list[str], series: list[dict], unit: s
     o.append(f"<script type='application/json' class='lc-data' data-for='{cid}'>{json.dumps(data)}</script>")
     rows = "".join(f"<tr><td>{q}</td>" + "".join(f"<td>{'—' if s['values'][i] is None else fmt(s['values'][i])}</td>" for s in series) + "</tr>"
                    for i, q in enumerate(xs))
-    o.append("<details class='lc-table'><summary>Data table</summary><div class='scroll'><table><tr><th>Quarter</th>"
+    o.append("<details class='lc-table'><summary>Data table</summary><div class='scroll'><table><tr><th>{'Quarter' if 'Q' in xs[0] else 'Date'}</th>"
              + "".join(f"<th>{html.escape(s['name'])}</th>" for s in series) + f"</tr>{rows}</table></div></details></figure>")
     return "".join(o)
 
@@ -283,7 +288,7 @@ LC_SCRIPT = """<script>
 document.querySelectorAll('script.lc-data').forEach(function(tag){
   var d=JSON.parse(tag.textContent), svg=document.getElementById(tag.dataset.for); if(!svg) return;
   var box=svg.parentElement, tip=box.querySelector('.tip'), xh=svg.querySelector('.xh'), n=d.xs.length;
-  function fmt(v){ if(v===null) return '—'; return d.unit==='%' ? v.toFixed(0)+'%' : '$'+v.toFixed(1)+'B'; }
+  function fmt(v){ if(v===null) return '—'; return d.unit==='%' ? v.toFixed(0)+'%' : d.unit==='ratio' ? v.toFixed(4) : '$'+v.toFixed(1)+'B'; }
   svg.addEventListener('mousemove', function(e){
     var r=svg.getBoundingClientRect(), sx=(e.clientX-r.left)*d.W/r.width;
     var i=Math.round((sx-d.L)/((d.W-d.L-d.R)/(n-1))); i=Math.max(0,Math.min(n-1,i));
@@ -586,12 +591,146 @@ def _summary_tab(snap: dict) -> str:
     return "".join(p)
 
 
+def _conf_html(cf: dict | None, label: str = "Confidence") -> str:
+    if not cf:
+        return "<span class='mut'>No backtest calibration available (run backtest_wedges.py).</span>"
+    cls = {"High": "up", "Medium": "warn-t", "Low": "mut"}[cf["grade"]]
+    return (f"<b>{label}: <span class='{cls}'>{cf['grade']}</span></b> — historically {cf['win_rate']:.0f}% of {html.escape(cf['bucket'])} "
+            f"moved the right way over 20 trading days (n={cf['n']:,}), vs {cf['baseline']:.0f}% for any random 20-day hold: "
+            f"an edge of {cf['edge']:+.1f} pts, inside the ±{cf['margin']:.1f} pt noise band" if abs(cf['edge']) <= cf['margin'] else
+            f"<b>{label}: <span class='{cls}'>{cf['grade']}</span></b> — historically {cf['win_rate']:.0f}% of {html.escape(cf['bucket'])} "
+            f"moved the right way over 20 trading days (n={cf['n']:,}), vs {cf['baseline']:.0f}% for any random 20-day hold: "
+            f"an edge of {cf['edge']:+.1f} pts (noise band ±{cf['margin']:.1f})") + "."
+
+
+def _signals_tab(snap: dict) -> str:
+    sg = snap.get("signals") or {}
+    items = sg.get("items") or []
+    if not items:
+        return "<div class='card mut'>No pattern scan in this run.</div>"
+    cal = sg.get("calibration")
+    p = ["<h2>Wedge pattern signals</h2>"]
+    p.append("<div class='card' style='margin-bottom:12px'><b>How to read this.</b> A <i>falling wedge</i> (two downward lines "
+             "converging, upper falling faster) that closes above its upper line is a <b>buy setup</b>; a <i>rising wedge</i> that closes "
+             "below its lower line is a <b>sell setup</b>. Supporting checks: volume shrinking while the wedge forms, heavy volume on the "
+             "breakout, price on the right side of the 20-day VWAP and 200-day average, and the S&amp;P 500 trend. "
+             "<b>Confidence is measured, not guessed:</b> it is how often the same kind of setup worked in the backtest, compared with the "
+             "base rate of just holding a stock for 20 trading days.")
+    if cal:
+        b, s_ = cal["by_signal"]["buy"], cal["by_signal"]["sell"]
+        p.append(f"<div class='note'><b>Backtest ({html.escape(cal['period'])}, {cal['tickers']} tickers, {cal['signals']:,} breakouts):</b> "
+                 f"buy setups worked {b['win_rate']:.0f}% of the time vs a {cal['baseline']['buy']:.0f}% base rate; sell setups "
+                 f"{s_['win_rate']:.0f}% vs {cal['baseline']['sell']:.0f}%. In other words, wedge breakouts alone have shown "
+                 f"<b>little or no edge</b>, so most signals grade Low. Treat them as levels to watch, not as forecasts.</div>")
+    if sg.get("next_fed"):
+        p.append(f"<div class='note'>Next Fed rate decision: <b>{sg['next_fed']}</b>.</div>")
+    p.append("</div>")
+
+    order = {"Buy setup": 0, "Sell setup": 0, "Failed breakout": 1}
+    for it in sorted(items, key=lambda x: (order.get(x["signal"], 2 if x["signal"].startswith("Watch") else 3), x["ticker"])):
+        if it["signal"] == "No wedge":
+            continue
+        d = it.get("direction")
+        cls = "up" if d == "buy" else "dn" if d == "sell" else "warn-t" if it["signal"].startswith("Watch") else "mut"
+        p.append(f"<div class='card hold'><h3><a href='{_finviz(it['ticker'])}' target='_blank' rel='noopener'>{it['ticker']}</a>{_ptag(it)} "
+                 f"<span class='{cls}'>· {html.escape(it['signal'])}</span> <span class='mut'>· {it['price']:,.2f}</span></h3>")
+        if it.get("detail"):
+            p.append(f"<p class='note'>{html.escape(it['detail'])}</p>")
+        if it.get("checks"):
+            p.append("<ul class='chg-notes'>")
+            for name, ok, val in it["checks"]:
+                mark = "<span class='mut'>–</span>" if ok is None else "<span class='up'>✓</span>" if ok else "<span class='dn'>✗</span>"
+                p.append(f"<li>{mark} {html.escape(name)}{f' <span class=mut>({html.escape(val)})</span>' if val else ''}</li>")
+            p.append("</ul>")
+        if it.get("confidence"):
+            p.append(f"<p class='note'>{_conf_html(it['confidence'])}</p>")
+        elif it.get("confidence_if_triggered"):
+            p.append(f"<p class='note'>{_conf_html(it['confidence_if_triggered'], 'Confidence if it triggers')}</p>")
+        ctx = []
+        if it.get("vs_vwap20") is not None:
+            ctx.append(f"{it['vs_vwap20']:+.1f}% vs 20-day VWAP")
+        if it.get("vs_200dma") is not None:
+            ctx.append(f"{it['vs_200dma']:+.1f}% vs 200-day")
+        if it.get("volume_verdict"):
+            ctx.append(f"volume read {it['volume_verdict']}")
+        if ctx:
+            p.append(f"<div class='note mut'>Context: {html.escape(' · '.join(ctx))}</div>")
+        if it.get("earnings_context"):
+            p.append(f"<div class='note mut'>Earnings: {html.escape(it['earnings_context'])}</div>")
+        if it.get("events"):
+            p.append("<div class='note'><span class='warn-t'>Event risk:</span> " + html.escape("; ".join(it["events"]))
+                     + " <span class='mut'>— the backtest does not adjust for events, so outcomes around them are less predictable.</span></div>")
+        p.append("</div>")
+
+    p.append("<h2>All tracked tickers</h2><div class='card scroll'><table><tr><th>Ticker</th><th>Price</th><th>Pattern</th>"
+             "<th>vs 20-day VWAP</th><th>vs 200-day</th><th>Volume read</th><th>Events in next 20 trading days</th></tr>")
+    vc = {"Accumulation": "up", "Distribution": "dn", "Mixed": "mut"}
+    for it in items:
+        p.append(f"<tr><td><a href='{_finviz(it['ticker'])}' target='_blank' rel='noopener'><b>{it['ticker']}</b></a>{_ptag(it)}</td>"
+                 f"<td>{it['price']:,.2f}</td><td style='text-align:left'>{html.escape(it['signal'])}</td>"
+                 f"<td>{_pct(it.get('vs_vwap20'))}</td><td>{_pct(it.get('vs_200dma'))}</td>"
+                 f"<td class='{vc.get(it.get('volume_verdict'), 'mut')}'>{it.get('volume_verdict') or '—'}</td>"
+                 f"<td style='text-align:left;white-space:normal'>{html.escape('; '.join(it['events'])) or '<span class=mut>—</span>'}</td></tr>")
+    p.append("</table></div><div class='mut' style='font-size:12px;margin-top:12px'>Mechanical pattern rules and historical hit rates. "
+             "Past patterns do not guarantee future results, and this is not a recommendation to buy or sell.</div>")
+    return "".join(p)
+
+
+def _credit_html(c: dict) -> str:
+    tone = {"good": "up", "bad": "dn", "warn": "warn-t"}[c["tone"]]
+    p = ["<h2>Credit turning-point monitor</h2><div class='two'><div class='card'>",
+         f"<div class='posture {tone}'>{c['status']}</div><div class='mut'>High-yield bonds vs Treasuries (HYG/IEF) {c['ratio']:.4f} · "
+         f"selloff low {c['low']:.4f} on {c['low_date']}</div><p class='note'>{html.escape(c['why'])}</p>",
+         "<p class='note mut'>Why it matters: stocks rarely settle while lenders are still pulling back from risky borrowers. "
+         "Historically this rule confirmed the turn rather than predicting it: credit bottomed the same week as the S&amp;P 500 in "
+         "4 of 5 big declines since 2007, and the rule fired 1–3 weeks after the stock low. In 2022 it fired early and stocks fell "
+         "further; in 2008 chips bottomed four months before credit.</p></div><div class='card scroll'>"
+         "<table><tr><th>Credit gauge</th><th>5d</th><th>20d / 1m</th><th>Off 1y high</th></tr>"]
+    for r in c["ratios"]:
+        p.append(f"<tr><td>{html.escape(r['label'])} <span class='mut'>{r['pair']}</span></td><td>{_pct(r['d5'])}</td>"
+                 f"<td>{_pct(r['d20'])}</td><td>{_pct(r['off_high_1y'])}</td></tr>")
+    p.append("<tr class='grp'><td colspan='4'>AI lenders</td></tr>")
+    for r in c["lenders"]:
+        p.append(f"<tr><td><b>{r['ticker']}</b> <span class='mut' style='font-size:11px'>{html.escape(r['role'])}</span></td>"
+                 f"<td>{_pct(r['d5'])}</td><td>{_pct(r['m1'])}</td><td>{_pct(r['off_high_1y'])}</td></tr>")
+    if c.get("borrowers"):
+        p.append("<tr class='grp'><td colspan='4'>AI borrowers (stocks)</td></tr>")
+        for r in c["borrowers"]:
+            p.append(f"<tr><td><b>{r['ticker']}</b></td><td class='mut'>1w {_pct(r['w1'])}</td>"
+                     f"<td>{_pct(r['m1'])}</td><td>{_pct(r['off_high'])}</td></tr>")
+    p.append("</table><div class='mut' style='font-size:12px;margin-top:6px'>Lender and borrower rows use stock prices as a stand-in "
+             "for their credit. Direct bond yields (e.g. CoreWeave, Oracle) appear in the headlines below.</div></div></div>")
+    if c.get("spark_dates"):
+        n = len(c["spark"])
+        p.append(_line_chart("lc-credit", "High-yield bonds vs Treasuries (HYG/IEF), last 6 months", c["spark_dates"], [
+            {"name": "HYG/IEF", "values": c["spark"], "var": "--s1"},
+            {"name": "20-day avg", "values": c["spark_ma"], "var": "--s4"},
+            {"name": "Stabilizing above", "values": [c["trigger"]] * n, "var": "--s-fcf"},
+            {"name": "Selloff low", "values": [c["low"]] * n, "var": "--s-smh"},
+        ], unit="ratio"))
+    p.append("<details class='card' style='margin-top:12px'><summary><b>History: credit vs stock bottoms since 2007</b></summary>"
+             "<div class='scroll'><table><tr><th>Index</th><th>Stock bottom</th><th>Credit low</th><th>Credit stabilized</th>"
+             "<th>Rise already missed</th><th>Next 60 days</th></tr>")
+    for row in c["history"]:
+        p.append("<tr>" + "".join(f"<td>{html.escape(x)}</td>" for x in row) + "</tr>")
+    p.append("</table></div></details>")
+    if c.get("headlines"):
+        p.append("<div class='card' style='margin-top:12px'><b>AI debt &amp; credit headlines</b><ul>")
+        for n in c["headlines"]:
+            p.append(f"<li><a href='{html.escape(n['link'])}' target='_blank'>{html.escape(n['title'])}</a> "
+                     f"<span class='mut'>{html.escape(n['source'])} · {n['published']}</span></li>")
+        p.append("</ul></div>")
+    return "".join(p)
+
+
 def _market_tab(snap: dict) -> str:
     m, reg = snap["market"], snap["market"]["regime"]
     v, t, b, r, mac = m["vol"], m["trend"], m["breadth"], m["rotation"], m["macro"]
     p = []
     if snap.get("changes"):
         p.append(_changes_html(snap["changes"]))
+    if snap.get("credit"):
+        p.append(_credit_html(snap["credit"]))
 
     p.append("<h2>Market regime</h2><div class='two'><div class='card'>")
     p.append(f"<div class='posture {reg['posture'].split()[0]}'>{reg['posture']}</div><div class='mut'>Rule score {reg['score']:+d}</div><ul>")
@@ -744,6 +883,9 @@ def _summary_strip(snap: dict) -> str:
         items.append(f"SMH <b>{smh['price']:.2f}</b> {_pct(smh['chg_1d'])}")
     if snap.get("ai_financing"):
         items.append(f"AI financing stress <b>{snap['ai_financing']['level']}</b>")
+    if snap.get("credit"):
+        ct = {"good": "up", "bad": "dn", "warn": "warn-t"}[snap["credit"]["tone"]]
+        items.append(f"Credit <b class='{ct}'>{snap['credit']['status']}</b>")
     soon = [c for c in snap.get("earnings_calendar") or [] if c["days_until"] <= 14]
     if soon:
         items.append("Next earnings: " + ", ".join(f"<b>{c['ticker']}</b> {c['date'][5:]}" for c in soon[:3]))
@@ -754,6 +896,8 @@ def render_html(snap: dict) -> str:
     recent = snap.get("recent_earnings") or []
     tabs = [
         ("summary", "Summary", _summary_tab(snap), ""),
+        ("signals", "Signals", _signals_tab(snap), (lambda n: f"<span class='badge'>{n}</span>" if n else "")(
+            sum(1 for i in (snap.get("signals") or {}).get("items", []) if i["signal"] != "No wedge"))),
         ("market", "Market", _market_tab(snap), ""),
         ("holdings", "My holdings", _holdings_tab(snap), ""),
         ("earnings", "Earnings", _earnings_tab(snap), f"<span class='badge'>{len(recent)} new</span>" if recent else ""),

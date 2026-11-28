@@ -96,6 +96,12 @@ def compare(prev: dict, cur: dict) -> dict:
             notes.append(("good", f"Names near 52-week highs are back ahead of lows ({hb:.0f} vs {lb:.0f})."))
     crossed(("market", "rotation", "credit_hyg_vs_ief_20d"), -1.0, ("good", "Credit stress eased back above −1% (HYG/IEF, 20d)."),
             ("bad", "Credit weakened past −1% (HYG/IEF, 20d) — bond market joining the stress."))
+    ca, cb = _g(prev, "credit", "status"), _g(cur, "credit", "status")
+    if ca and cb and ca != cb:
+        notes.append(("good" if cb == "Stabilizing" else "bad" if cb == "New low" else None,
+                      f"Credit monitor moved from {ca} to {cb}."))
+    elif cb == "New low":
+        notes.append(("bad", "High-yield bonds vs Treasuries made another new low for this selloff."))
     fa, fb = _g(prev, "ai_financing", "level"), _g(cur, "ai_financing", "level")
     if fa and fb and fa != fb:
         notes.append(("bad" if ["LOW", "ELEVATED", "HIGH"].index(fb) > ["LOW", "ELEVATED", "HIGH"].index(fa) else "good",
