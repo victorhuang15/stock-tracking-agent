@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 22:36",
+ "generated": "2026-11-28 03:31",
  "as_of": "2026-11-27",
  "market_open": false,
  "market": {
@@ -40,7 +40,7 @@
    "dxy_20d": 1.935,
    "gold_20d": -9.271,
    "oil_20d": -18.087,
-   "btc_20d": -21.233
+   "btc_20d": -20.989
   },
   "breadth": {
    "n": 60,
@@ -48,7 +48,7 @@
    "pct_above_200dma": 70.0,
    "near_52w_highs": "8",
    "near_52w_lows": "0",
-   "pct_up_10d": 35.0
+   "pct_up_10d": 36.667
   },
   "semis_breadth": {
    "n": 18,
@@ -785,7 +785,7 @@
   {
    "ticker": "MRVL",
    "date": "2026-12-01",
-   "days_until": 4,
+   "days_until": 3,
    "holding": true,
    "planned": false,
    "why": "Your holding \u2014 AI infra - networking/custom silicon",
@@ -796,7 +796,7 @@
   {
    "ticker": "AVGO",
    "date": "2026-12-09",
-   "days_until": 12,
+   "days_until": 11,
    "holding": false,
    "planned": false,
    "why": "Custom AI chips + networking; read-through for MRVL",
@@ -807,7 +807,7 @@
   {
    "ticker": "ORCL",
    "date": "2026-12-14",
-   "days_until": 17,
+   "days_until": 16,
    "holding": false,
    "planned": true,
    "why": "AI data-center builder; financing-stress bellwether",
@@ -818,7 +818,7 @@
   {
    "ticker": "MU",
    "date": "2026-12-17",
-   "days_until": 20,
+   "days_until": 19,
    "holding": true,
    "planned": false,
    "why": "Your holding \u2014 AI infra - memory",
@@ -829,7 +829,7 @@
   {
    "ticker": "TSM",
    "date": "2027-01-14",
-   "days_until": 48,
+   "days_until": 47,
    "holding": false,
    "planned": false,
    "why": "Makes nearly all AI chips; capacity and demand outlook",
@@ -840,18 +840,62 @@
   {
    "ticker": "LMT",
    "date": "2027-01-26",
-   "days_until": 60,
+   "days_until": 59,
    "holding": false,
    "planned": false,
    "why": "Defense/space spending read-through for RKLB/RDW",
    "eps_est": 8.338,
    "last_surprise_pct": 6.01,
    "beats_last4": 3
+  },
+  {
+   "ticker": "NOW",
+   "date": "2027-01-27",
+   "days_until": 60,
+   "holding": true,
+   "planned": false,
+   "why": "Your holding \u2014 AI software - enterprise workflow",
+   "eps_est": 1.072,
+   "last_surprise_pct": -2.26,
+   "beats_last4": 3
+  },
+  {
+   "ticker": "ASML",
+   "date": "2027-01-27",
+   "days_until": 60,
+   "holding": false,
+   "planned": false,
+   "why": "Chip equipment orders; long-lead signal for semis capex",
+   "eps_est": 15.388,
+   "last_surprise_pct": 9.86,
+   "beats_last4": 3
+  },
+  {
+   "ticker": "META",
+   "date": "2027-01-27",
+   "days_until": 60,
+   "holding": false,
+   "planned": false,
+   "why": "Hyperscaler capex guidance",
+   "eps_est": 8.719,
+   "last_surprise_pct": -29.33,
+   "beats_last4": 2
+  },
+  {
+   "ticker": "MSFT",
+   "date": "2027-01-27",
+   "days_until": 60,
+   "holding": false,
+   "planned": false,
+   "why": "Hyperscaler capex guidance",
+   "eps_est": 4.855,
+   "last_surprise_pct": 3.59,
+   "beats_last4": 4
   }
  ],
  "recent_earnings": [],
  "capex": {
-  "fetched": "2026-11-27",
+  "fetched": "2026-11-28",
   "latest_quarter": "2026Q3",
   "quarters": [
    "2019Q1",
@@ -1342,14 +1386,14 @@
    "vs_50dma": -27.211,
    "vs_200dma": -16.789,
    "rsi14": 40.326,
-   "atr_pct": 10.803,
+   "atr_pct": 10.804,
    "rvol20": 136.995,
    "drawdown_from_52w_high": -46.673,
    "rs_vs_spy_1m": -28.506,
    "rs_vs_smh_1m": -11.722,
    "earnings": {
     "next_date": "2026-12-17",
-    "days_until": 20,
+    "days_until": 19,
     "eps_est": 38.246,
     "rev_est_b": 61.76,
     "history": [
@@ -1387,14 +1431,14 @@
    },
    "volume": {
     "rvol": 0.876,
-    "volume_last": 26904909.0,
+    "volume_last": 26904900.0,
     "volume_avg50": 30713786.0,
     "updown_vol_ratio_50d": 0.748,
     "obv_slope_20d": -0.419,
     "obv_divergence": null,
-    "cmf20": -0.12,
+    "cmf20": -0.121,
     "mfi14": 48.65,
-    "vwap20": 716.554,
+    "vwap20": 716.555,
     "vs_vwap20": -9.714,
     "avwap_from_52w_high": 914.098,
     "vs_avwap_high": -29.225,
@@ -1465,7 +1509,7 @@
      380659600.0,
      341518200.0,
      288529800.0,
-     315434709.0
+     315434700.0
     ],
     "price_spark": [
      958.009,
@@ -1567,14 +1611,14 @@
    "vs_50dma": -22.237,
    "vs_200dma": -2.183,
    "rsi14": 40.839,
-   "atr_pct": 11.901,
+   "atr_pct": 11.902,
    "rvol20": 134.877,
    "drawdown_from_52w_high": -34.628,
    "rs_vs_spy_1m": -20.91,
    "rs_vs_smh_1m": -4.126,
    "earnings": {
     "next_date": "2027-02-02",
-    "days_until": 67,
+    "days_until": 66,
     "eps_est": 2.931,
     "rev_est_b": 17.06,
     "history": [
@@ -1612,16 +1656,16 @@
    },
    "volume": {
     "rvol": 0.706,
-    "volume_last": 22329180.0,
+    "volume_last": 22329200.0,
     "volume_avg50": 31613474.0,
     "updown_vol_ratio_50d": 1.02,
     "obv_slope_20d": -0.066,
     "obv_divergence": null,
     "cmf20": -0.075,
     "mfi14": 48.205,
-    "vwap20": 482.318,
+    "vwap20": 482.319,
     "vs_vwap20": -11.979,
-    "avwap_from_52w_high": 506.213,
+    "avwap_from_52w_high": 506.214,
     "vs_avwap_high": -16.134,
     "high_date": "2026-10-06",
     "distribution_days_25": 4,
@@ -1690,7 +1734,7 @@
      978040100.0,
      931809700.0,
      880177700.0,
-     902506880.0
+     902506900.0
     ],
     "price_spark": [
      456.16,
@@ -1795,7 +1839,7 @@
    "rs_vs_smh_1m": -21.673,
    "earnings": {
     "next_date": "2026-12-01",
-    "days_until": 4,
+    "days_until": 3,
     "eps_est": 1.101,
     "rev_est_b": 3.15,
     "history": [
@@ -1833,7 +1877,7 @@
    },
    "volume": {
     "rvol": 0.713,
-    "volume_last": 18352707.0,
+    "volume_last": 18352700.0,
     "volume_avg50": 25725286.0,
     "updown_vol_ratio_50d": 0.769,
     "obv_slope_20d": -0.325,
@@ -1911,7 +1955,7 @@
      908056600.0,
      879874900.0,
      851161800.0,
-     869514507.0
+     869514500.0
     ],
     "price_spark": [
      208.784,
@@ -1987,7 +2031,7 @@
     },
     {
      "level": "warn",
-     "text": "Earnings in 4 day(s) (2026-12-01) \u2014 event risk; implied move typically ~27%"
+     "text": "Earnings in 3 day(s) (2026-12-01) \u2014 event risk; implied move typically ~27%"
     },
     {
      "level": "info",
@@ -2058,11 +2102,11 @@
     "beats_last4": 2,
     "last_date": "2026-11-09",
     "next_date": "2027-02-25",
-    "days_until": 90
+    "days_until": 89
    },
    "volume": {
     "rvol": 0.51,
-    "volume_last": 10429051.0,
+    "volume_last": 10429100.0,
     "volume_avg50": 20436916.0,
     "updown_vol_ratio_50d": 0.808,
     "obv_slope_20d": -0.097,
@@ -2140,7 +2184,7 @@
      257706000.0,
      241973200.0,
      261987900.0,
-     272416951.0
+     272417000.0
     ],
     "price_spark": [
      63.81,
@@ -2221,7 +2265,7 @@
    ],
    "planned": false,
    "insider_activity_30d": {
-    "form4_count": 8,
+    "form4_count": 10,
     "form144_count": 9
    }
   },
@@ -2279,11 +2323,11 @@
     "beats_last4": 3,
     "last_date": "2026-11-04",
     "next_date": "2027-02-24",
-    "days_until": 89
+    "days_until": 88
    },
    "volume": {
     "rvol": 0.621,
-    "volume_last": 8227207.0,
+    "volume_last": 8227200.0,
     "volume_avg50": 13247036.0,
     "updown_vol_ratio_50d": 0.698,
     "obv_slope_20d": -0.321,
@@ -2361,7 +2405,7 @@
      201028700.0,
      190874100.0,
      178148300.0,
-     186375507.0
+     186375500.0
     ],
     "price_spark": [
      10.37,
@@ -2463,7 +2507,7 @@
    "vs_50dma": -18.311,
    "vs_200dma": -16.303,
    "rsi14": 41.088,
-   "atr_pct": 7.185,
+   "atr_pct": 7.186,
    "rvol20": 95.423,
    "drawdown_from_52w_high": -34.212,
    "rs_vs_spy_1m": -16.784,
@@ -2471,7 +2515,7 @@
    "earnings": {},
    "volume": {
     "rvol": 0.751,
-    "volume_last": 7695406.0,
+    "volume_last": 7695400.0,
     "volume_avg50": 10249906.0,
     "updown_vol_ratio_50d": 0.562,
     "obv_slope_20d": -0.392,
@@ -2549,7 +2593,7 @@
      -206600.0,
      -15083200.0,
      -29122700.0,
-     -21427294.0
+     -21427300.0
     ],
     "price_spark": [
      552.6,
@@ -2658,7 +2702,7 @@
    "rs_vs_smh_1m": -15.707,
    "earnings": {
     "next_date": "2027-01-27",
-    "days_until": 61,
+    "days_until": 60,
     "eps_est": 1.072,
     "rev_est_b": 4.37,
     "history": [
@@ -2696,7 +2740,7 @@
    },
    "volume": {
     "rvol": 0.455,
-    "volume_last": 7116107.0,
+    "volume_last": 7116100.0,
     "volume_avg50": 15639696.0,
     "updown_vol_ratio_50d": 0.613,
     "obv_slope_20d": -0.227,
@@ -2774,7 +2818,7 @@
      -98828400.0,
      -86132500.0,
      -70653400.0,
-     -63537293.0
+     -63537300.0
     ],
     "price_spark": [
      145.59,
@@ -2859,7 +2903,7 @@
    ],
    "planned": false,
    "insider_activity_30d": {
-    "form4_count": 24,
+    "form4_count": 18,
     "form144_count": 3
    }
   },
@@ -2883,7 +2927,7 @@
    "rs_vs_smh_1m": 7.117,
    "earnings": {
     "next_date": "2027-02-03",
-    "days_until": 68,
+    "days_until": 67,
     "eps_est": 3.253,
     "rev_est_b": 142.33,
     "history": [
@@ -2921,7 +2965,7 @@
    },
    "volume": {
     "rvol": 0.623,
-    "volume_last": 14018418.0,
+    "volume_last": 14018400.0,
     "volume_avg50": 22487120.0,
     "updown_vol_ratio_50d": 0.785,
     "obv_slope_20d": -0.161,
@@ -2999,7 +3043,7 @@
      -462391700.0,
      -486483800.0,
      -514400700.0,
-     -500382282.0
+     -500382300.0
     ],
     "price_spark": [
      338.86,
@@ -3097,14 +3141,14 @@
    "vs_50dma": -17.01,
    "vs_200dma": -29.2,
    "rsi14": 40.628,
-   "atr_pct": 7.307,
+   "atr_pct": 7.308,
    "rvol20": 88.445,
    "drawdown_from_52w_high": -56.518,
    "rs_vs_spy_1m": -20.186,
    "rs_vs_smh_1m": -3.402,
    "earnings": {
     "next_date": "2026-12-14",
-    "days_until": 17,
+    "days_until": 16,
     "eps_est": 1.89,
     "rev_est_b": 21.33,
     "history": [
@@ -3142,13 +3186,13 @@
    },
    "volume": {
     "rvol": 0.442,
-    "volume_last": 15508574.0,
+    "volume_last": 15508600.0,
     "volume_avg50": 35079950.0,
     "updown_vol_ratio_50d": 0.694,
     "obv_slope_20d": -0.337,
     "obv_divergence": null,
     "cmf20": -0.195,
-    "mfi14": 32.643,
+    "mfi14": 32.642,
     "vwap20": 118.969,
     "vs_vwap20": -9.951,
     "avwap_from_52w_high": 142.804,
@@ -3220,7 +3264,7 @@
      -871706300.0,
      -892780600.0,
      -931272100.0,
-     -915763526.0
+     -915763500.0
     ],
     "price_spark": [
      153.472,
@@ -3634,6 +3678,18 @@
   "RKLB": [
    {
     "form": "4",
+    "date": "2026-11-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000159/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
+    "date": "2026-11-27",
+    "what": "PRIMARY DOCUMENT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000158/xslF345X06/edgardoc.xml"
+   },
+   {
+    "form": "4",
     "date": "2026-11-25",
     "what": "PRIMARY DOCUMENT",
     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000157/xslF345X06/edgardoc.xml"
@@ -3899,54 +3955,6 @@
     "date": "2026-11-09",
     "what": "144",
     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000195917326007841/xsl144X01/primary_doc.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960926000037/xslF345X06/wk-form4_1793235984.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000133494426000036/xslF345X06/wk-form4_1793235977.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000166742226000038/xslF345X06/wk-form4_1793235971.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000210346926000014/xslF345X06/wk-form4_1793235965.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000178106426000020/xslF345X06/wk-form4_1793235957.xml"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-28",
-    "what": "FORM 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539126000032/xslF345X06/wk-form4_1793235951.xml"
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-10-28",
-    "what": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-10-28",
-    "what": "Earnings results",
-    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26-8xk.htm"
    }
   ],
   "GOOG": [
@@ -4033,12 +4041,6 @@
     "date": "2026-10-29",
     "what": "10-Q",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-10-28",
-    "what": "Earnings results",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
    }
   ],
   "ORCL": [
@@ -4071,12 +4073,6 @@
     "date": "2026-11-02",
     "what": "424B5",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442729/d181425d424b5.htm"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-10-28",
-    "what": "Reg FD disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
    }
   ]
  },
@@ -4150,7 +4146,7 @@
    {
     "title": "Micron: 3.9x Earnings Is Insane (NASDAQ:MU)",
     "source": "Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFpBZDdtN2ZxUUZmUzlrSnJXdV9kcF9GUnppSmQybVNnSTZLcTdsWlJhYnI2SlhFSnhBNGZ6akhhVEI3d2xJUGRlQnNXRG1DeTlXcURiamJzdWoyTURpZHlibEJLN0poc1hWV1hycThGa2RFbm1teW9oNDV4eFVFQ1hwNWUxLTJQYW84aDN6ZmFRLTA5aTdCZmM2eTI?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vN3lPN3E2NXNlLVJsbG1US1lCd1doa21VcEI5ckZ2Q1pVaGkxbVd2QWYzbkJ4NHlZTUtwT25sTHlSSjdjc2pSVlFfS05IN3lXc3NFRW95bGZzOGhSbVJDX0tMdVpRRnVPTEdYNER3YUxYckluRGlpU3BkTQ?oc=5",
     "published": "2026-11-27 16:56"
    },
    {
@@ -4172,36 +4168,36 @@
     "published": "2026-11-25 13:10"
    },
    {
-    "title": "Micron Falls 7% as NVIDIA Pullback Partially Reverses Monday's AI Chip Rally; SanDisk and SK Hynix Drop 6%",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEhYd2YzdW9RLU5fRm1YYllkNjlZVlU0d3BKcXM1UzNXZkduWmZWMWlsTTR5WFVKX2RxdnNFSXd6RElyenpGYVBuanUza240SU9KM1lYQlo1dmdsNkNQeU1PVTNCbkhtRzF4XzFyc2xlcjh0OUd6aGNFelAyU3Y4a0FnRHl4S19nMGRYRklRSUtGeklHWXVkOEFITUhFUy13Q1ZzdnBCSXpMb19Vdmx1RFVPRjcxdDE4T2xaOGVlMjdaaW1tRDh4ODRHLVpxNzFxTG1IR09PZWhvakptRXlv?oc=5",
-    "published": "2026-11-24 14:07"
+    "title": "Prediction: Micron Stock Is Going to Soar After Its December Earnings Report",
+    "source": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHVLUzdvd3E4NlNvVW1IZ1ZESFVNckQ0V0lIZWtYZ0RLMFVZZ2NlVlliTW1PTklGUTZGMXRMS2ZOVi1qZ3lBV1YzYU1PVlJRTDRCdnJZSW9SUFJ3ZGF0eTFKcEVpUV9zY1VYQkhGcW41MkRNeFFZUlFHWFA3TU1TeU1NVm52VUhETkJN?oc=5",
+    "published": "2026-11-20 12:00"
    }
   ],
   "AMD": [
    {
-    "title": "Broadcom's Custom AI Chips Emerge as Nvidia's Toughest Rival, Not AMD",
+    "title": "Advanced Micro Devices (NasdaqGS:AMD) Stock Forecast & Analyst Predictions",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSi1sLTlqZHlneV9XZlBURU95YTZyNDFHM0NaSll6SnVuVW41VnlRVWUyWmtQUUV6SWkzSVcyM2N2eDhpYTloUW02OWh1MVFnOGNRdHJmejBJdUh4REFnT3lZbzRFLVRqVFBmVnNTeUpXcnBMc0dIR3gxTW1aeVJNWkRlU0E1eFpib0l6NnRHWUU?oc=5",
+    "published": "2026-11-25 08:00"
+   },
+   {
+    "title": "AMD Just Crushed Nvidia by 32 Points After Scandal. Here\u2019s How NVDA Can Come Back",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0JfNmlLTGtaZmNZT0dUZUw2b0QyeDlPdzQ5NHdHMDYzRUk2NkVaOHpSd09VY3ZkdXBzWWZsejNXVkkzZTA5QzQxZ1UxMzFYSTl6YlJBOEFtaHNQRkRIN2xWUGRGbktzTkw5V3RyUVZkdGF3am1GT3ExcDZxZE5UQzNFVlhYR1VuZ19PYUlaYU56QXo5c1JCY0wwRmgzemdqQ0dNMGJMSHR2azZiWEQ2VmdMMkNkQjRFZFlBNFplWEM?oc=5",
+    "published": "2026-11-14 08:00"
+   },
+   {
+    "title": "Why Advanced Micro Devices Stock Popped Today",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWxCQTdkeG9YbzFaWFNmcmI1Q19ZakxPYjZQMFlkaVdtWHQwZzQyR2gzbzlvaFdhalBwUzVQelAzd2RsRVhtTl94eXhFNDdGX1JYd0JGS2RhNVlGVzBnckpkeG52M0xtLTB4R2E3UFE1VWdUcXBTaGxqbVd1RDVfdUZaZmhlTUI1a3YwbWU5WnhkZEtNZEJGN0NMNkJhSUJ4SkZibUo1d0NHOGVQWlVHODJkc21EeEhmVGh2VTBQUHFKbjVRV3hWVEFEWQ?oc=5",
+    "published": "2026-11-11 08:00"
+   },
+   {
+    "title": "UBS Cuts AMD Price Target to $700, Supply-Chain Resilience Stands Out",
     "source": "BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVUlpa1B3cEJxajc5VUFuU3FjZUI4amN1RndrYXQ2X2RFbC1OVE5UbU95VlZCSHpaMV9LYUc1RmNIWGJReFY4LTEzYW00RWZ4d0lqZE5RSVlSZU11RG5sWGVtRFpsaVN0VEtFc0t2cm80NVZZc2c?oc=5",
-    "published": "2026-11-27 18:25"
-   },
-   {
-    "title": "Cerebras Expands AI Inference Reach: Can It Challenge NVDA & AMD?",
-    "source": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkhRZ0hVRDh5Q1Y3dXBkTldDVGxBNklVNGk0ZmNCTlBaT1dsajRuOWpULURLTEtBU2wyT3hzdTNYaC05SDdJY1lSWVVDb2tmYnZKYXN1Y0lqNHduVVVTWFhkQmY2WGE4NHFRNGhhY2FxU296NnR2dE9kQVNPZjlERkdFQjVaM1JSOHRDWjQ1OE5LNkNNRm01NEswblJ1dFQ2aENTVDA0YVlpTUh6cm9YcHJKbFh4Rzhr?oc=5",
-    "published": "2026-11-26 16:14"
-   },
-   {
-    "title": "How Is Advanced Micro Devices (NASDAQ:AMD) Riding Data Center Growth to a Record Quarter?",
-    "source": "Kalkine Media",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzhhOXcwaW9lUV9WT3JoemdrXzkzYmVGRFhZb0NGV0xtS2UweGZ3UXh3NThqVkhNaEFHc0NoTTViMWhEUi1WSHVfQnZZWTJWWW1hNElncVgwRlo5Nm1zWTAzU2dMR2hGRzNmUlNFQUlMM0tFU3FRd2d0OFBvUHRXajFxSUtCYVZzVTdUd0pHRWo2Mi1hOTEtWDJ6M1VlUXhwNkFfRmIyM1RSYllPbjd1T09uVldtUXhsM1ZKeGowSTg3NUwtb0FVZDFCTQ?oc=5",
-    "published": "2026-11-26 13:48"
-   },
-   {
-    "title": "Analog Devices Inc Stock (ADI) Moved Up by 4.40% on Nov 25: Facts Behind the Movement",
-    "source": "TradingKey",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHg2LVA3WTFSTm9NaFRvLUNRaTY1OFR6V2Y4QXplS1dGWFFPTktSbXZQY21KVGcwcXFNODVzTUJQbWxmNnBOUzM2RlJ6VmZ2TFhhQ3NpeDF1OWZYUS1HNUM5LW5TSGRVWG1FdzU4dnA2d2Zod19ONDd1eGFtUDlxWUtRZ1NvNTBxVlE?oc=5",
-    "published": "2026-11-25 19:15"
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RYlNJNm0ycFlOaTJxaFR3bFdyeVF2cEJYOEpJd2dCT2JCcG9YRUxKTDM1dzVaWGVTejlWTUdXSGtJRWljZEhfUHQ5STBWME1xWFBTVnpfcmF6X0x0eWI3N3o0OTBsV1lpUFhxSndGVFZwR1VDV0E?oc=5",
+    "published": "2026-11-05 08:00"
    },
    {
     "title": "Advanced Micro Devices (NASDAQ:AMD) Q3 2026 Earnings: Data Center Nearly Doubles and Guidance Tops Consensus",
@@ -4224,12 +4220,6 @@
     "published": "2026-11-26 14:38"
    },
    {
-    "title": "Wall Street\u2019s New M&A Mood: Why Both Marvell-Lumentum and CrowdStrike-Zscaler Hit Pushback",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEc4X1RCOC0wbUNGN0hhaEpFd0lVbUdwNEYzWVJJOUlqWkJYQWFIMDU2dU1qXzJIRVF5cXBtWWdPLXF2TklCVnhNanlRWkctMGdOeW4tUUYtR05iTk1SREl1UGprS3FPTTR6R0RMbXdYUjlaOFY3U0RRVUpNOV9SYmk0Z05hcGdfNkxhTFptLUdvWVRTZ041S3QyRGZKbmVJazY1NXpVS0oyY0hwTWUzeU1WYWZpMnR6WmVSQjlndC1Na2dBc1A4LWdCTQ?oc=5",
-    "published": "2026-11-24 13:45"
-   },
-   {
     "title": "Marvell Is Still Down 41% in a Month. Did Today Just Mark the Bottom for MRVL Stock?",
     "source": "24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjUxVXJqSjZQTHBreHUtM2lNZm5EWmhPaHZOUEVJamVWWUZwRldNQURUaW5hWnNLMlZHUURFbjFoZUthMDk5OXI1QUhpWEM4QlRtOWE2VHVZMXJLcXBIaVFfRm1obmxMNFdYQ2d6QUVDNlFydWJjRDVfUE9iTlczR1hGZ2VVQUF3cThMXzNncGloeEpOSlVxWnRBTDhzc2xWQTVxY081VkdqcFF3X2tXRDlyTzFMSHBYQVpoTzFsM284QWc?oc=5",
@@ -4240,6 +4230,12 @@
     "source": "The Globe and Mail",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHlnbWVzYnVOdFBSMGxYUnZEQnRmemtnUnNQY3N3V0VzaEFTQ1hER3RSZU50eDVOWUxGa0E3QXgyb0piRVV2MXotMDN4MHlqUXdhLTNLeURVM2VtTm1QVGI3SlNJaV9mX0VZMVJiSVdfN092R3lrclpvOVYtajRSUG4ycERwc2pMS2NrLUVhZXdXWEJDNEdQRE9oc3R2UTNPTGwzNk1nVGZ1S1BlNm1CYy1qOE9FNVgxcENxeVlYTmtYVGFoaWVKdy0xeHM3VGhCcGhR?oc=5",
     "published": "2026-11-23 18:00"
+   },
+   {
+    "title": "Prediction: This Under-the-Radar AI Stock Could Have a Big 2030 Ahead",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUJjVTlEVGxJckpNUTlXbmJ5a29UcUhldy1VR1VCUnpzZ2VMOElGR3doUk0zalJPSm5fSTdfenNTdVBxRDRtWXBrY2llVThpQ2lvRGZNdW5EdUZGdjFDTDZ3enk4QktvbnBXZXZJYzdEckp5cG1JVkVuNXV3YjN5cXdPUjdEU3VONm94UGpjZDhfYS1wV2VkR2VhOXYwWUdsUmhzS3NZa2VuNmFLcFd5ZzRkNlc?oc=5",
+    "published": "2026-11-23 13:04"
    }
   ],
   "RKLB": [
@@ -4256,22 +4252,22 @@
     "published": "2026-11-23 08:00"
    },
    {
-    "title": "Jim Cramer Says Rocket Lab Has 'Gotten Too Cheap' Just After Its Electron Rocket Hit 100 Launches Faster Than Any Other Commercial Rocket",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTjJqcURNeU1NWFVud0JaTmN6T3dnRnI5cC02bDZZaUVWNDdrd1lVUGt1T2ZwT1d2dWFTVVpvZ0RvMFAxTkR4QUpQU01oOWRDM19MaTBFUWNNbmhZTl9iZ0xuaF9WWnU3ajUweHpUZktqaEZsLXdvdmdYT1Z5ellHS3FEVzRfMnJieDJFejA4V2FuMkdQamhkVERPcUlKU0c1aWotZnQ3NTctYVh5TGs1dUdtSEJ1MHJqYTFOTTlhdU84MGRGTFl3dnhPUmgzQ1dqenM4aHdOOEo3NHFvS1BSdjYwM2hfczBLTVR4b1JuZFprWmd3Q0M2VlYzWTByZW1LRmVNLTVwLURXeU0?oc=5",
-    "published": "2026-11-19 08:00"
+    "title": "Rocket Lab\u2019s (NASDAQ:RKLB) Q3 2026: strong sales, guides for strong sales next quarter",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDFFZTB4YVBhYjIzVk5mV0hnejA3QkpJejdDUXFoRjFUc2FpZnRfQ3pIcG10eVZaM1JFTFhzSnVaOEQzbXRRYTVGX0FiMWlfQXNZeHpvS2JPVlhlMl9kdlZqUzI5di1aQVFOSWYwS3lhcHlhQUszUlRZVGNacU5VeVJEVS01aEdYU0NnYkFfVHp1dXls?oc=5",
+    "published": "2026-11-10 08:00"
    },
    {
-    "title": "There Are 8 Billion Reasons to Buy Rocket Lab At $50",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORloxcF9lOHYzR0hXUkFPQjVfZjd1ZWhxOHdsTW15ODY5N3oxeWFSQ1hGNTgyLTRxSmtfMzROZjdRLU1obGVNWEhfcUc2cVV4WjdORVVsWUxkcFR3UzM1TUJ1V0xBNnNRQ21ENThrZzRPb29aSGduWUczR29oS0xsdWpXRjd3SnRsem9idFRIb3FqU2d1SXZhWlBlYw?oc=5",
-    "published": "2026-11-18 08:00"
+    "title": "Rocket Lab Earnings: $268M Q3 Revenue, AST Also [2026]",
+    "source": "shattered.io",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZm00aGNHSThnN0NuVDhfWmJFc3ZqUkhLVmNoT001RDhhUTdkVkZjSGlyZkJneHBMUFpjbTJJMV9ZY0d2YWVjdXdBSkVONTFWWVlsMFo0akdiTmhXbFMzQV94Mjd1ZXdUZGJBTjhJSFAzRzh3VGtuNkFRc3VmOW0tN1dpUF9GTXRUR0RTanF6RV9IUEE?oc=5",
+    "published": "2026-11-09 08:00"
    },
    {
-    "title": "Rocket Lab Investors Need January Neutron Tank Test Success to Move Toward $90, Not Congressional Alignment",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzM3Sm5rb2Q4SWJNQjFzaWw1OTIyTVhZZUxrejk2azJRdlVaajdFbFB3LWtEWlJBSmFYWWN6UWRwR1NZdEJFTnJvbzVsWkI1RmxKRkhacl81MjJuTEFyMkx0d1d1U3R1M1QwZkp6LUdjeHNteEFqbHgtY3oydzdqV0dwd1V2WnByUU1KaldfUmZpNUNBV3NkR3BmX3JST0w3TTlmU3J1cVVPaVBLQXV6TVhZbWpKcjJFa3poOXRzVEFMak4xYlU5QUYyWXVCWjRWNnNoV2VNSEZIcWdOa01CWmtWaw?oc=5",
-    "published": "2026-11-16 08:00"
+    "title": "Rocket Lab posts record $267.8M quarter, but a wider Q4 loss guide and 12.6% more shares temper the beat",
+    "source": "Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX04wZlQtNlE0cVJHNU12NENLbVROM2RxNWpuQkVCdEw2eGIwbnV6c2J6U180Q2I4bGJ1VFM0VlhxVEwzUWwwNHV3aHlNRVM0YUtLWVJwWjkzajQtYUtad1huRF9CWXgxbGdQSTlJT3JGYVdQYW5YM2E1eWlIZ3VQdWs0RXQxWjhnTUV6UHVHMVFiZ25nR2laaUNrVHR5cy1teExMSHBrQWs0VHhyMEMzVjJyaUFJZU5y?oc=5",
+    "published": "2026-11-09 08:00"
    }
   ],
   "RDW": [
@@ -4306,8 +4302,45 @@
     "published": "2026-11-11 08:00"
    }
   ],
-  "NOW": [],
+  "NOW": [
+   {
+    "title": "ServiceNow (NOW) Down 16% Since Last Earnings Report: Can It Rebound?",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOEZXcUtVOXlHYXNseERvUWxzLXpKelF5S04zLU9hRmZDWW9IREVMWkFUYjRfSnF3WEVHXzJEeC1aZ0ZLYm1mQjRyVEJqNE5IT1gweTJwR3l6ekwyX1FDM3FPWEpNTUVZYnZGNXh4cllJc3MxZDM0cmlsTzZzVEFYTFQtZ0tiUDhPV2kySDlEQ1F3czQxVlNSbw?oc=5",
+    "published": "2026-11-27 15:30"
+   },
+   {
+    "title": "Down 26% This Year, Is It Time to Buy Salesforce Stock Before Earnings?",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajNLRzB1SllHODZ1OUwzY0tfc09PNHZoZW5XOUZ6RGRZSVJLZ2lkYVV0bkhsX0poWDlXc1ljdXpwUjNEN0EyX1A5cGtySG9uNHBfSjJ4d3pySE1JUGRsM1JfcmdpVElOVjhRaHh2dWUxc1E5NVpnS2ZjTWF2aHFqX05uUjk1b29Gejkyb3JZVFBSQ1RhZkUwMUc1ajZ1elFKZm84OFF6a0RUcVEzRDFVV2ZR?oc=5",
+    "published": "2026-11-27 12:57"
+   },
+   {
+    "title": "Workday\u2019s AI Sales Tripled and Workday Stock Still Fell 7%",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTBDaFpPTDdMRHdyTU5sdmNXeUxSUUp0QnI0Q1VpOFBYeWROOGhodEVURTI4eFFJZkZaM2Z0ck9vZFM5WlJIb2RXcUlfV1VMdElEeFVLTHdxb2xqY0lmWjBGZUtJZTUxRDN4SVdQS2IwRWRtSHVFM0J6cDA5YjNvcXVSS3Zia09hYzB6ZTAzU1RobGxPaUxZWkotbTVJSUpyakE?oc=5",
+    "published": "2026-11-25 16:43"
+   },
+   {
+    "title": "ServiceNow (NYSE:NOW) Stock Forecast & Analyst Predictions",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNk1ucXNOYlJsT0txR1dDUEluamZQVWFZaDNWN3FwQXFVYkJyOU1kTE9kZXZhVmlEMXVMemFFdHQxdHJHWEp5NW5DM29aZDlQQ3A5dTlRX1E5R0lZRXZZdHB6SlRoZXg5V3JKZ0VHTVcyLUJvaUE?oc=5",
+    "published": "2026-11-24 08:00"
+   },
+   {
+    "title": "ServiceNow Q3 Earnings Call Highlights AI Growth and Outlook Risks",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREJka05oRVl2SzhZaU9BZGVWZUl6c3FkNWVxYm5NTzh1NHN2X3NRYk5VMkdET0gwMlFYeXJnYVpBVm93QlpGLUhxUHBuNlExbk1WOTdPTGdsaGtWZVFhNmlXLVYzWlpfY0ZHQ1QtT3JhMC0zYjRzZmp0U3JVNG15S0dTSlpmbXhxQmxIRmFzU3IzUEFXcWFJbVZ1bFdkWWVLQkloXw?oc=5",
+    "published": "2026-11-04 08:00"
+   }
+  ],
   "GOOG": [
+   {
+    "title": "Warning for Alphabet Investors: MScience Data Show Q4 Search Revenue Tracking Below Consensus",
+    "source": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOS1EQkhnUUNmQmY3NGpDbjc1MmlNbzFfNVdVcHNRUVcwZ3I0LTdRTXo0OEVrQnJwVWtkQ1Ffa1NZNlc2X3ppczgtd3ZpaGM4eTBHVmgyS2FqWlNOcGVtWkRpRS16WFFGM0xnWFVWelpkYkxfbVZZRXZST0k0YWR3NGZFMmtnY3YxdTNFWUxOeHhnRy1XdjA5WHg0eWY0ZlphdC1Qdm9JQTJCckpWalN4Zm1wSWx6bzZlX0VTQklzOU1kSHdOUlJ1cjhxcw?oc=5",
+    "published": "2026-11-27 23:49"
+   },
    {
     "title": "Billionaire David Tepper\u2019s Appaloosa Opened a $172 Million Stake in Oracle",
     "source": "24/7 Wall St.",
@@ -4331,44 +4364,38 @@
     "source": "TradingView",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFd4Y015MHhlZTZhLWJENVRpVzBuQjFUWXlPWnFCbm92U3BBVW80MXFmOXRQUkdQbU9jN0dEaUI0VThhazNkYktENnZDSFZrclJqRXVxRmNOOWNjeXpsWXZURzNGeXp2VUM3ZkRYSmdhTHJpTnJVYzAzekpBUk5NekljSzFNb3dKWFhmZENHTGI1MzlSdHBUbHFzVEkyZnU2WkMySU16bnlnWkQ2cVdFT0F1MTFoN1p6UnVxS3h0WV9WS3owOVE?oc=5",
     "published": "2026-11-04 08:00"
-   },
-   {
-    "title": "Cathie Wood Adds $11.2M of Palantir After Earnings Beat, Trims Alphabet by $3.5M",
-    "source": "BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94OXh5ZGhpeVFCemdjZ1p4Y3NncUUyVXV0UDdRWEdqX004MlhKQnM2dGt1UTZTX0lBdi13RGNfMzJJVkY4aFVfNUZzaUJucHRUQWJmb1ZkWktHQ0xmTDAzMUp0R1h0eWNtZ2VpSUdpci0yLTFJUEE?oc=5",
-    "published": "2026-11-03 08:00"
    }
   ],
   "ORCL": [
+   {
+    "title": "Oracle (NYSE:ORCL) Stock Forecast & Analyst Predictions",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTXd2MnJ4V2FZSTZ6VEF0SGxiUk9DNTBsQm1nWWdRLTZzaGFPc21UdVZGZEk4QkYwNUpHLV84OEhUbVBkNDBvNUtyVXdLRVRYTU5EaXN6c0ZJTGdnTmkycWhDdWtaXy1hV250d1M4S0kyZw?oc=5",
+    "published": "2026-11-20 08:00"
+   },
+   {
+    "title": "Oracle's 40% 6 Month Slide Continues: This Analyst Maintains His Buy Rating, Predicting 230% Returns",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGJqMjdrQmh5cEdjN0lrXzE2dFhUUjBfeDRZQXJvWDZPMGF2TjdNSjZOX2lJRUNDbkdXUklaNEIxelVTcEhmOE1zRlZPR2JMaF80SW1RSzdPcjJqUW9Wa2Z0Sk1ycl9oYjN5ZFpxMi1sdmJhS1k4SjFxNjNFbEhTT0NDM0VaS2NHelFiN0EwWWpVT0J2OTVNTWdIVm8waVRBdlBLejE3eExqYlVxcmhNUG9WWFBuQkUtaURfMUs3RGw0MFRqdE9YMEhTVU00UFpCN05xTGln?oc=5",
+    "published": "2026-11-17 08:00"
+   },
+   {
+    "title": "Michael Burry Closed His Oracle Puts, but Oracle Is Still Down 38% This Year. What Will It Take to Get ORCL Stock Back to $200?",
+    "source": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdGluM3pIT3FVemlPYVpMZERTem1Bd1NnUGFKTTRTX1JvZFBUY2hoalowY19jQXIwNzdxMngwODAxX3p4cHVKZjRqa2k1RGZFRGJjdG51aVZ4VmpoZl9GU2Y2VVFiSHhEOTdHdmFMSjIzYWF3TnVrTF9mY1FWSlVhTEtmbzhXN1UtTW0tNDhsUWRpcElmU3VZQXJtVUlKTWhrdTR4NUFVUVZNbzltZXpuZ1UxZHNrc1hjekhQeVIxdFdXOW1sV016SkJFSG5qRUUzdDdyWEJCblplY2RtN0FFbS1zT29SbGNRSmlVY01vbkV0VzdNYXFSWWRR?oc=5",
+    "published": "2026-11-17 08:00"
+   },
+   {
+    "title": "[Cerebras Systems Q3 2026 Earnings Call] Cerebras Posts First Profit as Revenue Jumps 70% to $231M, Lands Microsoft and Oracle, but Flags OpenAI Capacity Delays",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRQnRaVjQ5aHJUSnNSemI5eEMzWWowTWRDRUFDQ2E2UUJQY2l6OFI3WGdQV2paTXdHYmxCREVOaW1IeW1YS1ZlSU5qS1JweGZUeW4wR3JWSzg1Q1o4a1E?oc=5",
+    "published": "2026-11-12 08:00"
+   },
    {
     "title": "Oracle Investor Day 2026: Accelerating Value Creation",
     "source": "Oracle - Investor Relations",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObE5oQ1NLTjB3NU5FT0Fvd3RwOExqel9HTjdBU18zODdwSnoyTUJyUEFyV2h6M29QWGNpeUJJUnliZjVEbmJTV0dDNGd3X0NZX2J2dEo3WnBRY2c4Y2xZemZ4UWZMNmJnNHViamlGN1FvMnVrRTJQczN3NnJtTFhRRUxkc1RvSElwM0pON0NpT1RtM0tYNGxiT0RNM2h2bzNVbk91Nk02RThyaFlSQTJ4TUNFTjNROE9oSlhSVllKX2U5dGs?oc=5",
     "published": "2026-10-28 07:00"
-   },
-   {
-    "title": "Oracle (ORCL) Q1 2027 Earnings Call Transcript",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSGZXSkFlVUpwVkhuczdsdWhVZWxtT2szYU5uSzNtdkwwcUtmVDFyRExMbmF4MS1TMHJMM2swbW96T0MyeGVYWDl1S3VwUTRpbTBOOThMZGNERHVvVVpPWU1FRGhLYlpZRVBtOERvSE9UR2JGS1VoNWtJTjNWN2ZWaHdYU1V2Zy15a2lLNzVPWTN4bThqNWl6N054RXBVOUtWYVRoWmJB?oc=5",
-    "published": "2026-09-11 07:00"
-   },
-   {
-    "title": "Why Oracle's 'Solid' Results Aren't Giving Its Stock A Big Boost",
-    "source": "Investor's Business Daily",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkdQbUQ4UkoxT3RXQ1pOMVRyWmlCeVF1OXZKXzQtWTVMb1JpTmNKOS1WUmFYSms0cGxsSzRobU83RDI0Z2ZlQUVFXzBUR0ZuTE9ST2ZBRVJ1b0tJTHk0N25SYUowQk5KbzZKUXZuWUJPb0xlQ05DbVdCdjNrdmtMcw?oc=5",
-    "published": "2026-09-11 07:00"
-   },
-   {
-    "title": "Oracle's stock edges up on earnings beat as cloud infrastructure revenue more than doubles",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvTEg4QmktNm1FbTRvNzZFU1B1eTFkWHVEWWJkaFNiZ0l6NkhSUzdhZzhsV2Z0U2FYWkg5YzVGVEJHMkZuTHU2TWROd2w4Y3o4TDRVUGJBcHc4QS1EVWtUbzFjM2dFZlFMN3dLdHVJRy1nSUF6cFAwMTlURHbSAYIBQVVfeXFMTXpxWkU0U094Z3cwcVdsT0RJOERKSWRRTzNLSjNNbEJGRTJHYWRncWY5Z3gtQkFnOFp2U3V5U29aN2tTVzk3YVZ2dnFMRUhRaTdKaGY5RVpOTmlpaV9UMFg1bEY1UEhWemFudmpheWJZN0s0cENsVV9CZ015X2haYWU5dw?oc=5",
-    "published": "2026-09-10 07:00"
-   },
-   {
-    "title": "Earnings call transcript: Oracle beats Q1 2026 estimates, lifts guidance",
-    "source": "Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBXZ0dwb3ZoQW1iMHZpVTA5ZWRlTklXUThEZFNZRUtKUUtWUTRQLWthY2Fmckc1Z3ZmXy1ueGhwWkx6WGlmN2F2NG54X2JZbkJQMURKRjIzMlpvQ1o5eDJjV1lrVG9relpqUkc3YmZleDc4M190NGhkOWV5enAtb3E5YVpkU0JHclNVTmJPRE9WT3NFTkNERThRZnFhTldTZlByTWw3VnptN2ZTZEFPOFlESy1iSzQzQUlOeEpDaW9GZm9x?oc=5",
-    "published": "2026-09-10 07:00"
    }
   ]
  },
@@ -4378,7 +4405,13 @@
     "title": "Micron Technology Options Spot-On: On November 27th, 932.41K Contracts Were Traded, With 3.81 Million Open Interest",
     "source": "Moomoo",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVdocjhwYVZoTzdjRDdRbnpJUjkzZVFaTWlrOXh6Y2lvWElHT1pYQkx4ZlRzYUxxOFRZWHF3T3ZYUEVQbWtQVWsweG9jMmRNUU1xQW1UQkNtc2h6dGI2cVpNaUthMEdxaFFkS2xHQlBxcWtxT09NR2tTUl9QNkN6Z2hrU21QendoRWhJWWk5ckRQY1hHLW0yOVdpa3dGbVR6NTdqdw?oc=5",
-    "published": "2026-11-27 21:45"
+    "published": "2026-11-27 21:30"
+   },
+   {
+    "title": "Can Micron Technology (NASDAQ:MU) Stand Out In A Tougher Market?",
+    "source": "Kalkine Media",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0FkNURmcTNQXzhSVUtkWDFaeWk0blh5cjdXMzBFdDRzUnpRelhTUUJNTTV1Rko3UThxazg4bjRkVERscktqT2NuRGdGNlpORDRrYTZmQmMxTV9HcHNEcWRKZnJQYy14cU43VlpNS1QxWlpGci1taHFMMEU2ZzIydW1NRFVYWmZjOVdzZlBIRm5fZnBTeG5ZbG5rQ3ZuZDNWbUMyRmdyaXluUQ?oc=5",
+    "published": "2026-11-27 20:38"
    },
    {
     "title": "Micron CEO Warns of Memory Shortages. TrendForce Isn't Convinced - Micron Technology (NASDAQ:MU)",
@@ -4393,25 +4426,25 @@
     "published": "2026-11-27 17:20"
    },
    {
+    "title": "What's behind Micron Technology's latest stock surge?",
+    "source": "Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1NnOEQ5eEtncHNTSTh0bEJ3aWJhYjFWYzhkc05XNnktZzBYaWJHa1BqQ29DQndaaXVtc1lEaHZ2dVRXeENVVnozZlNTSzRfdG8xZ25CU0FyaUJ3RnNLcXVDMEVieG1hMUo5eGt6SUZOVkFlOGVDSE5WN1hnWFhjWXlHYWRfenhqQ0t5ZUp3bC0ybmNmRTYteQ?oc=5",
+    "published": "2026-11-27 16:40"
+   },
+   {
     "title": "Why is Micron Technology stock rallying today?",
     "source": "Investing.com",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHhpS2pEUFZ2T3dyQ2d6YmtmVEtub3VURmtxdzgwNG1lNFFZeWtSU3pwRXFTOUkzaUt1M2pyUi0wZi0xdkdOTGdzUnAwTlNhdnlqZl9CSjFlYzQxTVkzU0hUUWRCcUxiNEJrZ0VVNFlQLXBnRFBaUkM3dWZxQ0RuZEpKcGZ5a3hKcFA4VnlDaFNOU2llRXplazhHWWlIT0Z6dWtrSEtvTndrMmc?oc=5",
     "published": "2026-11-27 15:25"
-   },
-   {
-    "title": "\u2018I\u2019m a Micron Fan,\u2019 Says Jim Cramer. MU Stock Jumps 19% as Nvidia\u2019s Supply Commitments Hit $390 Billion.",
-    "source": "Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGFOMGU3VHB1V0Rvcm1DOWpWcDRtN1hDMXVZT2hPTWZwdlprRVV1MnpXMktSMXNuMjFGOGZiZEU3RzcyNVRYN2hxVm9kX3hUZmY0V3dCSDVaeUcyQTA5RUwxOE53LTdieWZoVmhDZER3Q3ZPYlRsSmRGeS1ISG9RSUM0ZkZXMGkzSjNkRGNLbHN6cmsydXU4N2pub09rOFlfdEdJazBmcFNCSFBwdXRUNlhFUk5WeDFwTzR5bjN0VDVsVHlrbjVFeG96SW1QSGRfeFF6YThn?oc=5",
-    "published": "2026-11-27 15:21"
-   },
-   {
-    "title": "Micron Technology Inc Stock (MU) Moved Up by 3.50% on Nov 27: What Investors Need To Know",
-    "source": "TradingKey",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDdWWklucnhDQzNhcTExNEJnLWdMWHhuTjY2bFQ3SEtJRlBWak5YdXZaY25rYWZSU1JLd08zZkJoZDN2bUFOc2FQWGJOMXp3M1JfakxNTnV1Yk1xX09yV3h3NmdiU2lucEU4cHRvZFRLS3prZFBTTHE5cXg5eWp6OUNGRUJsUHV5?oc=5",
-    "published": "2026-11-27 15:15"
    }
   ],
   "AMD": [
+   {
+    "title": "Advanced Micro Devices (NASDAQ:AMD) Shares Up 4.1% - Here's What Happened",
+    "source": "MarketBeat",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0ZVUlB3a3ZuamtEX1NCNi1LdUFQSXM4X3RKOUhfRWFuRks1d0ZsRm1wdklrWXd4aDFrMzBwamJrbUxXcHRoWWpaSjVBVDljQVhYMEp1TGc3U1lnalRBdmM1NEFRbHJpaDZ0MGM2dzZibVQyZnZvSEpOeXJRZUM0M1VEeWR3dXc5TXVobmRqblJYaVFHNDV2WW1zNmJOY2lva2ViWVNfOUlYdlI3OWFTa295dWpadkZmR291R0EyMVl6aVdl?oc=5",
+    "published": "2026-11-27 22:04"
+   },
    {
     "title": "Advanced Micro Devices Options Spot-On: On November 27th, 576.8K Contracts Were Traded, With 3.65 Million Open Interest",
     "source": "Moomoo",
@@ -4423,12 +4456,6 @@
     "source": "TradingKey",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlM1ZnlCTG1lczFPemd3N0J0UUpwUHJCZFhRNXBfNVNCcDBMLVA1TVBIX1R4Sm5FeGNNaGxOOHE4a0tVM1ZlTFdvYW12bUgzWndWalpHbjAzQ1dMU0xUVnJTdUNRWFJyc1FYUTltVDh6RlBDeHZVV1NmS1htOVgxekJ3YW9ZYUx2ZEE?oc=5",
     "published": "2026-11-27 17:15"
-   },
-   {
-    "title": "Dual AI Growth Catalysts Position Advanced Micro Devices (AMD) for Revenue Acceleration",
-    "source": "Yahoo! Finance Canada",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3ViMnB0UGZNYmxHWjJGR2JzR09Gd0hHX21MNjZPM0RVcGFzUGhWbUtadWhMeXJ4V09wMGNIMnhWc3ZaTUFMdnJ3R1Y1QUE3WGhGTXJFeHdUcWZQajBuOFdIVTUzWFROYUh5ZjdLVTNZbWNhOFo5XzRvd3FDcWpvS2FBQVNoUl9CMmc?oc=5",
-    "published": "2026-11-27 16:49"
    },
    {
     "title": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
@@ -4451,80 +4478,43 @@
   ],
   "MRVL": [
    {
+    "title": "Marvell Technology valued fairly at $130 with s...",
+    "source": "Pluang",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQei14QWJQeGhUeDZ2cXkySERWYURiaTlCMU9vTlB4Z2FNdWR5NHZFdFpXeWg1ZzZDOG9raDFBdDhiVk1KTUhFQjNOcF9yUzFnWnRjc0dNTU9Ickllc3JxWGVvU2x5Nk1QRnBUX29BbDhQTzBlVGpHckMzSDFBczdfTjlzSGxzWVdqTzJjVG5B?oc=5",
+    "published": "2026-11-28 01:12"
+   },
+   {
     "title": "Marvell Technology Inc (MRVL) Stock Up 7.3% but GF Value Says Ov",
     "source": "GuruFocus",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObk85UlpaTlc3aWwxVXlQQXd2QWp6UXl6UURyNFExMjMwWS1XeWs2WlYtYkdKZHVjbjV4UXNfcGdTTldaTFJNdlhyUGpfNmJKRko0UXNpVUdIZEVHZW5BdHpsa3NlUGFUSVNQMTJmUUVpUk9Bd1JhczNxLTZucVpxVDVKS1hoSXVuT0gtMEUtM216M3pJSzRucU4yekhGc2ZtQUU5MTBzQUJfMlZjaXlSbkhRWGlEN1JabS1LTU0xdw?oc=5",
     "published": "2026-11-27 22:35"
    },
    {
+    "title": "$100 Invested In Marvell Technology 10 Years Ago Would Be Worth This Much Today",
+    "source": "Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa25LcHZwY2FHRmNzNEh5amJfOXpJMVM3NFh1SzJ0am5heE9NN1VZemZCVHNlRnlOQk1WaVVuMGFhazhoejZfcGhqT25ibnAwVURkd0lIcXhPYWh5OGNmVFVpaHd1OExCUEQyM3ZoVXZrbWhxWFRieXRudEdNcFU2UnlsLTJSa3E0RVg5R0N6eElzc0ExZFRoaVJWSmlBYjVPTFVRTDVQT3dfZ250dWxrRDBmZ2ltUQ?oc=5",
+    "published": "2026-11-27 22:35"
+   },
+   {
+    "title": "The Bet Behind Marvell Technology's Rally",
+    "source": "Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWU0QUhwYjJzWnl1NkQzc1ZRQ0lWRUNzU2FFSV9jcGxvMWZwNjlySG5HOURSaDVUWlNtQjFIdm01aEVUeV9yZ0xYMTZzQjEwbzUwRE1wUDhtb3ljajQtZTdadGxLVFI1bkVid1FpZXRZWlRyVnpXX3IyZk14NGJ5NXdweUJXS3JYaEpNRjZmcUtpOVFtRWxYUFFhMWI4VWpZQkU3U2s3aEtsYTNvZTJPa0ZPUEd0NXNIUERwTkd4VXfSAcYBQVVfeXFMTmxGYWhMeWI1eHZNNXc1YmNsajBCeFAybFV2ZzI1SEhVblBHekJ0eWFEV0xEenVoblpjNDI5dC1BNURlN3VPeENUajhwTHZHT0d0NW1obUFib0s1YTZmcXpjdFAwQkZmYjRBa18wdXE0RjJFa3dFUUVxYUF0Q0ZLVXFaaGRvSVhNRHhueV9xUUM4cC1LdzRXdS1URHhoMGpCZVY5X0xvbmRDY2prLUdrNHRkRXU4WkNTZjJXOEJBRVJxVDVCT2Vn?oc=5",
+    "published": "2026-11-27 22:11"
+   },
+   {
+    "title": "Marvell Technology Inc Stock (MRVL) Moved Up by 7.36% on Nov 27: Drivers Behind the Movement",
+    "source": "TradingKey",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXB2TzlxLTk0WFpidURLTThNVlg2THp2TTdqUHNETVpXMGRrYWdqXzhoeng2TUplUGtrV3NodHpGRjkxcVFDajU3ZjROQXJVWGhfbUI0WUpRbTJoZ2NmMElEVTlYZERxcGtCZHd3WFBzSk5zSUtRUmM3ZEtjODFSd3BlcVFQUklhNE9J?oc=5",
+    "published": "2026-11-27 20:15"
+   },
+   {
     "title": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenBoQ2wyV2o2cEtDZkZNUjNVZEE5TWVhelJyanpGd2lXc0tlYnMyOFlvV3N1VlY3eXowQ1BaaXFGNXZMY0NvN05FdXpIeldLRDNZMk0tb0VZYUVpSW9FenVIYW1IY1h5d0pZQjUzc21NZXlkMzRNdnRYXzRzaTFhM3ltR2l1eXBKMnc5VTh4bUVPSnNhQjNUR1RWcE5qQQ?oc=5",
     "published": "2026-11-27 19:09"
-   },
-   {
-    "title": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock?",
-    "source": "The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRFI4TTc2cGNkTF96NVUySDU5SU5FcjNRN19rZWg2RExURW5aM0FfellldFh1bEJhWlBvM3NfTzBTZmxqVkNnUWkta2ZuV3JHUWlGOUZqSE5lQk9qakVzcWw0bjd6VTRoeFhVSzNVQ29na3NVQ1pHQXM2VmQyUEgyaGdYVV92TXQ0TFhKZ3NrVWVPWnVYeG9BMGdNbVp5OG1RZ1FVYVMxaldWSkRMUXRoWG1pX1RPeTRPRUNrU2VIaUp6YlUwQ0pRX1lyOUVhYVlqTG8tUFk4VUJZa0JF?oc=5",
-    "published": "2026-11-27 16:38"
-   },
-   {
-    "title": "Marvell Technology stock could surge to $350 in 2027 with strong AI data center growth and custom silicon deals.",
-    "source": "Pluang",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmlqUFRoUzRIanpYYS1vVXdhS0dzSFdmWUtxRTh3YzhiM3FERGxVejktSV9NeHMxZ3lrVVZjSVBBN1NQcFFWLVNNMEJfV1AyYk1JdnVlcG1HWkQtdTF4eGJ0U0t3bFE4aXI1NWRMX3pQck9LcVZnczl4M191dUt2NnU4QlZUR18tajhnS0tZN3hLYVVGRzBVSTJXQ25VdjdUUlY0?oc=5",
-    "published": "2026-11-27 16:24"
-   },
-   {
-    "title": "Marvell Technology stock: Earnings beat lifts AI outlook",
-    "source": "ad-hoc-news.de",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHNabG1VMTBtYTlQYV9yY0J4VGtFQk5QREhSajRkcXRPSWJtZTdDckFsRVl0dUE5ODl5dVRxNjB6LXFaVHVwWEhzdEJKSXRvTEZNQTltLTVkN0U4U2RWZkoySnVfc1lDUmlfb3RDem14b2JyZV83MV8tZ1NLME1STW9WdE1xU2ktak5raTFxMXl0eS1rUl9VZ0h2MWVSb2NGX1djVGNVUmJUZFdJenp6RTBJaldNR3ozeVE?oc=5",
-    "published": "2026-11-27 15:04"
-   },
-   {
-    "title": "Marvell Technology gains as AI-chip sentiment improves and investors revisit recent company updates",
-    "source": "Quiver Quantitative",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVBSay1sS2Y2SmM0ckpFbURTZE4yRU1BSUU1anJkd2ptSFdSclY2bkhoTmVxeEdQNHY0UWRERjNKUEc0WXpUcXVoTDAxZmF2UU9tU2FoUGUzRXg2SjNRTHVIMDN5WmRuUF9EVTZYa3gzWGlFUDViM2ZkVzdUbmh3SUR6bVZYYkl6bjlMMzNwdHNrVnRBZWFXSm1QUjRXRzVJak53dGNFT2V1cjVJVDlRbUxHQWxPUGVraWZsVU83NU9oaWVETkVYRTVPTVo?oc=5",
-    "published": "2026-11-27 14:47"
    }
   ],
-  "RKLB": [
-   {
-    "title": "47-Launch Synspective Deal Through 2031 Puts Rocket Lab's (NASDAQ: RKLB) Commercial Pipeline In Sharp Focus",
-    "source": "Foreign Policy Journal",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODhROUlZSER0djhraUk4RFdSTjVuUDRLUDd4cmpfZTRabkRFcnBDVFNXSzhleWNUSnpKM3hab2RSUWhoZ09MbGZwOHF0Q2VtUDZmWFhRMmZWcHo4WTB3XzQ2YXdJRzJPT290NzRKOE5WdFMyYWhVaU1lWHp2alhGYTFSQ1ZJMFk2YmM2R0ZVT1NveEYtZkNXRDktMUFCNHo4bkxXcEp5MlVDOW9xUi04ZU5ZZ2pOUWNuN2Qwa3BQRUphSEpXUmVsZE9PNTBiZC1uLVNKcXRJS0MyZmN0R0pjZTI5a0V5aVU?oc=5",
-    "published": "2026-11-27 16:27"
-   },
-   {
-    "title": "Rocket Lab Rides Record 22nd Electron Launch of 2026 to Pre-Market Gain",
-    "source": "BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VnpXR29RMDk3dFZxSllEeUdFVjdDdGpOcE1ZSWh6SVdaSGJlNUx1ZXNHODlPQl9yWC1CcjZLRTkxdVlqdG9lZm9OY2dVdFhvdWtRU1Q5WGdlYVRZRlA0eUJKcjRxdlZXb1d2SXczX1gtblIyVkE?oc=5",
-    "published": "2026-11-27 15:55"
-   },
-   {
-    "title": "Rocket Lab Sees Liftoff",
-    "source": "RealMoney Pro",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02LW9aTk8xWDNHdnkzeTFXb1RfSlJ3ZHl4NnFCbzNadHl2TWxQNGlfcmRuQlZDLUk3LS1rc1U5TGNtNnVhZ21nZGJKWWVxX2lrTGNXZjR3dGNVOHBpRzNqVnZYLURfVEZfY0JEM3Rn?oc=5",
-    "published": "2026-11-27 15:31"
-   },
-   {
-    "title": "Rocket Lab rises 5.7% after a launch that adds little to its revenue or backlog",
-    "source": "Quantisnow",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdJdEVlM0R1SWVMQ01tUVVoc2ZxQkE4bnRGYkI5MW51S1dkdHJRZzI3dUhJWkZFRVZFdTVYUEMtZTU4SXBRMGE3RjdyNVluYy1Yd0ItNG5OQnU5UDduMmVpX1Y1NW4tOHJxd1U3eGFFTExkZlZiTVpfeWd3blhDenJaQVVuYmNJWW1URTZjd2RUYXp5ODFGNmNOWW94TGFya1h0SGE1Q2lNZjZjVS13WHdiZW5OSUtsWVRaSEpWMW4?oc=5",
-    "published": "2026-11-27 15:30"
-   },
-   {
-    "title": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)",
-    "source": "Space",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNl94QTRhUnFtOHp6R1c1S0xTQ1dqb0twNjVKMFRqRWYzVUZvaXAyQVh6Z0xfWXc3QTFOUUNKZ3pOcHdmS1B3WUhWVEZoXzd3TGNKQUhhaDVpMnJnbEVUaGNTU3pIMUJ4T3pQYjVySU1aLTkycE9jbjBqYVlLQ1ZfT0ZFWDV4OHV2MGstdElEQ2VKRnVyd0RWdUw4VThjekh4a3daN3ZOQllJVFVQOXBRRUZqQ0pOZzYtdWduc3dyX0hOZjVjQnp5dmpIVDdsYWloOVNuc1FhZ1dQc01uOWNmUg?oc=5",
-    "published": "2026-11-27 14:53"
-   },
-   {
-    "title": "AST SpaceMobile Gains 2% Despite Berenberg\u2019s Price Target Cut to $30, Rocket Lab Climbs 5% After Electron Launch; Cathie Wood-Backed SpaceX Rises 3%",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZExFM0hYWUl5Mi1IbHlUSGlEMkdVN3QxQ2hHcDNKVGE1YmtoYi1oTTIxSmN2Q285MkJmT3J6aEtaeE1fQ0pCU3B2M3NqYTVuYWdLd1RldTg0cHZ6RTJHaWJUSjlvOTREbGNlYll5cFdHVzNBWVZEaHBqZlBqb2toQ2xTMXZRTU5vcHJVZW1HV0lIRWZmNzkxUE5Bdjc?oc=5",
-    "published": "2026-11-27 14:04"
-   }
-  ],
+  "RKLB": [],
   "RDW": [
    {
     "title": "Redwire stock jumps 7.6% ahead of defense confe...",
@@ -4545,12 +4535,6 @@
     "published": "2026-11-26 18:34"
    },
    {
-    "title": "Redwire Corporation (RDW) Stock Price, News, Quote & History",
-    "source": "Yahoo! Finance Canada",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUF9ZSy1sOXQ5Q1BFVGhYUEd2U3RBYWRNNmNpa2ZyU2tZUUZSZUdKX0hDYjlfM2RYS2dQNDlTZndpa2VGZ1hnUlV1dTUxY1NN?oc=5",
-    "published": "2026-11-26 16:15"
-   },
-   {
     "title": "Redwire Corporation (RDW) stock price, news, quote and history",
     "source": "Yahoo Finance UK",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nZFByUHg0N0NKMkdvZDFmVzhMY3U5bUt2QmFWa1RhR0VlMTZINWFIbk9SR0NtMWl4S3hldWYxZ1NKdXVKS2w0eVpQWjFWaFRy?oc=5",
@@ -4561,9 +4545,21 @@
     "source": "Stocktwits",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzlQTlNScjk0aTZ3aDVNa3pNT1dNTTc2MUVWaWMzcXBBSjBOOGJfZ2xxcVlrN2lFVHZ5QU5ZRkw2Qmd6amRjdkFvRzQ3bW1aY3N2U3dRUGVndnktWnBaVTNMLVhtTmRuOG40dmdoTFN6NzBNWVZjTGJPM2JMM3pHa0p3UFJSVHR6ZjBoYVZiZDg3M3JNWmMxWmVqX1o0VjJPYjV3bjRsNk1vNGd1ZVdCRzkxZTFXS3hZRUtyUnhUSWZKMjFsSXAyTXZJcU5FZFVUeGhva2lVUERpUjkwNFNrbzdEYk91N0l2ZlZBeXhRZi0?oc=5",
     "published": "2026-11-26 12:39"
+   },
+   {
+    "title": "\"Redwire Tokenized Stock (Robinhood)\" price data",
+    "source": "CryptoDaily",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZMlloYmxfWkd0NEpUTzRPMFdBMnljektISmFGX2dFS0ptUXNEdVRWdm02YlFnSklMM19rbmtUbDhzNXJmUHZyYVlSdE1VOHhYN1d6MUt0ZHpENVB0RjUyS29fR1JiSFBnS3VXcHZVTzdnajQ?oc=5",
+    "published": "2026-11-26 08:00"
    }
   ],
   "SMH": [
+   {
+    "title": "Form 4 VanEck Semiconductor ETF For: 27 November By Investing.com",
+    "source": "Investing.com India",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORV91WUN5M3d0d2tqQW5aSzFMek1PWGNHMTM2VkM0WVhRSm12ZFl3TnBnUHBNWm1LdUNSMUdWVUtpWU5NaWhXUmhoalBaeG43Q2ZaR2NhUkdacUc4YVdlUzZMWTJjR2RhdUdJUzl1NXRCcW5vQnZYM1VJb2RHb2tjSl9xbUNQRXJuT2h5OHdEeTRHQlEtbjZPMy1hUnhWQ19kaWNiTkJzN1VrTVVz?oc=5",
+    "published": "2026-11-27 23:27"
+   },
    {
     "title": "Chip stocks lead a holiday rally that cuts the Nasdaq 100's one-month loss to about 10%",
     "source": "Quantisnow",
@@ -4571,16 +4567,10 @@
     "published": "2026-11-27 18:51"
    },
    {
-    "title": "$VanEck Semiconductor ETF(SMH.US)Post 5 Ep.30It looks like\u2026",
-    "source": "Longbridge",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1haVAtZDVPZlh4NUFkM1RqNHhkSmpaYU5hdDlQaHRiQ0kwaldXdUtXdHQxakI5Q0hqN1ZvREwwYlBhZE9ncE1HUWMwR29FX2JGUWhtWVR0NUE?oc=5",
-    "published": "2026-11-27 15:15"
-   },
-   {
-    "title": "Why Is Micron Stock Jumping Today?",
-    "source": "Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2tBak9GbGducUhqek1hTEwzWU9Yd3ctRVdvamd6R2NJX0ZrZGhrUUMyVmVDeVhnNVlodzVFZFgyc1NKSGUyTkEzOHRTTTJQWGZTWnZhV245OG5JSGk5Y0JaWjNGUWhLLWxjUDlzRGRpZnNwbHM3MUhmWmtzVjR1RzBTTXlMZkdjSjRzalA3VQ?oc=5",
-    "published": "2026-11-27 14:01"
+    "title": "VanEck Semiconductor ETF (SMH) stock price, news, quote and history",
+    "source": "Yahoo Finance Australia",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4cVJMc0tDQVdhTWxVRHhLQXlnLUxhUFZhei1ucVZVSkRVRXJNWWNMUHJEN3JQeEE4Z0FXaEliSnVKYmQ1Q2gzeGk3dTBSRUt1?oc=5",
+    "published": "2026-11-27 10:36"
    },
    {
     "title": "VanEck Semiconductor ETF Rebounds 3.52% but Stays Below Key Averages",
@@ -4595,10 +4585,10 @@
     "published": "2026-11-27 08:59"
    },
    {
-    "title": "VanEck Semiconductor ETF (SMH) stock price, news, quote and history",
-    "source": "Yahoo Finance Australia",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4cVJMc0tDQVdhTWxVRHhLQXlnLUxhUFZhei1ucVZVSkRVRXJNWWNMUHJEN3JQeEE4Z0FXaEliSnVKYmQ1Q2gzeGk3dTBSRUt1?oc=5",
-    "published": "2026-11-27 02:16"
+    "title": "VanEck Semiconductor ETF (SMH) slides as AI chip stock sell-off deepens",
+    "source": "Beinsure",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0lZX1l6aHhOcG9sNXFRTlU4NkxpamNJNDdLOFBvVndMUjFscG0yYm5aYmEwSW1MWE9Wc0lLTTFxOEprMnJGSjRqQVZ3eWEwam5vbjBPQ3l0cTNNcExiTWJHOVhjbnY1algySlRtMWhSRWY4M0hfZ3ZKZVk3Z1dzcmJiRC1EaUxWd2VjLQ?oc=5",
+    "published": "2026-11-25 21:03"
    }
   ],
   "NOW": [
@@ -4677,140 +4667,103 @@
     "published": "2026-11-27 12:17"
    }
   ],
-  "ORCL": [
-   {
-    "title": "How To Nail A SIMPLY LOVELY Las Vegas GP Weekend!",
-    "source": "Oracle Red Bull Racing",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNThOaWtac3hkVGV4OWdlcVJYS0prYkZHcEpqQXJ5MFpHbC1KWXoxVE1mQWUyakpuTm1tMTI4ZVAzdE5NenFSNXlWX2pFdGV3SHY1YjFCUnN3Zno2aEJWZmhNclNNNXNtMGhuZVp6d3dMcG1EcmwtZ2VJc0owNWE4Yl93?oc=5",
-    "published": "2026-11-27 22:16"
-   },
-   {
-    "title": "Oracle is Living on a Prayer and It\u2019s Not Even Halfway There",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejVNY2E5OXRWOWpHdXFRTFo2RmYycmhsQnFhR3pXMUVRNXpVQUhSZDhVUTVSNi0tSDktMm9ENENUbGhsYnBMSjF3SkVuNkVKb1M2RDNjVVVVY29oZDk4U05ySlotVGpHVWNyUWdrbEZMUGMyNTk4WVFnU3MxRGJfOXRPY2diOHJHZXVXd08wc2JDWEwwNkprSzNR?oc=5",
-    "published": "2026-11-27 21:12"
-   },
-   {
-    "title": "Oracle Has Frustrated Me, but Even With Zero AI Revenue the Stock Is Worth $133\u2014So I\u2019m Buying at $104",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTU0wRVhSSkxPMWRIY2ZNRWQyb0F4enQ3Q1FRZmN3ZlRpU1BqekR0VWVySXlrX24wbDJCU2Z3NUV5SEMwekJZeWE0OE8yQnJBNDlscy04aXhmZFJFX3FhRTdzMzVUaHFnNFpvVmlCSjl0ZUJscWlKblhGLUdHNFJxYTRSMFdJeDdlejdJZXVmNjdXaWpPUnBkVHk2QkZoenM5alBjbWlPbGxuSTFjM3ZQeklRWXJqdUd5MEpHZUtlMldjOGxxMjhTTUpnRGJudGktY0tCSC1nMW8?oc=5",
-    "published": "2026-11-27 17:45"
-   },
-   {
-    "title": "Why is Oracle stock rallying today?",
-    "source": "Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbm9mRW9VQUlTZVpVWlh5eW4wMU1reXdmc1FPbW01eUVGNlE5UThWeHctWko0amFyX2JLeTFGQTcwUm5tOXJKS1hOTDJKSGdoR0RTT1YtUWtGaVJPZm52NllzX3dYSDBHT0EzSDU2SGVxN3MxS0Ztd1NGbDRoc0ZwdkxwMW1NeDl2cFR5eVlnOGVCZ29mUEVwUGhRcFA?oc=5",
-    "published": "2026-11-27 17:01"
-   },
-   {
-    "title": "Oracle: My Fair Value Just Collapsed (NYSE:ORCL)",
-    "source": "Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTMyM1dUV1VnM05PX0dqMFQ5ZXMyUmV2bVA4aXpveTA3em1qTDRwX1JyS180RXk0N0c4Uk9WZ2pjaHkxYmVnLUJ1bjUxQ05zNmFMV05nLVJrdFJnM3RqWjNrWndySnJ4SXliakVwck1aNS01V09LNVVraXdMczZBTDl3?oc=5",
-    "published": "2026-11-27 17:00"
-   },
-   {
-    "title": "Oracle no longer wants to be your primary cloud, just your AI cloud",
-    "source": "Techzine Global",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSThSdTVVT2ZDbHZSM1NWcmg1eHRJRUp3TUV1RVdCaG9IVlk4b1c3OFpNQklubHFJMTN1S0tMdk9UNU15X3NXNm5XZm1ocXRkazh3Y1FfWnE1X2JCdFFaT3RjenNCQXBKYTB2RHB2QVNNRXo3UktNOVpNMG4yZ0x0SXFQbzZmbmlHRTVkdzQ5ektsWjlJeGJlV3NvaWhLMHpid3Vlem91WTRvMm5CTF9BY0Z3Z3dMaWZlc0l3?oc=5",
-    "published": "2026-11-27 16:40"
-   }
-  ],
+  "ORCL": [],
   "_market": [
    {
-    "title": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa0trZTZDOUdXQnBuM2RIU3dVYnhER1didEZnMFg1YUNYcDZsWU90R3EwMkxPeEhMU3JJQlMyZFRxZ3NfaEV6YkVNcDBxWWI5c2R1ZUEyVzliMVVNNkdrRHR1aUUwRjR5VXJmRkoyZHFfRHZFNDVld243MnZjc2Z2elE4X1BsNm1ubldXYjhJMzJDSHFYWEpyRHA0bVRMX21zSkVWdkhTa3h2cXhHajJMY0ZPc2lPb242N2N2a1dORnp4ZFlXdjNJTXBjZUc2QmluZ0RtUkRYRV9IbDhGWGtfVmFWdm9yOFI3aGZyM1JvVjlSUjNlMTRVdHk0Sm8xWmRfYzdvdU5reE1FcUVWQmQ4eThTSDVPZVVUUkc2OEpKdlA?oc=5",
-    "published": "2026-11-27 22:13"
+    "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXVjN1RJQjJFMFBFcnd6N0kzLWNGOXBUQ1lxRlZtUEt1a3gzRWlpeGlTSFlDNTU3bG4xYk1LNTRMZWYtb2VRMUdEZHY3YkRVemNJOEtqVXFKdlEwaEtzaFl2X2Z2aE1OYndmY3p5ZzFlX2NGZTljU2otdFhUOTVwcEhBRHJCeWlPSEk5b1ZB?oc=5",
+    "published": "2026-11-28 01:26"
    },
    {
-    "title": "Stock Market Today, Nov. 27: Anthropic Jumps 11%, Reclaiming Its $83 IPO Price as Wall Street Rallies",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORWJEcWhQS3hJNmxCdGYyRjBCSnR0aG5oajhVc0QwdmxvY0NGWlpHYlExSFQwaDJmY21DdUR6NTFIT0thY0RWQUFib3NZNHBFekZEcDNTZlU4RC1wVGV5dVVKZklUOVpQNi1OdXM3UzFyWnpxU1MyTFJOLWU5SXo4WXJHYW1qVXpOd3piZ0dCd3JIaExJeWpzTG53WkR4bktWdUVxcjJYMndKenZlZVJ6bVN6NEcyVF9fRm5Cd20zcGN3a2toZWhCd0dwemN3N2xLZVZGNmlUX1NLZVhreUs4QUhSMHo3dDlJQ2Q2Y0VYRkw?oc=5",
-    "published": "2026-11-27 21:51"
+    "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnEzWGU3QU5uZ0ZucElnUVlLU20xX1FjRVFQV3FNaHJ4MnYxVmZnbGc0dWx5MjFaOVNrVmplTTJqUHhjU0Z1OWRGcEItRzJaRW5HcTUtRmI0ZTVUM0s4WUNFRFRwakdOSjdkY19YM210N3pPVTZHdnNNV3k0TEUtNExMRlE4enF2am5FTjZjMXM3OTVuRHc?oc=5",
+    "published": "2026-11-28 01:11"
    },
    {
-    "title": "Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply on Broad AI Enthusiasm",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDZPMVJlb0tjRWFYbWdWbjRHZi03MFR3SGwzWTktelNJTnhzYy1TNXdLd0VMcE5qbWpwSE53MV9Hb2NMcHVEOVJnVlRpZVpwYWhCSm1sX2VCZjdTTm5RZVV3MmFhXy10NUIwMUVVa1lFOHpGV1JOekEwQlhXQThRXzU5X2F4cGt4UXUwLWgtaGpKZThFazNhQ0kwLTREMnFaU2JjWUsxYTZOTXQ0RHN3MjRacDVZUFF6WE8zMFRzN1N1QmR3QjkzMWNFenBSZlhGZndR?oc=5",
-    "published": "2026-11-27 21:49"
+    "title": "Why Monte Rosa Therapeutics Stock Slumped Today",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHdKOWJxbEY0TUI0Rm1VMmdqMXRKTnQ2b0VBc2lLVFRCbWhEYVBjaUR4QlVyUXJkQ3BsVXplTk1XQ3N1cTRkcE5vdWtGZnA5SmhxS0p1dXJTR3dnb2huVmNmSDl0MUJqQkM4NzZUTGZWXzJ6d1Q1U0lLZXhDS0I0aHpDZjFVNVUxOXhtNHBjZTJiQUZCbUFBUGNZcXFxODQ?oc=5",
+    "published": "2026-11-28 00:54"
    },
    {
-    "title": "Why is Strategy stock gaining today?",
-    "source": "Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjNvZF90SnJkWkx6UzNqVlVWa2Y1SUhrSngtYkQwT3dGRDBPY1cwdzg0UzZfU1Z0eUctb0ltdHdTSzRCTWpPOXdUZmlqdzAyUklEQkpSTm5FUFNjd0xUMlA5a2VWYkZMM1JqZGJRNk9BaXh1Sk1Hdlc5ZlhBQUZNaC1iMkdvUU1DY3AwTFM3RFJvNVZZYzh0TUNfQ0REdw?oc=5",
-    "published": "2026-11-27 21:37"
+    "title": "i-80 Gold (TSX:IAU) Moved Today, What Is Behind The Attention?",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGJRZF90Z0ljMW11cEJVY3A2LUxad3NvN01pcFQwZGJ0eEtrR0VOS3RzQWQtaWpFcnpOUl95a0J0cnQxRTFwQnl1U20xN2ljMTlsMnMzV3Y5M2hHWk90VDh5Nld0cXMyOWlIUmpSX19URlNlVTB5aV9fUnJidHYzT0NrUEh4NHd0U0xDMTF4VQ?oc=5",
+    "published": "2026-11-28 00:12"
    },
    {
-    "title": "Intel leads chip stock rebound as AI enthusiasm returns",
-    "source": "Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pZjRsVy1RRlhRX1dZTWg0TmdyTGFxYXdweHd1OEFhc3NhZktXbmplc1hVV2xrQTBsb0JXM0NwY3JJNktLc3RPMnktanRZODNoY1AzREd3RzVrQ0tuX1E5eW9rVzBXUzVzbXpZQmpB?oc=5",
-    "published": "2026-11-27 21:54"
+    "title": "New York Stock Market Rises on AI Tech Surge; Nasdaq Posts Largest Weekly Gain Since April",
+    "source": "\uc870\uc120\uc77c\ubcf4",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXZkZmNLOTlreFFEVGQxLWVRVW9rZ0FvS0xNQVpZUF9lUFVsZ2JFWVBqZ19qWDJxY0JhNFJIUjNqZGtwLVhnUmZ0ZEwxbFZaOVRIQlY0NXFQaUw4am43b0hfWFN1Ymt4X2NldUdDOUYwZ2NBTVBtRm1jeXlabmZYN1VJYWhualBRVnlNc3BR?oc=5",
+    "published": "2026-11-28 02:02"
    },
    {
-    "title": "China semiconductor stocks post record one-day rise as State Council signals market support",
-    "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVJGMnZ5M0xhSjNuX3YwLXZPZ1pfZm9MWjkwYkg1d1JsNjBhdmlSSGk0MWdNby1FR2JoWHRERmJmQ0JneHRGakxUaVdYbUVzY3k1d2tKRUJrd3lFQkRsa3ZJZEtsVTlubm41MU5sc2NQN1o3eldHbmllZURDZEpnVE5jWXhtT1I0clJYZnhJeHh1VEtZQ2dZbml4aTJ4cFRidTBUa1h1Q0JhOGx5NV9ycHhBSG5DeXgxRzcxaFFBR0RLZkI2N1pLNTU4ZWZLUnpubTdV?oc=5",
-    "published": "2026-11-27 21:50"
+    "title": "South Korean Stocks Surge As Policy Support Hopes, Tech Rally Lift Kospi 4.34%",
+    "source": "BusinessToday Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVgxSFI4dVBSWnhrdFI5T1dKcGhMRUNJcENrT1N4dTBPclo0R0JIQmgwYTFTaXBzamtIWXhSbVJTTTR3aVZQZFFOMUEzYkRBVUQteHRTZmJzLWxzOVFIVUt4UjN4UmNYVGJBMk1mU2lrb24tc2pVeEM3cWtrX1AyMTVRZi1CNG0yYlYxM0wxLU41dXhrR1BZYnNCTk9UNWpYa2JRMGdwc0xFTmlMWEV6TW1NQnIxbk04Y0RwWV93?oc=5",
+    "published": "2026-11-28 01:25"
    },
    {
-    "title": "Where Is the Semiconductor Sector Going Next, Rebound or Leg Down?",
-    "source": "The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeld6N2JkcHpHbklnZEg2aVpjeWp0UktIblRIOVhWTkREeWxSa0MwaFgycko2YUtUZV96RWYta1JET3Q4cHlDTTUwSWF3cElhVGVQSktrVGZidDZsS3BMZkZCRlVJWm9TQUhMbGtkek5HQlkzUEowendwZG82OEM2cUN0bGRTVHlPUGR6Q0JfN1A4VkNvUE5zc3p0S1NtdDVzUGpLZVRsdVJFbUs3WElxMUlUTnVaLWx3YnhRd0JuZEVHUEd3RjVqOXFkZmJka2J3a1NnVmNpbzhCWVNjc0NIbW93?oc=5",
-    "published": "2026-11-27 21:49"
+    "title": "Hong Kong Stocks Rally As Beijing\u2019s Support Pledge, Tech Rebound Lift Hang Seng 2.11%",
+    "source": "BusinessToday Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhZMlo3U2JPbV9tUVRWc1RhcnN2M0hoMV9WRmtOb3NGSGg5a1BGUmxaSXVPZWdLRmJoSVVscFIweE9uUXBrU2hhWTFqSmdjTEkwWjdSNUtyelZRaUptdkxCaW5xRXgwYzlmcVVyZzBuSG03NXNPeHpMRFdNdl91eGpzdl9pSUtRNDZvc0FmbXptdXBfU0huQXotSlowYXR4NDFYLTNWLURnZ3lPVGNnWmllaVd4bXJGS1F0WF9rQlBDTE82Unc?oc=5",
+    "published": "2026-11-28 01:20"
    },
    {
-    "title": "ON Semiconductor Corp. stock outperforms competitors on strong trading day",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmJ4cW9aVUNsX2FlbmNPT3pmWWZ5RGk2NDJ5X1IzY0FJdWlUcWFtWXIxWmNKakIxUHRiVXJDM1MyRGlDWGxuSGlsX3R1cTlVWm5kXy1SQ2wzQlFjOUtoX3N5NTQ1c0pQSXFzT2R0aXhmLW56c28yd3BrNW9UQzZXX1dHXzFBSWN1amUtWFhMbmVrYjVDb1JGamZIc3U5Xzd3UGFfTUthTmVHNU1CVmVYVkJOdHZ2NkE2NUVVZFo5Q0V1bEFCMlRLNVRrQVJ3Zw?oc=5",
-    "published": "2026-11-27 21:31"
+    "title": "3 AI Infrastructure Stocks to Watch As Apple OpenAI Fight Tests Chip Demand",
+    "source": "Yahoo Finance Singapore",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzhPWWpTV0ljRmlpSEpwcGQ5WmtHQndHN3g1ZWN4akRINEJmNm5QWU1NNG9feW83VTVQcWszbGF2YkZMT3lORDZXdmNsMTZqdzc3M2pYWHhsT0xaMTJ6M19QYkNvM2lscV83ckFvYm90YWloc1hNajhLUk1McXVwZUx5VlVzYjU4?oc=5",
+    "published": "2026-11-28 00:14"
    },
    {
-    "title": "Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide",
-    "source": "Around Prague",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTczemZXcDNhTWVsdy0wbi1BRklzWU80ekFDZDdsOWVySkNkTEk2T1pVVjhaU2ZUVlBlbWQ2TXJKVDZ3aXFPVnZNQUQ2ZWxRWHRNTjc0N252cFNpWE5HLUx4TC1ULUJsU3V4RlVjckFoeDVTUW1vZ1FrT0ZTZGxoUzZTeTZtMXdJWEpDZjRJVW1YZHBja0tPSV85QllNY1NPNUpCcmZIOA?oc=5",
-    "published": "2026-11-27 21:41"
+    "title": "Former Goldman Sachs Strategist Warns: Fed's Hawkish Stance Could Trigger Risk-Asset Selloff That Forces a December Hold",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56OFpTSDlLZ2N2cVpCVFFDRUFsck5Ra3dXRVRtaU5MZWtBUE9odGFVbDQyWWc0X1ljekVKV3V6Z05TeEpLV3ppeXgxdWtZSnlDUm45cEFaVUE4NVNZY1lGeWFCYkIyeC1CTkR5NVpER0h4VU9pRFE?oc=5",
+    "published": "2026-11-28 02:35"
    },
    {
-    "title": "USD to EUR Forecast: Can the US Dollar Reach Parity With the Euro in 2027?",
-    "source": "Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmxrcXBDcFVrVHRobjB6SjNJUm8tem1pX3JHSFFkdEtWTFVaaW5ILW5NZjF4SlFZdENmYmhxY3IzSlcxZjJGTmt4bGxlYjV3VkU1eGkwbGktdk1EMU5FTFQta3FsYl9jUnp2dWFSd014RzNwVjVfd1ZUeUhIbVdNa3otckFmYjZfTnliTnpDVFRXcU9aX1pJQ1FDSVFiS2RfQkE?oc=5",
-    "published": "2026-11-27 19:30"
+    "title": "Fed Rate Hike Odds Rise To Almost 100%: Can AI Selloff Force A Rethink? - TalkMarkets",
+    "source": "Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlN2U0RWhCaXNiaWVYeVdLSUxGTGt1R2taQ1hMckRpVWNJUS1MRDVPMkpIclNnSmV1aWtV?oc=5",
+    "published": "2026-11-28 01:10"
    },
    {
-    "title": "Gold and Silver rally even as a December Fed hike is all but certain",
-    "source": "FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVcydWlkbWhuTkJ6Yzc4ODZtY3F2dlBEUEVsRDhpb1NpanRzaUJYdFk5ZmpnMS1TZXVPR3otWnJYbnVnQ2FiN01CdDNZYUUtS3pKZTJHV1dvaVJia3k0MFktZG5HYjkybjB1aTZMcEctWHd0TzZUeVlFeXRVVjlFUDhFTk9IMDNyOWhfTmZqT1hpdjl4SVdJNVUzeDFUVGJlcmZhRXVnNWhTSkdEbkJHT0lqRDJaUQ?oc=5",
-    "published": "2026-11-27 17:10"
+    "title": "Fed's aggressive rate hikes risk economic downt...",
+    "source": "Pluang",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWZIQUtUZnZmRFpONVNqQmFqMm5BSzU1Z2R0Z0xpU2R6RmF2MjUyVDVYdGZocHpuRDFXUTNpNnplMnFqUjNPVzQtbUFuSHdhNW52ZzI3cmtiNHhNdjRlQ20xVmxiN196YzVXZVJuaUFfNEZ2ZWVwUFJZQWNzMUV4bmxUc0N4bHByeEpF?oc=5",
+    "published": "2026-11-28 00:25"
    },
    {
-    "title": "Pound Sterling Price News and Forecast: GBP/USD rises as BoE hawkishness counters Fed rate hike bets",
-    "source": "FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaFlTYTRtQWo3anBJRVdpYlRWV1gzSWxxeG5wX01IaDFVWnZNeHJUOTJMTFZpX3dYeHdpejBrSkhuWEhDZjRmMXJ2TjlpWnlLNjZHczZfUjNjVDlSNUVLZE12OFhtMFhsOHRhdkpOVmJWcmhzakpxcml1M1hFRkpGcGlLTE1CSmV0Zk43b0FIOFhUR3hybEVOMmxSYlYxZFVOcXpEZDlNWmxPRF9fTzZ5TXBVMDlDNGpQSE9IOFNtdWJWeVAwandhWEtYcUxGVWtsNk9NY0M1dVVUQQ?oc=5",
-    "published": "2026-11-27 17:04"
+    "title": "Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises",
+    "source": "Nation Thailand",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SUEhJSjdxWmQ0TGxnZDYyQXNWVXNBcjVOSVZqUTI1cGExaGtTclpsdUw1aWJiRmVZY0lfUXpqSHd5NjczazVNbmczRmxCMjdmeURfU1d1bUt4U2VzaDFwYzJDSW1aUk9EV2tRb1l5Z2ZYUHZzUlE?oc=5",
+    "published": "2026-11-28 00:17"
    },
    {
-    "title": "Nine-month results are due Nov. 30, with Quantum Space's webcast at 8:30 a.m. ET.",
-    "source": "Stock Titan",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzBjcnhkRkY0czdfSkxtQ3FfVDI2UlhLRU82bVVwQjZkUGtHZnVDM1NwWkxRZm1HbkNkS182UnRoeHYzM3RZeTBfa2l6TjZ6Q3RvelljVWZ4djRjYVpxaW5MQVpTb2dwQTd2YW8xemMyRFU5d0FYbHpOT1hPU2xGWUdhZFZHMlR6alhiUHJQUE9NcmE4OUthWA?oc=5",
-    "published": "2026-11-27 20:59"
-   },
-   {
-    "title": "Why Shares in SpaceX Popped Higher Today",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3R3WTJGa3F3U2xpMUxJbTlkcExOclAyOE1zNmItazFPZW82VC1kZjI1djZWR1FiVjJzeWFHcHZrUFlXc0NRSnhSNnFvc0VJR0daWlBpZ2ZJOVFuM1F2Q1VTSjAwYk5KMHVoTUMtWXNGTDlvRlFYNzBSdDNrTEl2T3JoMlhxT1FCdndZ?oc=5",
-    "published": "2026-11-27 20:27"
-   },
-   {
-    "title": "Is Rigetti Computing (NASDAQ:RGTI) Building Momentum In The Quantum Penny Stock Space?",
-    "source": "Kalkine Media",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejhia09ZalRjX3ZGZzdBYVZYcmM4d09sQ3E4OUtZUHVhQkJWckFYV3F6bTNWWE5kLUM4WmdjZ3hxR0RBenNmZkNSUm84RFNzdWNKcVdJMFY3dXEzNnI3MDN5V1Y1dGgzWXk5WDlxQUZaV091ell4cnllVVpfTkRqcmVGUWY4c0R4OTBLTmZYRGJ5cVhDdzM5Z1FxOHhkS3ZCLUE0ajZ3bkZPXy1TdGtkNGc2bG5fa3lranpVWUZid0c?oc=5",
-    "published": "2026-11-27 19:18"
+    "title": "SpaceX satellites could outnumber stars in the night sky, block study of the universe \u2014 FCC says that's not our problem",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYlhXSmc5UjlfSkcyNmpSdkpLRjdSLXVOQkJaTFl1V3V2bW42NWFaMjhldUl4YVRmRkF1ZWo1RF9uS0hVVm95Nmx5Y3FXbGRCak1PbExOa0FjcV9yR2lSQm9uZmQteHV5Q0E4SkZkbEVOTEs4XzM1dGNzNUdZRWhTR29SRjdLMzdJTm5ZNzd6U3BSbk9ielJHOU9za1VmNXJvQnc?oc=5",
+    "published": "2026-11-28 00:00"
    },
    {
     "title": "Best Space Stocks Worth Watching - November 27th",
     "source": "MarketBeat",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQkhJLTNYNlkwX1pJUk92ZE5VWVpqTngzVEs0RWpIdXROdF9wY0VIOHhId1Nqel82bmUyQ0gzclg2aDBUejdsZXVXV0lLZDBaYUVKNmh4S3FaNllhc2lRTVAyTXhXUEgxdlBxaUtYVVpEenI0SXBiOXBmRE1HV0ZKVmdUN3F2ZFhubEJzUUhaRXNqZHhBQ0R0akhOemZKbllOeDc2d0gtZDU?oc=5",
     "published": "2026-11-27 19:15"
+   },
+   {
+    "title": "Why Did Redwire Stock Pop on Friday",
+    "source": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWVlYTk3bEtha05tRzhzVEFZQlNkLXluVW1BbU4zZDZ2RVpYRlRISjBaTTVud0JCUzNOUnJHZExReTh0ZkhHcHFzdFBzb2R4czBvMDVrMUxUbG5ZV3pQekUxZGlMVTZGWmpJNzNObXQ5Uy1WSkhIbERYcEJLNTZTUUZ2R1E?oc=5",
+    "published": "2026-11-27 18:49"
+   },
+   {
+    "title": "Momentus vs. Spire Global: Which Space Stock Offers Better Prospects?",
+    "source": "Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJsbXotSVhYVFhweGZBck1wWDZXYm5YZnVsa19VOFZsU2pSYldmcDBDelZ6cVp2MGlTblJfcXJSWjFtNWtFaHdrZ0ZpNG5uQ0dSb2o3UXNYamRvVno3bXMxcmt0azBxZFZ0ZWhSblJKVnJ1MjBJYUozMHFyOWd5UnNWOHBwZw?oc=5",
+    "published": "2026-11-27 16:07"
    }
   ]
  },
@@ -5252,7 +5205,7 @@
    {
     "ticker": "MRVL",
     "date": "2026-12-01",
-    "days_until": 4,
+    "days_until": 3,
     "holding": true,
     "planned": false,
     "why": "Your holding \u2014 AI infra - networking/custom silicon",
@@ -5288,7 +5241,7 @@
     "ticker": "MU",
     "planned": false,
     "price": 646.95,
-    "vwap20": 716.554,
+    "vwap20": 716.555,
     "ma200": 777.486,
     "low10": 594.51,
     "vs_vwap20": -9.714,
@@ -5299,7 +5252,7 @@
     "ticker": "AMD",
     "planned": false,
     "price": 424.54,
-    "vwap20": 482.318,
+    "vwap20": 482.319,
     "ma200": 434.015,
     "low10": 406.03,
     "vs_vwap20": -11.979,
@@ -5400,34 +5353,34 @@
   ],
   "headlines": [
    {
-    "title": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa0trZTZDOUdXQnBuM2RIU3dVYnhER1didEZnMFg1YUNYcDZsWU90R3EwMkxPeEhMU3JJQlMyZFRxZ3NfaEV6YkVNcDBxWWI5c2R1ZUEyVzliMVVNNkdrRHR1aUUwRjR5VXJmRkoyZHFfRHZFNDVld243MnZjc2Z2elE4X1BsNm1ubldXYjhJMzJDSHFYWEpyRHA0bVRMX21zSkVWdkhTa3h2cXhHajJMY0ZPc2lPb242N2N2a1dORnp4ZFlXdjNJTXBjZUc2QmluZ0RtUkRYRV9IbDhGWGtfVmFWdm9yOFI3aGZyM1JvVjlSUjNlMTRVdHk0Sm8xWmRfYzdvdU5reE1FcUVWQmQ4eThTSDVPZVVUUkc2OEpKdlA?oc=5",
-    "published": "2026-11-27 22:13"
+    "title": "Former Goldman Sachs Strategist Warns: Fed's Hawkish Stance Could Trigger Risk-Asset Selloff That Forces a December Hold",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56OFpTSDlLZ2N2cVpCVFFDRUFsck5Ra3dXRVRtaU5MZWtBUE9odGFVbDQyWWc0X1ljekVKV3V6Z05TeEpLV3ppeXgxdWtZSnlDUm45cEFaVUE4NVNZY1lGeWFCYkIyeC1CTkR5NVpER0h4VU9pRFE?oc=5",
+    "published": "2026-11-28 02:35"
    },
    {
-    "title": "Intel leads chip stock rebound as AI enthusiasm returns",
-    "source": "Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pZjRsVy1RRlhRX1dZTWg0TmdyTGFxYXdweHd1OEFhc3NhZktXbmplc1hVV2xrQTBsb0JXM0NwY3JJNktLc3RPMnktanRZODNoY1AzREd3RzVrQ0tuX1E5eW9rVzBXUzVzbXpZQmpB?oc=5",
-    "published": "2026-11-27 21:54"
+    "title": "New York Stock Market Rises on AI Tech Surge; Nasdaq Posts Largest Weekly Gain Since April",
+    "source": "\uc870\uc120\uc77c\ubcf4",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXZkZmNLOTlreFFEVGQxLWVRVW9rZ0FvS0xNQVpZUF9lUFVsZ2JFWVBqZ19qWDJxY0JhNFJIUjNqZGtwLVhnUmZ0ZEwxbFZaOVRIQlY0NXFQaUw4am43b0hfWFN1Ymt4X2NldUdDOUYwZ2NBTVBtRm1jeXlabmZYN1VJYWhualBRVnlNc3BR?oc=5",
+    "published": "2026-11-28 02:02"
    },
    {
-    "title": "Stock Market Today, Nov. 27: Anthropic Jumps 11%, Reclaiming Its $83 IPO Price as Wall Street Rallies",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORWJEcWhQS3hJNmxCdGYyRjBCSnR0aG5oajhVc0QwdmxvY0NGWlpHYlExSFQwaDJmY21DdUR6NTFIT0thY0RWQUFib3NZNHBFekZEcDNTZlU4RC1wVGV5dVVKZklUOVpQNi1OdXM3UzFyWnpxU1MyTFJOLWU5SXo4WXJHYW1qVXpOd3piZ0dCd3JIaExJeWpzTG53WkR4bktWdUVxcjJYMndKenZlZVJ6bVN6NEcyVF9fRm5Cd20zcGN3a2toZWhCd0dwemN3N2xLZVZGNmlUX1NLZVhreUs4QUhSMHo3dDlJQ2Q2Y0VYRkw?oc=5",
-    "published": "2026-11-27 21:51"
+    "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXVjN1RJQjJFMFBFcnd6N0kzLWNGOXBUQ1lxRlZtUEt1a3gzRWlpeGlTSFlDNTU3bG4xYk1LNTRMZWYtb2VRMUdEZHY3YkRVemNJOEtqVXFKdlEwaEtzaFl2X2Z2aE1OYndmY3p5ZzFlX2NGZTljU2otdFhUOTVwcEhBRHJCeWlPSEk5b1ZB?oc=5",
+    "published": "2026-11-28 01:26"
    },
    {
-    "title": "China semiconductor stocks post record one-day rise as State Council signals market support",
-    "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVJGMnZ5M0xhSjNuX3YwLXZPZ1pfZm9MWjkwYkg1d1JsNjBhdmlSSGk0MWdNby1FR2JoWHRERmJmQ0JneHRGakxUaVdYbUVzY3k1d2tKRUJrd3lFQkRsa3ZJZEtsVTlubm41MU5sc2NQN1o3eldHbmllZURDZEpnVE5jWXhtT1I0clJYZnhJeHh1VEtZQ2dZbml4aTJ4cFRidTBUa1h1Q0JhOGx5NV9ycHhBSG5DeXgxRzcxaFFBR0RLZkI2N1pLNTU4ZWZLUnpubTdV?oc=5",
-    "published": "2026-11-27 21:50"
+    "title": "South Korean Stocks Surge As Policy Support Hopes, Tech Rally Lift Kospi 4.34%",
+    "source": "BusinessToday Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVgxSFI4dVBSWnhrdFI5T1dKcGhMRUNJcENrT1N4dTBPclo0R0JIQmgwYTFTaXBzamtIWXhSbVJTTTR3aVZQZFFOMUEzYkRBVUQteHRTZmJzLWxzOVFIVUt4UjN4UmNYVGJBMk1mU2lrb24tc2pVeEM3cWtrX1AyMTVRZi1CNG0yYlYxM0wxLU41dXhrR1BZYnNCTk9UNWpYa2JRMGdwc0xFTmlMWEV6TW1NQnIxbk04Y0RwWV93?oc=5",
+    "published": "2026-11-28 01:25"
    },
    {
-    "title": "Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply on Broad AI Enthusiasm",
-    "source": "The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDZPMVJlb0tjRWFYbWdWbjRHZi03MFR3SGwzWTktelNJTnhzYy1TNXdLd0VMcE5qbWpwSE53MV9Hb2NMcHVEOVJnVlRpZVpwYWhCSm1sX2VCZjdTTm5RZVV3MmFhXy10NUIwMUVVa1lFOHpGV1JOekEwQlhXQThRXzU5X2F4cGt4UXUwLWgtaGpKZThFazNhQ0kwLTREMnFaU2JjWUsxYTZOTXQ0RHN3MjRacDVZUFF6WE8zMFRzN1N1QmR3QjkzMWNFenBSZlhGZndR?oc=5",
-    "published": "2026-11-27 21:49"
+    "title": "Hong Kong Stocks Rally As Beijing\u2019s Support Pledge, Tech Rebound Lift Hang Seng 2.11%",
+    "source": "BusinessToday Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhZMlo3U2JPbV9tUVRWc1RhcnN2M0hoMV9WRmtOb3NGSGg5a1BGUmxaSXVPZWdLRmJoSVVscFIweE9uUXBrU2hhWTFqSmdjTEkwWjdSNUtyelZRaUptdkxCaW5xRXgwYzlmcVVyZzBuSG03NXNPeHpMRFdNdl91eGpzdl9pSUtRNDZvc0FmbXptdXBfU0huQXotSlowYXR4NDFYLTNWLURnZ3lPVGNnWmllaVd4bXJGS1F0WF9rQlBDTE82Unc?oc=5",
+    "published": "2026-11-28 01:20"
    }
   ]
  }
