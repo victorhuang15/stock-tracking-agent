@@ -20,7 +20,7 @@ import webbrowser
 
 import yaml
 
-from agent import ai_financing, capex, catalysts, changes, credit, earnings, news, recent_earnings, signals, summary
+from agent import ai_financing, capex, catalysts, changes, credit, earnings, news, power, recent_earnings, signals, summary
 from agent.holdings import analyze_holding, portfolio_summary
 from agent.market import MACRO_TICKERS, VOL_TICKERS, compute_market
 from agent.prices import download_closes, download_ohlc
@@ -65,7 +65,8 @@ def main():
 
     universe = set(tickers) | set(cfg["benchmarks"]) | set(VOL_TICKERS) | set(MACRO_TICKERS) | set(cfg["breadth_universe"]) \
         | set(cfg["sector_etfs"]) | {t for b in cfg["baskets"].values() for t in b} \
-        | {str(t) for t in (cfg.get("credit") or {}).get("tickers", [])}
+        | {str(t) for t in (cfg.get("credit") or {}).get("tickers", [])} \
+        | {str(t) for t in (cfg.get("power") or {}).get("tickers", [])}
     log(f"Downloading prices for {len(universe)} symbols...")
     closes = download_closes(list(universe), "2y")
     fin_tickers = [str(t) for t in cfg["baskets"].get("ai_financing", [])]
@@ -89,6 +90,11 @@ def main():
     except Exception as e:
         log(f"  credit monitor skipped: {type(e).__name__}: {e}")
         cred = {}
+    try:
+        pwr = power.analyze(closes, [str(t) for t in (cfg.get("power") or {}).get("tickers", [])])
+    except Exception as e:
+        log(f"  power tracker skipped: {type(e).__name__}: {e}")
+        pwr = {}
 
     log("Fetching earnings calendars, SEC filings and news...")
     sec = SEC(cfg["sec_user_agent"])
@@ -107,10 +113,13 @@ def main():
         call_f = {h["ticker"]: ex.submit(news.earnings_call_news, h["ticker"], h["name"]) for h in stocks}
         mkt_f = [ex.submit(news.search, q, 4, 2) for q in ncfg["market_queries"]]
         cred_f = [ex.submit(news.search, q, 4, 3) for q in (cfg.get("credit") or {}).get("news_queries", [])]
+        pow_f = [ex.submit(news.search, q, 8, 14) for q in (cfg.get("power") or {}).get("news_queries", [])]
         er = {t: _safe(f) or {} for t, f in er_f.items()}
         headlines = {t: _safe(f) or [] for t, f in news_f.items()}
         call_news = {t: _safe(f) or [] for t, f in call_f.items()}
         headlines["_market"] = [n for f in mkt_f for n in (_safe(f) or [])]
+        if pwr:
+            pwr.update(power.classify([n for f in pow_f for n in (_safe(f) or [])]))
         if cred:
             seen = set()
             debt = re.compile(r"\b(bonds?|credit|debt|loans?|yields?|spreads?|lend\w*|default|refinanc\w*|private credit)\b", re.I)
@@ -164,7 +173,7 @@ def main():
     snap = clean({
         "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
         "as_of": as_of, "market_open": market_open,
-        "market": market, "ai_financing": fin, "earnings_calendar": calendar, "recent_earnings": recent, "capex": capex_data, "holdings": rows, "portfolio": port, "signals": sigs, "credit": cred,
+        "market": market, "ai_financing": fin, "earnings_calendar": calendar, "recent_earnings": recent, "capex": capex_data, "holdings": rows, "portfolio": port, "signals": sigs, "credit": cred, "power": pwr,
         "filings": filings, "earnings_releases": releases,
         "earnings_call_news": call_news, "news": headlines,
     })

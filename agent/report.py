@@ -830,11 +830,47 @@ def _earnings_tab(snap: dict) -> str:
     return "".join(p)
 
 
+def _power_html(pw: dict) -> str:
+    def heads(items, empty):
+        if not items:
+            return f"<li class='mut'>{empty}</li>"
+        return "".join(f"<li><a href='{html.escape(n['link'])}' target='_blank'>{html.escape(n['title'])}</a> "
+                       f"<span class='mut'>{html.escape(n['source'])} · {n['published'][:10]}</span></li>" for n in items[:6])
+    n = pw.get("pushback_count", 0)
+    lvl = "dn" if n >= 8 else "warn-t" if n >= 3 else "mut"
+    p = ["<h2>Power &amp; permitting</h2><div class='two'><div class='card'>",
+         f"<div class='posture {lvl}'>{n} pushback headline{'s' if n != 1 else ''}</div>"
+         "<div class='mut'>Data-center moratoriums, lawsuits and zoning fights in the news, last 14 days</div>",
+         "<p class='note'>Local pushback and power shortages slow how fast data centers get built, even when the money is there. "
+         "That mainly shifts the <i>timing</i> of AI chip demand rather than cancelling it. Companies that supply power "
+         "directly (on-site fuel cells, nuclear, gas turbines) tend to benefit from the same shortage.</p>"
+         "<p class='note mut'>The headline count is a rough gauge of how much pushback is in the news, not a measured "
+         "indicator; 3+ is shaded amber and 8+ red.</p></div>"]
+    p.append("<div class='card scroll'><table><tr><th>Power stock</th><th>Price</th><th>1d</th><th>1w</th><th>1m</th>"
+             "<th>vs SPY 20d</th><th>Off high</th></tr>")
+    for r in pw.get("rows", []):
+        p.append(f"<tr><td><a href='{_finviz(r['ticker'])}' target='_blank' rel='noopener'><b>{r['ticker']}</b></a>"
+                 f"<div class='mut' style='font-size:11px'>{html.escape(r['role'])}</div></td><td>{r['price']:,.2f}</td>"
+                 f"<td>{_pct(r['d1'])}</td><td>{_pct(r['w1'])}</td><td>{_pct(r['m1'])}</td>"
+                 f"<td>{_pct(r['vs_spy_20d'])}</td><td>{_pct(r['off_high'])}</td></tr>")
+    if pw.get("rows"):
+        p.append(f"<tr><td><b>Basket</b></td><td></td><td></td><td>{_pct(pw['basket_w1'])}</td><td>{_pct(pw['basket_m1'])}</td>"
+                 f"<td>{_pct(pw['basket_vs_spy_20d'])}</td><td></td></tr>")
+    p.append("</table></div></div>")
+    p.append("<div class='two' style='margin-top:12px'>"
+             f"<div class='card'><b>Local pushback</b><ul>{heads(pw.get('pushback'), 'No pushback headlines found.')}</ul></div>"
+             f"<div class='card'><b>Power supply</b><ul>{heads(pw.get('power'), 'No power-supply headlines found.')}</ul></div></div>")
+    return "".join(p)
+
+
 def _ai_tab(snap: dict) -> str:
     p = []
     if snap.get("ai_financing"):
         p.append("<div class='cadence'>Updates daily (prices &amp; volume)</div>")
         p.append(_financing_html(snap["ai_financing"]))
+    if snap.get("power"):
+        p.append("<div class='cadence'>Updates daily (prices &amp; news)</div>")
+        p.append(_power_html(snap["power"]))
     if snap.get("capex"):
         c = snap["capex"]
         p.append(f"<div class='cadence'>Updates quarterly as each company reports · latest complete quarter {c['latest_quarter']}</div>")

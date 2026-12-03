@@ -64,6 +64,12 @@ credit:
   news_queries: ["AI bonds credit data center debt", "CoreWeave bonds yield", "Oracle bonds yield",
     "junk bond credit spreads", "private credit data center loans"]
 
+# Power & permitting tracker: power stocks tied to the AI buildout, and data-center pushback / power-supply news.
+power:
+  tickers: [BE, VST, CEG, GEV]
+  news_queries: ["data center moratorium", "data center lawsuit", "data center zoning opposition",
+    "data center power grid", "data center fuel cells nuclear power deal"]
+
 news:
   per_ticker: 6          # headlines per holding
   lookback_days: 7
