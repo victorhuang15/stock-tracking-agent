@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host the daily brief on Cloudflare Pages</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --bg:#ffffff; --card:#f6f8fa; --line:#d1d9e0; --accent:#0969da; --warn:#9a6700; --warnbg:#fff8c5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e6edf3; --muted:#9198a1; --bg:#0d1117; --card:#161b22; --line:#30363d; --accent:#4493f8; --warn:#d29922; --warnbg:#2b2111; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:24px 18px 60px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; padding-bottom:4px; border-bottom:1px solid var(--line); }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  code { font:0.9em ui-monospace, Consolas, monospace; background:var(--card); padding:1px 5px; border-radius:4px; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:12px; overflow-x:auto; }
+  pre code { background:none; padding:0; }
+  .flow { display:grid; gap:8px; margin:12px 0; }
+  .flow div { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:10px 12px; }
+  .flow b { color:var(--accent); }
+  .warn { background:var(--warnbg); border-left:4px solid var(--warn); padding:10px 14px; border-radius:4px; margin:12px 0; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; }
+  td, th { border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--card); }
+  ul.check { list-style:none; padding-left:0; }
+  ul.check li { margin:6px 0; }
+  ul.check input { margin-right:8px; transform:scale(1.15); }
+  .note { color:var(--muted); font-size:0.92rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Host the daily brief on Cloudflare Pages</h1>
+<p class="sub">Goal: open the latest market brief from your phone or any browser, privately, with nothing to run on your PC.</p>
+
+<h2>Why Cloudflare</h2>
+<p>GitHub stores the HTML reports but only shows their source. Cloudflare Pages serves them as real web pages at a fixed address. GitHub Actions still <em>creates</em> the report; Cloudflare only <em>displays</em> it.</p>
+
+<div class="flow">
+  <div><b>4:45 PM ET:</b> a Cloudflare cron trigger starts GitHub Actions, which runs the agent and writes <code>brief-YYYY-MM-DD.html</code>.</div>
+  <div><b>About 1 minute later:</b> the workflow commits the report to the repo (it already does this).</div>
+  <div><b>About 30 seconds later:</b> Cloudflare sees the new commit and redeploys the <code>reports/</code> folder.</div>
+  <div><b>On your phone:</b> open <code>https://&lt;project&gt;.pages.dev</code> to see today's brief, with all tabs, charts and links working.</div>
+</div>
+
+<h2>Step 1: Create the Pages project</h2>
+<ol>
+  <li>In the Cloudflare dashboard, go to <b>Workers &amp; Pages → Create</b>. Choose the <b>Pages</b> tab (not Workers), then <b>Import an existing Git repository</b>. Labels can change slightly over time.</li>
+  <li>Click <b>Connect GitHub</b>. When GitHub asks which repositories to allow, choose <b>Only select repositories → stock-tracking-agent</b>.</li>
+  <li>Enter the build settings:
+    <table>
+      <tr><th>Setting</th><th>Value</th></tr>
+      <tr><td>Production branch</td><td><code>main</code></td></tr>
+      <tr><td>Framework preset</td><td>None</td></tr>
+      <tr><td>Build command</td><td>see below</td></tr>
+      <tr><td>Build output directory</td><td><code>reports</code></td></tr>
+    </table>
+    <pre><code>cp "$(ls reports/brief-*.html | sort | tail -n 1)" reports/index.html</code></pre>
+    <p class="note">This copies the newest dated brief to <code>index.html</code>, so the site's root address always shows the latest report. Without it, the root address returns "not found."</p>
+  </li>
+  <li>Click <b>Save and Deploy</b>. Write down the address it gives you, for example <code>https://stock-tracking-agent.pages.dev</code>.</li>
+</ol>
+
+<h2>Step 2: Make it private (do this right after the first deploy)</h2>
+<div class="warn">Your GitHub repo is private, but a <code>pages.dev</code> site is <b>public by default</b>. Anyone with the address could see your holdings and every snapshot until you add this login gate.</div>
+<ol>
+  <li>In the dashboard, open <b>Zero Trust</b>. The free plan covers up to 50 users. Pick a team name if it asks for one.</li>
+  <li>Go to <b>Access → Applications → Add an application → Self-hosted</b>.</li>
+  <li>For <b>Domain</b>, enter your Pages address from step 1, for example <code>stock-tracking-agent.pages.dev</code>.</li>
+  <li>Add a policy: <b>Action Allow → Include → Emails →</b> your own email address.</li>
+  <li>Keep <b>One-time PIN</b> as the login method. Opening the site sends a code to your email, and the login lasts for the session length you set.</li>
+  <li>Optional: to protect preview builds too, go to the Pages project's <b>Settings → General → Enable access policy</b>.</li>
+</ol>
+
+<h2>Step 3: Use it on your phone</h2>
+<ul>
+  <li>Open the address, sign in with the emailed code, then use <b>Add to Home Screen</b> (Safari share menu, or the Chrome ⋮ menu) so it opens like an app.</li>
+  <li>To see a past day, open <code>/brief-2026-12-07.html</code> or any other date.</li>
+</ul>
+
+<h2>Step 4: Start the run at exactly 4:45 PM (Cloudflare cron trigger)</h2>
+<p>GitHub's own schedule is best-effort and has run the brief 1 to 14 hours late, sometimes during market hours. A small free Cloudflare Worker (<code>cloudflare/trigger/</code> in the repo) starts the workflow at 4:45 PM New York time instead. GitHub's schedule stays as a 9:30 PM ET backup, and it skips itself if the brief already ran.</p>
+<div class="warn">Push the repo changes (the new workflow and <code>cloudflare/trigger/</code>) to GitHub before this step, or the old schedule keeps running.</div>
+<p><b>4a. Create a GitHub token (only you can do this)</b></p>
+<ol>
+  <li>On GitHub, go to <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</b>.</li>
+  <li>Name it <code>cloudflare-daily-brief</code> and pick an expiration date (up to 1 year; note it in your calendar).</li>
+  <li><b>Repository access:</b> Only select repositories → <code>stock-tracking-agent</code>.</li>
+  <li><b>Permissions → Repository → Actions:</b> Read and write. Leave everything else as No access.</li>
+  <li>Generate it and copy the token. You'll paste it into Cloudflare once, and you can't view it again.</li>
+</ol>
+<p><b>4b. Deploy the Worker, option A: dashboard (no tools needed)</b></p>
+<ol>
+  <li>In Cloudflare, go to <b>Workers &amp; Pages → Create → Workers → Start with Hello World</b>. Name it <code>daily-brief-trigger</code> and deploy.</li>
+  <li>Click <b>Edit code</b>, replace everything with the contents of <code>cloudflare/trigger/src/index.js</code>, then click <b>Deploy</b>.</li>
+  <li>Under <b>Settings → Variables and Secrets</b>, add:
+    <table>
+      <tr><th>Type</th><th>Name</th><th>Value</th></tr>
+      <tr><td>Text</td><td><code>GITHUB_REPO</code></td><td><code>victorhuang15/stock-tracking-agent</code></td></tr>
+      <tr><td>Text</td><td><code>WORKFLOW</code></td><td><code>daily-brief.yml</code></td></tr>
+      <tr><td>Text</td><td><code>BRANCH</code></td><td><code>main</code></td></tr>
+      <tr><td><b>Secret</b></td><td><code>GITHUB_TOKEN</code></td><td>the token from 4a</td></tr>
+    </table>
+  </li>
+  <li>Under <b>Settings → Trigger Events → Add → Cron Triggers</b>, add both of these. They're UTC; the code uses whichever one is 4:45 PM in New York that day, so you never touch them for daylight saving.
+    <pre><code>45 20 * * 1-5
+45 21 * * 1-5</code></pre>
+  </li>
+</ol>
+<p><b>4b. Option B: command line (uses the files in the repo)</b></p>
+<pre><code>cd cloudflare/trigger
+npx wrangler login
+npx wrangler deploy
+npx wrangler secret put GITHUB_TOKEN</code></pre>
+<p class="note">The last command asks you to paste the token. Never put the token in <code>wrangler.toml</code> or any file in the repo.</p>
+<p><b>4c. Check it</b></p>
+<ul>
+  <li>Open the Worker's URL (<code>https://daily-brief-trigger.&lt;your-subdomain&gt;.workers.dev</code>). It should say "Token set: yes". Opening it never starts a run.</li>
+  <li>The next weekday, check GitHub's <b>Actions</b> tab: a run with event <code>workflow_dispatch</code> should start at 4:45 PM ET. The Worker's <b>Logs</b> tab shows "started" or "skip" for each cron.</li>
+  <li>The 9:30 PM backup run should show as <b>skipped</b> ("Brief already ran") on days the Worker worked.</li>
+</ul>
+
+<h2>Things to know</h2>
+<ul>
+  <li><b>Cost:</b> free. The plan allows 500 builds a month, and you'll use about 25.</li>
+  <li><b>Only cloud runs appear.</b> Local reports are gitignored, so they never reach the site.</li>
+  <li><b>If a GitHub run fails,</b> the site keeps showing the last good brief. Check the Actions tab.</li>
+  <li><b>Possible later improvement:</b> an archive page that links every past brief, which makes browsing old days on a phone easier.</li>
+</ul>
+
+<h2>Checklist</h2>
+<ul class="check">
+  <li><label><input type="checkbox"> Pages project created and connected to <code>stock-tracking-agent</code></label></li>
+  <li><label><input type="checkbox"> Build command and output directory (<code>reports</code>) set</label></li>
+  <li><label><input type="checkbox"> First deploy succeeded and the root address shows the latest brief</label></li>
+  <li><label><input type="checkbox"> Zero Trust Access application added for the pages.dev domain</label></li>
+  <li><label><input type="checkbox"> Opened in a private window to confirm it asks for a login</label></li>
+  <li><label><input type="checkbox"> Added to the phone's home screen</label></li>
+  <li><label><input type="checkbox"> Repo changes pushed (new workflow + <code>cloudflare/trigger/</code>)</label></li>
+  <li><label><input type="checkbox"> GitHub fine-grained token created (this repo only, Actions: read and write)</label></li>
+  <li><label><input type="checkbox"> Worker deployed with variables, GITHUB_TOKEN secret and both cron triggers</label></li>
+  <li><label><input type="checkbox"> Next weekday: Actions shows a workflow_dispatch run at 4:45 PM ET</label></li>
+  <li><label><input type="checkbox"> Token expiry date noted in calendar</label></li>
+</ul>
+<p class="note">Checkboxes are for use while you work and aren't saved.</p>
+</main>
+</body>
+</html>

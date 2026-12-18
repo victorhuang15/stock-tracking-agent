@@ -503,6 +503,18 @@ def _hold_changes_html(ch: dict) -> str:
 _HOLD_PREFIX = re.compile(r'^(?:Your holding|Planned position)\s*\W\s*')
 
 
+def _data_check_html(dc: dict) -> str:
+    """Header note when Yahoo's daily history was late for some symbols."""
+    out = []
+    if dc.get("missing"):
+        out.append(f"<p class='note'><span class='flag warn'>Price data incomplete</span> No {html.escape(str(dc.get('date')))} price yet for "
+                   f"{html.escape(', '.join(dc['missing']))}; their figures are from the previous session.</p>")
+    if dc.get("repaired"):
+        out.append(f"<p class='note mut'>Yahoo's daily history was late for {html.escape(', '.join(dc['repaired']))}; "
+                   "their latest bar was rebuilt from intraday prices.</p>")
+    return "".join(out)
+
+
 def _finviz(ticker: str) -> str:
     """Finviz daily chart page for a ticker."""
     return "https://finviz.com/stock?t=" + urllib.parse.quote(ticker) + "&amp;p=d"
@@ -944,7 +956,8 @@ def render_html(snap: dict) -> str:
          f"<h1>Portfolio Market Brief</h1><div class='mut'>"
          + (f"Market data as of <b>{snap['as_of']}</b> " + ("<span class='flag warn'>intraday — market still open</span>" if snap.get("market_open") else "close") + " · "
             if snap.get("as_of") else "")
-         + f"generated {snap['generated']} · data: Yahoo Finance, company reports, Google News</div>",
+         + f"generated {snap['generated']} · data: Yahoo Finance, company reports, Google News</div>"
+         + _data_check_html(snap.get("data_check") or {}),
          _summary_strip(snap),
          "<nav class='tabs' role='tablist' aria-label='Report sections'>"]
     for tid, label, _, badge in tabs:

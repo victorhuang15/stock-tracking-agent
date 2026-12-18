@@ -1,0 +1,17 @@
+name = "daily-brief-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# UTC times. 20:45 UTC = 4:45 PM New York in summer (EDT), 21:45 UTC = 4:45 PM in winter (EST).
+# The code ignores whichever one isn't 4:45 PM in New York that day.
+[triggers]
+crons = ["45 20 * * 1-5", "45 21 * * 1-5"]
+
+[vars]
+GITHUB_REPO = "victorhuang15/stock-tracking-agent"
+WORKFLOW = "daily-brief.yml"
+BRANCH = "main"
+
+# The GitHub token is a secret, never put it in this file. Set it with:
+#   npx wrangler secret put GITHUB_TOKEN
+# or in the dashboard: Worker > Settings > Variables and Secrets > Add > Secret.

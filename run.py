@@ -23,7 +23,7 @@ import yaml
 from agent import ai_financing, capex, catalysts, changes, credit, earnings, news, power, recent_earnings, signals, summary
 from agent.holdings import analyze_holding, portfolio_summary
 from agent.market import MACRO_TICKERS, VOL_TICKERS, compute_market
-from agent.prices import download_closes, download_ohlc
+from agent.prices import download_closes, download_ohlc, repair_latest
 from agent.report import render_html
 from agent.sec import SEC
 
@@ -72,8 +72,19 @@ def main():
     fin_tickers = [str(t) for t in cfg["baskets"].get("ai_financing", [])]
     ohlc = download_ohlc(tickers + fin_tickers + ["SPY", "QQQ"], "1y")  # 1y needed for VWAP anchored at the 52-week high
 
-    # The market day this data covers (last SPY session), and whether that session is still trading.
-    as_of = closes["SPY"].dropna().index[-1].date().isoformat()
+    # Fill bars Yahoo's daily history hasn't posted yet, so no symbol shows the previous day's price.
+    try:
+        data_fix = repair_latest(closes, ohlc)
+    except Exception as e:
+        log(f"  price check skipped: {type(e).__name__}: {e}")
+        data_fix = {}
+    if data_fix.get("repaired"):
+        log(f"  filled {len(data_fix['repaired'])} late daily bars from intraday data: {', '.join(data_fix['repaired'])}")
+    if data_fix.get("missing"):
+        log(f"  WARNING no price for {data_fix.get('date')}: {', '.join(data_fix['missing'])}")
+
+    # The market day this data covers, and whether that session is still trading.
+    as_of = data_fix.get("date") or closes["SPY"].dropna().index[-1].date().isoformat()
     try:
         from zoneinfo import ZoneInfo
         now_et = dt.datetime.now(ZoneInfo("America/New_York"))
@@ -172,7 +183,7 @@ def main():
 
     snap = clean({
         "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
-        "as_of": as_of, "market_open": market_open,
+        "as_of": as_of, "market_open": market_open, "data_check": data_fix,
         "market": market, "ai_financing": fin, "earnings_calendar": calendar, "recent_earnings": recent, "capex": capex_data, "holdings": rows, "portfolio": port, "signals": sigs, "credit": cred, "power": pwr,
         "filings": filings, "earnings_releases": releases,
         "earnings_call_news": call_news, "news": headlines,

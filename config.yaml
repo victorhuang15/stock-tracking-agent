@@ -12,7 +12,7 @@ holdings:
   - {ticker: SMH,  name: VanEck Semiconductor ETF, theme: Semis ETF,       shares: null, cost_basis: null, etf: true}
   - {ticker: NOW,  name: ServiceNow,         theme: AI software - enterprise workflow, shares: null, cost_basis: null}
   - {ticker: GOOG, name: Alphabet (Class C), theme: AI hyperscaler - cloud/TPU/search, shares: null, cost_basis: null}
-  - {ticker: ORCL, name: Oracle,             theme: AI cloud - OCI data centers, shares: null, cost_basis: null, planned: true}
+  - {ticker: ORCL, name: Oracle,             theme: AI cloud - OCI data centers, shares: null, cost_basis: null}
 
 # Benchmarks each holding is compared against.
 benchmarks: [SPY, QQQ, SMH]

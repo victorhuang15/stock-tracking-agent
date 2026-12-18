@@ -162,7 +162,8 @@ def live(ohlc: pd.DataFrame, t: str, spy: pd.Series | None, recent: int = 5) -> 
     best = None
     for w in WINDOWS:
         wd = wedge_at(o, h, l, c, ph, pl, T + 1, w)
-        if wd and lower_at(wd, T) * (1 - TOL) <= c[T] <= upper_at(wd, T) * (1 + TOL):
+        # still forming = today's close is inside the lines (a close beyond a line is a breakout, not "forming")
+        if wd and lower_at(wd, T) <= c[T] <= upper_at(wd, T):
             if best is None or wd["inside"] > best["inside"]:
                 best = wd
     if best:
